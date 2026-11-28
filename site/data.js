@@ -45,8 +45,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-11-27",
-      "days_elapsed": 5,
+      "as_of": "2026-11-28",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -67,8 +67,8 @@ window.SITE_DATA = {
       "status": "behind",
       "status_label": "Behind",
       "sort_order": 2,
-      "as_of": "2026-11-27",
-      "days_elapsed": 5,
+      "as_of": "2026-11-28",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -89,8 +89,8 @@ window.SITE_DATA = {
       "status": "behind",
       "status_label": "Behind",
       "sort_order": 3,
-      "as_of": "2026-11-27",
-      "days_elapsed": 5,
+      "as_of": "2026-11-28",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,7 +98,7 @@ window.SITE_DATA = {
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 5 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 6 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
@@ -107,12 +107,12 @@ window.SITE_DATA = {
       "current_label": "26",
       "target_label": "4",
       "progress_ratio": 6.5,
-      "pace_ratio": 0.7142857142857143,
+      "pace_ratio": 0.8571428571428571,
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 4,
-      "as_of": "2026-11-27",
-      "days_elapsed": 5,
+      "as_of": "2026-11-28",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,7 +122,7 @@ window.SITE_DATA = {
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-11-27T20:55:11Z",
+      "fetched_at": "2026-11-28T19:45:13Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
@@ -131,7 +131,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-11-27T20:55:11Z",
+      "fetched_at": "2026-11-28T19:45:13Z",
       "record_count": 79,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
@@ -140,7 +140,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-11-27T20:55:11Z",
+      "fetched_at": "2026-11-28T19:45:13Z",
       "record_count": 69,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,11 +149,11 @@ window.SITE_DATA = {
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-11-27T20:55:11Z",
+      "fetched_at": "2026-11-28T19:45:13Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
-      "latest_published_at": "2026-11-27T00:00:00Z"
+      "latest_published_at": "2026-11-30T00:00:00Z"
     }
   ],
   "actions": [
@@ -214,6 +214,84 @@ window.SITE_DATA = {
     }
   ],
   "feed": [
+    {
+      "item_id": "federal_register:2026-24169",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-11-30T00:00:00Z",
+      "title": "Agency Information Collection Activities, Proposed Collection, Current Good Manufacturing Practice and Related Regulations for Blood and Blood Components, Requirements for Donation Testing, Donor Notifications, and",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24169/agency-information-collection-activities-proposed-collection-current-good-manufacturing-practice-and",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24171",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-11-30T00:00:00Z",
+      "title": "Agency Information Collection Activities, Submission for Office of Management and Budget Review, Comment Request, Third Party Disclosure and Recordkeeping Requirements for Reportable Food",
+      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24171/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24213",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-11-30T00:00:00Z",
+      "title": "Medical Devices, Gastroenterology-Urology Devices, Classification of the Gastrointestinal Capsule Endoscopy Analysis Software Device",
+      "summary": "The Food and Drug Administration (FDA) is classifying the gastrointestinal capsule endoscopy analysis software device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24213/medical-devices-gastroenterology-urology-devices-classification-of-the-gastrointestinal-capsule",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24214",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-11-30T00:00:00Z",
+      "title": "Medical Devices, Radiology Devices, Classification of the Post-Ablation Tissue Response Prediction Software",
+      "summary": "The Food and Drug Administration (FDA) is classifying the post-ablation tissue response prediction software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24214/medical-devices-radiology-devices-classification-of-the-post-ablation-tissue-response-prediction",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24239",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-11-30T00:00:00Z",
+      "title": "Further Reducing Bureaucracy and Burden in Part 1370",
+      "summary": "The Department of Health and Human Services, Administration for Children and Families proposes to further remove and replace the Family Violence Prevention and Services Program regulations to streamline, reduce duplication with statutory language, and establish a regulatory",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24239/further-reducing-bureaucracy-and-burden-in-part-1370",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24284",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-11-30T00:00:00Z",
+      "title": "Agency Forms Undergoing Paperwork Reduction Act Review",
+      "summary": "Federal Register document.",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24284/agency-forms-undergoing-paperwork-reduction-act-review",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
     {
       "item_id": "federal_register:2026-24021",
       "source_id": "federal_register",
@@ -525,84 +603,6 @@ window.SITE_DATA = {
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:83a84897-ccca-42a1-ab1a-bbf1d43a982b",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-11-24T00:00:00Z",
-      "title": "LINEZOLID",
-      "summary": "1 INDICATIONS AND USAGE Linezolid is an oxazolidinone-class antibacterial indicated in adults and children for the treatment of the following infections caused by susceptible Gram-positive bacteria: Nosocomial pneumonia ( 1.1 ), Community-acquired pneumonia ( 1.2 ), Complicated",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83a84897-ccca-42a1-ab1a-bbf1d43a982b",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Lung",
-      "code_label": "ICD-10 J18.9 Pneumonia unspecified organism. RxNorm 190376 linezolid. RxNorm 11124 vancomycin"
-    },
-    {
-      "item_id": "openfda_label:942a82a4-cbbd-4e44-9965-8d03f767912b",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-11-24T00:00:00Z",
-      "title": "JARDIANCE (EMPAGLIFLOZIN)",
-      "summary": "1 INDICATIONS AND USAGE JARDIANCE is indicated: to reduce the risk of cardiovascular death and hospitalization for heart failure in adults with heart failure. to reduce the risk of sustained decline in eGFR, end-stage kidney disease, cardiovascular death, and hospitalization in",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=942a82a4-cbbd-4e44-9965-8d03f767912b",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Kidney",
-      "code_label": "ICD-10 N18.9 Chronic kidney disease unspecified. E11.9 Type 2 diabetes mellitus without complications. I50.9 Heart failure unspecified. RxNorm 1545653 empagliflozin"
-    },
-    {
-      "item_id": "openfda_label:b08eb00c-b2a7-4d06-ad82-7b6c90de98aa",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-11-24T00:00:00Z",
-      "title": "ENOXAPARIN SODIUM",
-      "summary": "WARNING: SPINAL/EPIDURAL HEMATOMAS Epidural or spinal hematomas may occur in patients who are anticoagulated with low molecular weight heparins (LMWH) or heparinoids and are receiving neuraxial anesthesia or undergoing spinal puncture. These hematomas may result in long-term or",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b08eb00c-b2a7-4d06-ad82-7b6c90de98aa",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I21.9 Acute myocardial infarction unspecified. I82.409 Acute embolism and thrombosis of unspecified deep veins of unspecified lower extremity. RxNorm 67108 enoxaparin. RxNorm 235473 heparin"
-    },
-    {
-      "item_id": "openfda_label:b524d150-0a83-42d1-a884-b930e49760cd",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-11-24T00:00:00Z",
-      "title": "CYCLOBENZAPRINE HYDROCHLORIDE",
-      "summary": "INDICATIONS AND USAGE Cyclobenzaprine hydrochloride tablets, USP are indicated as an adjunct to rest and physical therapy for relief of muscle spasm associated with acute, painful musculoskeletal conditions. Improvement is manifested by relief of muscle spasm and its associated",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b524d150-0a83-42d1-a884-b930e49760cd",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:cab63f24-8728-4927-aba5-53e8d2e44cdb",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-11-24T00:00:00Z",
-      "title": "ONDANSETRON",
-      "summary": "1 INDICATIONS AND USAGE Ondansetron orally disintegrating tablets are indicated for the prevention of nausea and vomiting associated with: highly emetogenic cancer chemotherapy, including cisplatin greater than or equal to 50 mg/m 2 initial and repeat courses of moderately",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cab63f24-8728-4927-aba5-53e8d2e44cdb",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": "RxNorm 2555 cisplatin. RxNorm 26225 ondansetron"
-    },
-    {
-      "item_id": "openfda_label:cc8ce128-647d-43b8-bb47-e634fac68ad2",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-11-24T00:00:00Z",
-      "title": "Sitagliptin and metformin hydrochloride Extended Release (SITAGLIPTIN AND METFORMIN HYDROCHLORIDE)",
-      "summary": "BOXED WARNING WARNING: LACTIC ACIDOSIS Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias. The onset of metformin-associated lactic acidosis is often subtle, accompanied only by nonspecific",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cc8ce128-647d-43b8-bb47-e634fac68ad2",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Diabetes and metabolism",
-      "code_label": "ICD-10 E10.9 Type 1 diabetes mellitus without complications. E11.9 Type 2 diabetes mellitus without complications. RxNorm 6809 metformin. RxNorm 593411 sitagliptin"
     }
   ],
   "areas": [
@@ -882,7 +882,7 @@ window.SITE_DATA = {
       "week_start": "2026-10-12",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 3
+      "item_count": 0
     },
     {
       "week_start": "2026-10-19",
@@ -906,7 +906,7 @@ window.SITE_DATA = {
       "week_start": "2026-10-19",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 9
+      "item_count": 8
     },
     {
       "week_start": "2026-10-26",
@@ -1002,7 +1002,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-16",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 13
+      "item_count": 11
     },
     {
       "week_start": "2026-11-23",
@@ -1081,5 +1081,5 @@ window.SITE_DATA = {
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-11-27T20:55:11Z"
+  "generated_at": "2026-11-28T19:45:13Z"
 };
