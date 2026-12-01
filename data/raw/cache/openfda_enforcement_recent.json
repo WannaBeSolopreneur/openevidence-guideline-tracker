@@ -3,14 +3,590 @@
     "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
     "terms": "https://open.fda.gov/terms/",
     "license": "https://open.fda.gov/license/",
-    "last_updated": "2026-11-18",
+    "last_updated": "2026-11-25",
     "results": {
       "skip": 0,
       "limit": 40,
-      "total": 514
+      "total": 520
     }
   },
   "results": [
+    {
+      "status": "Ongoing",
+      "city": "Chatsworth",
+      "state": "CA",
+      "country": "United States",
+      "classification": "Class II",
+      "openfda": {},
+      "product_type": "Drugs",
+      "event_id": "100219",
+      "recalling_firm": "Advanced Cosmetic Research Laboratories, Inc.",
+      "address_1": "20550 Prairie St",
+      "address_2": "",
+      "postal_code": "91311-6006",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "Letter",
+      "distribution_pattern": "NY only",
+      "recall_number": "D-0184-2027",
+      "product_description": "shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Distributed by Shield Skin LLC, Miami, FL 333130 UPC 1 991284 72073 2",
+      "product_quantity": "25023 bottles",
+      "reason_for_recall": "CGMP Deviations",
+      "recall_initiation_date": "20261023",
+      "center_classification_date": "20261117",
+      "report_date": "20261125",
+      "code_info": "Lot # 0728P7, Exp. Date 07/2027",
+      "more_code_info": ""
+    },
+    {
+      "status": "Ongoing",
+      "city": "Parsippany",
+      "state": "NJ",
+      "country": "United States",
+      "classification": "Class II",
+      "openfda": {
+        "application_number": [
+          "ANDA211094"
+        ],
+        "brand_name": [
+          "DASATINIB"
+        ],
+        "generic_name": [
+          "DASATINIB"
+        ],
+        "manufacturer_name": [
+          "Teva Pharmaceuticals, Inc."
+        ],
+        "product_ndc": [
+          "0480-3523",
+          "0480-5101",
+          "0480-5102",
+          "0480-5103",
+          "0480-5104",
+          "0480-3524"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "DASATINIB"
+        ],
+        "rxcui": [
+          "643105",
+          "643107",
+          "643109",
+          "799047",
+          "1045402",
+          "1045406"
+        ],
+        "spl_id": [
+          "97769ebd-872d-4851-bf3f-51630e995dd6"
+        ],
+        "spl_set_id": [
+          "3000fd91-1b09-4d72-8522-1ca5e35ed956"
+        ],
+        "package_ndc": [
+          "0480-5101-06",
+          "0480-5102-06",
+          "0480-5103-06",
+          "0480-3523-56",
+          "0480-5104-56",
+          "0480-3524-56"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "RBZ1571X5H"
+        ]
+      },
+      "product_type": "Drugs",
+      "event_id": "100273",
+      "recalling_firm": "Teva Pharmaceuticals USA, Inc",
+      "address_1": "400 Interpace Pkwy Bldg A",
+      "address_2": "",
+      "postal_code": "07054-1120",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "Telephone",
+      "distribution_pattern": "Nationwide in the USA.",
+      "recall_number": "D-0193-2027",
+      "product_description": "Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054.  NDC: 0480-5104-56",
+      "product_quantity": "1,992 bottles",
+      "reason_for_recall": "Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "recall_initiation_date": "20261103",
+      "center_classification_date": "20261123",
+      "report_date": "20261125",
+      "code_info": "Lot #: 6267124, Exp. Date 11/2027",
+      "more_code_info": ""
+    },
+    {
+      "status": "Ongoing",
+      "city": "East Brunswick",
+      "state": "NJ",
+      "country": "United States",
+      "classification": "Class II",
+      "openfda": {
+        "application_number": [
+          "ANDA213446"
+        ],
+        "brand_name": [
+          "AMIODARONE HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "AMIODARONE HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Unichem Pharmaceuticals (USA), Inc."
+        ],
+        "product_ndc": [
+          "29300-359"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "AMIODARONE HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "833528"
+        ],
+        "spl_id": [
+          "ca43a6d6-5537-4881-bf75-b43ade430dd1"
+        ],
+        "spl_set_id": [
+          "a20d0c03-cfda-49d1-88c9-be1bf295bc6c"
+        ],
+        "package_ndc": [
+          "29300-359-05",
+          "29300-359-16"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "976728SY6Z"
+        ]
+      },
+      "product_type": "Drugs",
+      "event_id": "100290",
+      "recalling_firm": "Unichem Pharmaceuticals USA Inc.",
+      "address_1": "1 Tower Center Blvd Ste 2200",
+      "address_2": "",
+      "postal_code": "08816-1145",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "Letter",
+      "distribution_pattern": "U.S. Nationwide",
+      "recall_number": "D-0183-2027",
+      "product_description": "Amiodarone Hydrochloride Tablets, USP, 200 mg, 60 Tablets per bottle, Rx Only, Manufactured by: UNICHEM LABORATORIES LTD., Ind. Area, Meerut Road, Ghaziabad -201 003, India. Manufactured for: UNICHEM LABORATORIES (USA), INC., East Brunswick, NJ 08816.  NDC: 29300-359-16",
+      "product_quantity": "23,850 bottles",
+      "reason_for_recall": "Presence of Foreign Substance",
+      "recall_initiation_date": "20261030",
+      "center_classification_date": "20261113",
+      "report_date": "20261125",
+      "code_info": "Lot #: ZMRH25054; Exp 07/31/2028",
+      "more_code_info": ""
+    },
+    {
+      "status": "Ongoing",
+      "city": "Princeton",
+      "state": "NJ",
+      "country": "United States",
+      "classification": "Class II",
+      "openfda": {
+        "application_number": [
+          "ANDA202803"
+        ],
+        "brand_name": [
+          "SUMATRIPTAN AND NAPROXEN SODIUM"
+        ],
+        "generic_name": [
+          "SUMATRIPTAN AND NAPROXEN SODIUM"
+        ],
+        "manufacturer_name": [
+          "NorthStar RxLLC"
+        ],
+        "product_ndc": [
+          "16714-891"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "SUMATRIPTAN SUCCINATE",
+          "NAPROXEN SODIUM"
+        ],
+        "rxcui": [
+          "849450"
+        ],
+        "spl_id": [
+          "c5920565-605b-45cb-8da9-4d418ec3b356"
+        ],
+        "spl_set_id": [
+          "3f2ec27e-0e96-4028-a1fa-114e6d501464"
+        ],
+        "package_ndc": [
+          "16714-891-01"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0316714891019"
+        ],
+        "unii": [
+          "J8BDZ68989",
+          "9TN87S3A3C"
+        ]
+      },
+      "product_type": "Drugs",
+      "event_id": "100207",
+      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "address_1": "2 Independence Way",
+      "address_2": "",
+      "postal_code": "08540-6620",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "Letter",
+      "distribution_pattern": "Nationwide within the U.S",
+      "recall_number": "D-0187-2027",
+      "product_description": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.",
+      "product_quantity": "3,453 bottles",
+      "reason_for_recall": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "recall_initiation_date": "20261027",
+      "center_classification_date": "20261118",
+      "report_date": "20261125",
+      "code_info": "Lot: Lot DNG0559A, Expires: 5/31/2027",
+      "more_code_info": ""
+    },
+    {
+      "status": "Ongoing",
+      "city": "Fort Myers",
+      "state": "FL",
+      "country": "United States",
+      "classification": "Not Yet Classified",
+      "openfda": {},
+      "product_type": "Drugs",
+      "event_id": "99984",
+      "recalling_firm": "LEESAR, INC",
+      "address_1": "2727 Winkler Ave",
+      "address_2": "",
+      "postal_code": "33901-9358",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "",
+      "distribution_pattern": "Distributed in Florida",
+      "recall_number": "",
+      "product_description": "Succinylcholine Chloride 120 mg/6mL, 20 mg/mL, 10 mL syringe, Rx Only, Injection for IV use, Leesar INC 2727 Winkler Ave Fort Meyers FL 33901, NDC 6898562991",
+      "product_quantity": "1,298 10 mL syringe",
+      "reason_for_recall": "Lack of Assurance of Steriliry: FDA inspection",
+      "recall_initiation_date": "20260923",
+      "report_date": "20261125",
+      "code_info": "Lot #: SUCCI12020260727, BUD 10/25/2026; SUCC12020260729, BUD 10/27/2026; SUCC12020260730, BUD 10/28/2026.",
+      "more_code_info": ""
+    },
+    {
+      "status": "Ongoing",
+      "city": "Princeton",
+      "state": "NJ",
+      "country": "United States",
+      "classification": "Class II",
+      "openfda": {
+        "application_number": [
+          "ANDA202803"
+        ],
+        "brand_name": [
+          "SUMATRIPTAN AND NAPROXEN SODIUM"
+        ],
+        "generic_name": [
+          "SUMATRIPTAN AND NAPROXEN SODIUM"
+        ],
+        "manufacturer_name": [
+          "Sun Pharmaceutical Industries, Inc."
+        ],
+        "product_ndc": [
+          "47335-410"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "SUMATRIPTAN SUCCINATE",
+          "NAPROXEN SODIUM"
+        ],
+        "rxcui": [
+          "849450"
+        ],
+        "spl_id": [
+          "c67d3234-28c7-40a9-a472-87747bb4242a"
+        ],
+        "spl_set_id": [
+          "96ed12a3-fa76-4afd-bee8-1ab19eb607f3"
+        ],
+        "package_ndc": [
+          "47335-410-22",
+          "47335-410-83",
+          "47335-410-88"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0347335410228"
+        ],
+        "unii": [
+          "J8BDZ68989",
+          "9TN87S3A3C"
+        ]
+      },
+      "product_type": "Drugs",
+      "event_id": "100207",
+      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "address_1": "2 Independence Way",
+      "address_2": "",
+      "postal_code": "08540-6620",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "Letter",
+      "distribution_pattern": "Nationwide within the U.S",
+      "recall_number": "D-0186-2027",
+      "product_description": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg,9-count bottle,  Rx only, SUN PHARMA, NDC 47335-410-22.",
+      "product_quantity": "10,296 bottles",
+      "reason_for_recall": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "recall_initiation_date": "20261027",
+      "center_classification_date": "20261118",
+      "report_date": "20261125",
+      "code_info": "Lot: Lot DNG0559B, Expires: 5/31/2027",
+      "more_code_info": ""
+    },
+    {
+      "status": "Ongoing",
+      "city": "Shirley",
+      "state": "NY",
+      "country": "United States",
+      "classification": "Class II",
+      "openfda": {
+        "application_number": [
+          "ANDA080737"
+        ],
+        "brand_name": [
+          "CYANOCOBALAMIN"
+        ],
+        "generic_name": [
+          "CYANOCOBALAMIN"
+        ],
+        "manufacturer_name": [
+          "American Regent, Inc."
+        ],
+        "product_ndc": [
+          "0517-0031",
+          "0517-0032",
+          "0517-0130"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "CYANOCOBALAMIN"
+        ],
+        "rxcui": [
+          "309594"
+        ],
+        "spl_id": [
+          "28421ba1-7e37-429c-9c66-62cc36f5847c"
+        ],
+        "spl_set_id": [
+          "2fb653d6-e2b2-4969-831b-c0dc37b9c0cc"
+        ],
+        "package_ndc": [
+          "0517-0031-01",
+          "0517-0031-25",
+          "0517-0032-01",
+          "0517-0032-25",
+          "0517-0130-01"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0305170031251",
+          "0305170032258"
+        ],
+        "nui": [
+          "M0022794",
+          "N0000175951"
+        ],
+        "pharm_class_cs": [
+          "Vitamin B 12 [CS]"
+        ],
+        "pharm_class_epc": [
+          "Vitamin B12 [EPC]"
+        ],
+        "unii": [
+          "P6YC3EG204"
+        ]
+      },
+      "product_type": "Drugs",
+      "event_id": "100278",
+      "recalling_firm": "American Regent, Inc.",
+      "address_1": "5 Ramsay Rd",
+      "address_2": "",
+      "postal_code": "11967-4701",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit",
+      "distribution_pattern": "Nationwide in the USA.",
+      "recall_number": "D-0190-2027",
+      "product_description": "Cyanocobalamin Injection, USP, 1,000 mcg/mL, 1 mL in a 2mL  Multiple-Dose Vial, Rx only, American Regent, Inc., Shirley, NY 11967, Pack NDC: 0517-0031-25, Vial NDC 0517-0031-01.",
+      "product_quantity": "",
+      "reason_for_recall": "Presence of Particulate Matter: presence of cellulose fiber",
+      "recall_initiation_date": "20261103",
+      "center_classification_date": "20261119",
+      "report_date": "20261125",
+      "code_info": "Lot #: 25431, 25431A, Exp Date: 10/31/2027.",
+      "more_code_info": ""
+    },
+    {
+      "status": "Ongoing",
+      "city": "Pyeongtaek",
+      "state": "",
+      "country": "Korea (the Republic of)",
+      "classification": "Class II",
+      "openfda": {
+        "brand_name": [
+          "FOAMGLE FOAM MOUTHWASH SUPER MINT"
+        ],
+        "generic_name": [
+          "ALLANTOIN"
+        ],
+        "manufacturer_name": [
+          "KMPHARMACEUTICAL CO.,LTD"
+        ],
+        "product_ndc": [
+          "50555-210"
+        ],
+        "product_type": [
+          "HUMAN OTC DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "ALLANTOIN"
+        ],
+        "spl_id": [
+          "352342bf-e2de-3a2c-e063-6294a90a200e"
+        ],
+        "spl_set_id": [
+          "352342bf-e2dd-3a2c-e063-6294a90a200e"
+        ],
+        "package_ndc": [
+          "50555-210-01",
+          "50555-210-02"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "344S277G0Z"
+        ]
+      },
+      "product_type": "Drugs",
+      "event_id": "100319",
+      "recalling_firm": "KM PHARMACEUTICAL CO., LTD.",
+      "address_1": "121 Pyeongtaekangro268beon-Gil",
+      "address_2": "Poseung-Eup",
+      "postal_code": "N/A",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "Letter",
+      "distribution_pattern": "Nationwide in the USA.",
+      "recall_number": "D-0188-2027",
+      "product_description": "foamgle Mouthwash, Super Mint (Allantoin 0.05%), 50 ml/1.69 fl. oz per bottle, Manufacturer & Distributor: KM PHARMACEUTICAL Co., Ltd., 121 Pyeongtaekhang-ro, 268 beon-gil, Poseung-eup, Pyeongtaek, Gyeonggi 17953, South Korea.  NDC Carton: 50555-210-02; NDC Bottle:  50555-210-01",
+      "product_quantity": "11,000 bottles",
+      "reason_for_recall": "cGMP Deviations.",
+      "recall_initiation_date": "20261110",
+      "center_classification_date": "20261119",
+      "report_date": "20261125",
+      "code_info": "Lot #: EF10A, Exp. Date 2028.06.09",
+      "more_code_info": ""
+    },
+    {
+      "status": "Ongoing",
+      "city": "Allentown",
+      "state": "PA",
+      "country": "United States",
+      "classification": "Class II",
+      "openfda": {
+        "application_number": [
+          "NDA019633"
+        ],
+        "brand_name": [
+          "STERILE WATER"
+        ],
+        "generic_name": [
+          "WATER"
+        ],
+        "manufacturer_name": [
+          "B. Braun Medical Inc."
+        ],
+        "product_ndc": [
+          "0264-7385"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "WATER"
+        ],
+        "spl_id": [
+          "ed933e44-2560-495b-879c-99c6a0bf8ba0"
+        ],
+        "spl_set_id": [
+          "8924e52e-8622-4ed6-a061-1908183e0a18"
+        ],
+        "package_ndc": [
+          "0264-7385-50",
+          "0264-7385-60"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "059QF0KO0R"
+        ]
+      },
+      "product_type": "Drugs",
+      "event_id": "100322",
+      "recalling_firm": "B BRAUN MEDICAL INC",
+      "address_1": "861 Marcon Blvd",
+      "address_2": "",
+      "postal_code": "18109-9577",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "Letter",
+      "distribution_pattern": "US Nationwide.",
+      "recall_number": "D-0191-2027",
+      "product_description": "Sterile Water for Injection, USP, 2000 mL, 2L Bag, B. Braun Medical Inc., Bethlehem, PA 18018 USA, NDC 0264-7385-50.",
+      "product_quantity": "",
+      "reason_for_recall": "Lack of Assurance of Sterility",
+      "recall_initiation_date": "20261110",
+      "center_classification_date": "20261119",
+      "report_date": "20261125",
+      "code_info": "Lot # J5P180, Exp Date: 31OCT2028.",
+      "more_code_info": ""
+    },
     {
       "status": "Ongoing",
       "city": "Scottsdale",
@@ -606,11 +1182,11 @@
           true
         ],
         "unii": [
+          "LX22YL083G",
+          "M4I0D6VV5M",
           "TU7HW0W0QT",
           "02F3473H9O",
-          "LX22YL083G",
-          "451W47IQ8X",
-          "M4I0D6VV5M"
+          "451W47IQ8X"
         ]
       },
       "product_type": "Drugs",
@@ -794,11 +1370,11 @@
           true
         ],
         "unii": [
+          "LX22YL083G",
+          "M4I0D6VV5M",
           "TU7HW0W0QT",
           "02F3473H9O",
-          "LX22YL083G",
-          "451W47IQ8X",
-          "M4I0D6VV5M"
+          "451W47IQ8X"
         ]
       },
       "product_type": "Drugs",
@@ -1135,298 +1711,6 @@
       "center_classification_date": "20261030",
       "report_date": "20261111",
       "code_info": "Lot, expiry:  Lot  2040622 , exp 11/9/2026",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Austin",
-      "state": "TX",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "100168",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "address_1": "4303 Victory Dr",
-      "address_2": "",
-      "postal_code": "78704-7507",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "CO, FL, TX",
-      "recall_number": "D-0115-2027",
-      "product_description": "ASCORBIC ACID (MDV) 500MG/ML **50ML**, VMC, Victory Medical Center Pharmacy, Austin Texas",
-      "product_quantity": "192 vials",
-      "reason_for_recall": "Lack of Processing Controls",
-      "recall_initiation_date": "20261019",
-      "center_classification_date": "20261030",
-      "report_date": "20261111",
-      "code_info": "Lot, expiry:  Lot  2022189 , exp 10/20/2026;  Lot  2033408 , exp 11/2/2026;  Lot  2066714 , exp 11/15/2026",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Austin",
-      "state": "TX",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "100168",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "address_1": "4303 Victory Dr",
-      "address_2": "",
-      "postal_code": "78704-7507",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "CO, FL, TX",
-      "recall_number": "D-0130-2027",
-      "product_description": "HYDROXOCOBALAMIN **MDV** 1MG/ML (30ML), VMC, Victory Medical Center Pharmacy, Austin, Texas",
-      "product_quantity": "20 vials",
-      "reason_for_recall": "Lack of Processing Controls",
-      "recall_initiation_date": "20261019",
-      "center_classification_date": "20261030",
-      "report_date": "20261111",
-      "code_info": "Lot, expiry:  Lot  2023206 , exp 10/21/2026",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Austin",
-      "state": "TX",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "100168",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "address_1": "4303 Victory Dr",
-      "address_2": "",
-      "postal_code": "78704-7507",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "CO, FL, TX",
-      "recall_number": "D-0119-2027",
-      "product_description": "BPC-157 (MDV) 5MG/ML **3ML**, VMC, Victory Medical Center Pharmacy, Austin Texas",
-      "product_quantity": "151 vials",
-      "reason_for_recall": "Lack of Processing Controls",
-      "recall_initiation_date": "20261019",
-      "center_classification_date": "20261030",
-      "report_date": "20261111",
-      "code_info": "Lot, expiry:  Lot  2031940 , exp 10/30/2026",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Austin",
-      "state": "TX",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "100168",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "address_1": "4303 Victory Dr",
-      "address_2": "",
-      "postal_code": "78704-7507",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "CO, FL, TX",
-      "recall_number": "D-0133-2027",
-      "product_description": "METHYLCOBALAMIN (MDV) 1MG/ML **1ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
-      "product_quantity": "40 vials",
-      "reason_for_recall": "Lack of Processing Controls",
-      "recall_initiation_date": "20261019",
-      "center_classification_date": "20261030",
-      "report_date": "20261111",
-      "code_info": "Lot, expiry:  Lot  2052620 , exp 10/25/2026",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Austin",
-      "state": "TX",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "100168",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "address_1": "4303 Victory Dr",
-      "address_2": "",
-      "postal_code": "78704-7507",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "CO, FL, TX",
-      "recall_number": "D-0114-2027",
-      "product_description": "ALPHA LIPOIC ACID (MDV) 25MG/ML **30ML**, VMC, Victory Medical Center Pharmacy, Austin Texas",
-      "product_quantity": "10 vials",
-      "reason_for_recall": "Lack of Processing Controls",
-      "recall_initiation_date": "20261019",
-      "center_classification_date": "20261030",
-      "report_date": "20261111",
-      "code_info": "Lot, expiry: Lot 2051563, exp 10/24/2026",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Lawrence",
-      "state": "MA",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {
-        "application_number": [
-          "NDA020171"
-        ],
-        "brand_name": [
-          "DELFLEX"
-        ],
-        "generic_name": [
-          "DEXTROSE MONOHYDRATE, SODIUM CHLORIDE, SODIUM LACTATE, CALCIUM CHLORIDE, MAGNESIUM CHLORIDE"
-        ],
-        "manufacturer_name": [
-          "Fresenius Medical Care de Mexico, S.A. de C.V."
-        ],
-        "product_ndc": [
-          "46163-206",
-          "46163-209",
-          "46163-212"
-        ],
-        "product_type": [
-          "HUMAN PRESCRIPTION DRUG"
-        ],
-        "route": [
-          "INTRAPERITONEAL"
-        ],
-        "substance_name": [
-          "DEXTROSE MONOHYDRATE",
-          "SODIUM CHLORIDE",
-          "SODIUM LACTATE",
-          "CALCIUM CHLORIDE",
-          "MAGNESIUM CHLORIDE"
-        ],
-        "spl_id": [
-          "5f14959c-adcd-923c-e063-6294a90ab6de"
-        ],
-        "spl_set_id": [
-          "a98facd6-9daa-4d37-8209-63a0599dbfaa"
-        ],
-        "package_ndc": [
-          "46163-209-92",
-          "46163-209-94",
-          "46163-209-95",
-          "46163-212-95",
-          "46163-212-92",
-          "46163-212-94",
-          "46163-206-92",
-          "46163-206-94",
-          "46163-206-95"
-        ],
-        "is_original_packager": [
-          true
-        ],
-        "unii": [
-          "TU7HW0W0QT",
-          "02F3473H9O",
-          "LX22YL083G",
-          "451W47IQ8X",
-          "M4I0D6VV5M"
-        ]
-      },
-      "product_type": "Drugs",
-      "event_id": "100130",
-      "recalling_firm": "Fresenius Medical Care Renal Therapies Group, LLC",
-      "address_1": "350 Merrimack St",
-      "address_2": "",
-      "postal_code": "01843-1748",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "Nationwide in the USA.",
-      "recall_number": "D-0167-2027",
-      "product_description": "DELFLEX Peritoneal Dialysis Solution with 1.5% Dextrose, Low Magnesium/ Low Calcium and Attached stay safe Exchange Set, 2,000 mL - Single Dose Bag, Sterile and Non-Pyrogenic, Rx only, CAT.NO. 054-20221.  Fresenius Medical Care, Renal Therapies Group, LLC, Lawrence, MA 01843. NDC 46163-206-92",
-      "product_quantity": "4,232 cases (5 bags per case)",
-      "reason_for_recall": "Lack of Assurance of Sterility:complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.",
-      "recall_initiation_date": "20261014",
-      "center_classification_date": "20261103",
-      "report_date": "20261111",
-      "code_info": "Lot #:  25JGPD045, Lot 25JGPD046, Lot 25JGPD060, Exp 1/31/2027; 25KGPD057, Exp 2/28/2027.",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Austin",
-      "state": "TX",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "100168",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "address_1": "4303 Victory Dr",
-      "address_2": "",
-      "postal_code": "78704-7507",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "CO, FL, TX",
-      "recall_number": "D-0151-2027",
-      "product_description": "TIRZEPATIDE/L-CARNITINE (MDV) 25/50MG/ML **8ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
-      "product_quantity": "56 vials",
-      "reason_for_recall": "Lack of Processing Controls",
-      "recall_initiation_date": "20261019",
-      "center_classification_date": "20261030",
-      "report_date": "20261111",
-      "code_info": "Lot, expiry:  Lot  2027785 , exp 10/27/2026;  Lot  2040537 , exp 11/2/2026;  Lot  2059733 , exp 11/3/2026",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Austin",
-      "state": "TX",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "100168",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "address_1": "4303 Victory Dr",
-      "address_2": "",
-      "postal_code": "78704-7507",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "CO, FL, TX",
-      "recall_number": "D-0146-2027",
-      "product_description": "THYMOSIN BETA-500 (MDV) 10MG/ML **3ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
-      "product_quantity": "15 vials",
-      "reason_for_recall": "Lack of Processing Controls",
-      "recall_initiation_date": "20261019",
-      "center_classification_date": "20261030",
-      "report_date": "20261111",
-      "code_info": "Lot, expiry:  Lot  2032275 , exp 10/30/2026",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Austin",
-      "state": "TX",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "100168",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "address_1": "4303 Victory Dr",
-      "address_2": "",
-      "postal_code": "78704-7507",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "CO, FL, TX",
-      "recall_number": "D-0137-2027",
-      "product_description": "MPT-141/NIACINAMIDE 50/2MG/ML (MDV) **3ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
-      "product_quantity": "46 vials",
-      "reason_for_recall": "Lack of Processing Controls",
-      "recall_initiation_date": "20261019",
-      "center_classification_date": "20261030",
-      "report_date": "20261111",
-      "code_info": "Lot, expiry:  Lot  2054825 , exp 10/27/2026;  Lot  2072131 , exp 11/22/2026",
       "more_code_info": ""
     }
   ]

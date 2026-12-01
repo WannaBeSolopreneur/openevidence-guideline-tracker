@@ -139,6 +139,10 @@
     "looked_up_at": "2026-11-20 19:49:38",
     "rxcui": "1488564"
   },
+  "dasatinib": {
+    "looked_up_at": "2026-12-01 01:32:11",
+    "rxcui": "475342"
+  },
   "dexamethasone": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "3264"
@@ -471,6 +475,10 @@
     "looked_up_at": "2026-11-17 20:39:49",
     "rxcui": "8787"
   },
+  "quetiapine": {
+    "looked_up_at": "2026-12-01 01:32:11",
+    "rxcui": "51272"
+  },
   "risperidone": {
     "looked_up_at": "2026-11-20 19:49:38",
     "rxcui": "35636"
@@ -514,6 +522,10 @@
   "succinylcholine": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "10154"
+  },
+  "sumatriptan": {
+    "looked_up_at": "2026-12-01 01:32:11",
+    "rxcui": "37418"
   },
   "tacrolimus": {
     "looked_up_at": "2026-11-06 17:17:20",
