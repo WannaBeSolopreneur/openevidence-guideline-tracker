@@ -59,6 +59,10 @@
     "looked_up_at": "2026-11-26 21:11:56",
     "rxcui": "60819"
   },
+  "bortezomib": {
+    "looked_up_at": "2026-12-02 10:29:08",
+    "rxcui": "358258"
+  },
   "buprenorphine": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "1819"
@@ -294,6 +298,10 @@
   "labetalol": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "6185"
+  },
+  "lansoprazole": {
+    "looked_up_at": "2026-12-02 10:29:08",
+    "rxcui": "17128"
   },
   "letrozole": {
     "looked_up_at": "2026-11-18 20:14:06",

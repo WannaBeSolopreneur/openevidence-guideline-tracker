@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-01 01:32:11",
+  "fetched_at": "2026-12-02 10:29:08",
   "counts": {
-    "openfda_label": 80,
+    "openfda_label": 70,
     "openfda_enforcement": 68,
     "federal_register": 80,
     "cdc_mmwr": 40
   },
-  "rxnorm_cached": 152,
-  "rxnorm_lookups_this_run": 3,
+  "rxnorm_cached": 154,
+  "rxnorm_lookups_this_run": 2,
   "dropped": [
     "USPSTF. The public API requires a key and the keyless response is only a warning.",
     "Legacy CDC MMWR RSS at cdc.gov/mmwr/rss/mmwr.xml. The newest item is from 2018."
