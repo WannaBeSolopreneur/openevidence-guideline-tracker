@@ -45,8 +45,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-12-02",
-      "days_elapsed": 3,
+      "as_of": "2026-12-03",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -58,17 +58,17 @@ window.SITE_DATA = {
       "unit": "hours",
       "metric_kind": "snapshot",
       "direction": "lower",
-      "current_value": 130.0,
+      "current_value": 10.0,
       "target_value": 48.0,
-      "current_label": "130 hours",
+      "current_label": "10 hours",
       "target_label": "48 hours",
-      "progress_ratio": 0.36923076923076925,
+      "progress_ratio": 4.8,
       "pace_ratio": null,
-      "status": "behind",
-      "status_label": "Behind",
+      "status": "on_track",
+      "status_label": "On track",
       "sort_order": 2,
-      "as_of": "2026-12-02",
-      "days_elapsed": 3,
+      "as_of": "2026-12-03",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -89,8 +89,8 @@ window.SITE_DATA = {
       "status": "at_risk",
       "status_label": "At risk",
       "sort_order": 3,
-      "as_of": "2026-12-02",
-      "days_elapsed": 3,
+      "as_of": "2026-12-03",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,21 +98,21 @@ window.SITE_DATA = {
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 3 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 4 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
-      "current_value": 1.0,
+      "current_value": 2.0,
       "target_value": 4.0,
-      "current_label": "1",
+      "current_label": "2",
       "target_label": "4",
-      "progress_ratio": 0.25,
-      "pace_ratio": 0.42857142857142855,
-      "status": "behind",
-      "status_label": "Behind",
+      "progress_ratio": 0.5,
+      "pace_ratio": 0.5714285714285714,
+      "status": "at_risk",
+      "status_label": "At risk",
       "sort_order": 4,
-      "as_of": "2026-12-02",
-      "days_elapsed": 3,
+      "as_of": "2026-12-03",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,7 +122,7 @@ window.SITE_DATA = {
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-02T10:29:08Z",
+      "fetched_at": "2026-12-03T14:48:47Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
@@ -131,7 +131,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-02T10:29:08Z",
+      "fetched_at": "2026-12-03T14:48:47Z",
       "record_count": 70,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
@@ -140,7 +140,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-02T10:29:08Z",
+      "fetched_at": "2026-12-03T14:48:47Z",
       "record_count": 68,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,11 +149,11 @@ window.SITE_DATA = {
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-02T10:29:08Z",
+      "fetched_at": "2026-12-03T14:48:47Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
-      "latest_published_at": "2026-12-02T00:00:00Z"
+      "latest_published_at": "2026-12-03T00:00:00Z"
     }
   ],
   "actions": [
@@ -214,6 +214,32 @@ window.SITE_DATA = {
     }
   ],
   "feed": [
+    {
+      "item_id": "federal_register:2026-24478",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-03T00:00:00Z",
+      "title": "E6(R3) Good Clinical Practice: Annex 2, International Council for Harmonisation, Guidance for Industry, Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled \"E6(R3) Good Clinical Practice: Annex 2.\" The guidance was prepared under the auspices of the International Council for Harmonisation of Technical Requirements",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24478/e6r3-good-clinical-practice-annex-2-international-council-for-harmonisation-guidance-for-industry",
+      "high_impact": 1,
+      "impact_reason": "FDA guidance",
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24479",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-03T00:00:00Z",
+      "title": "Section 505(b)(2) Applications Proposing Nonprescription Use, Request for Information",
+      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing a request for information from the public regarding new drug applications (NDAs) submitted pursuant to section 505(b)(2) of the Federal Food, Drug, and Cosmetic Act (FD&C Act) that propose nonprescription",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24479/section-505b2-applications-proposing-nonprescription-use-request-for-information",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
     {
       "item_id": "federal_register:2026-24391",
       "source_id": "federal_register",
@@ -577,32 +603,6 @@ window.SITE_DATA = {
       "impact_reason": null,
       "area": "Not coded",
       "code_label": "RxNorm 2019 carbidopa. RxNorm 6375 levodopa"
-    },
-    {
-      "item_id": "openfda_label:8c380328-127b-4ca6-bf56-ef461e704471",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-11-26T00:00:00Z",
-      "title": "TRIAMCINOLONE ACETONIDE",
-      "summary": "INDICATIONS AND USAGE Triamcinolone Acetonide Ointment 0.1% and 0.5% are indicated for the relief of the inflammatory and pruritic manifestations of corticosteroid-responsive dermatoses.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8c380328-127b-4ca6-bf56-ef461e704471",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:9cdb156f-7a99-413e-b49a-ffafaf9e93fe",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-11-26T00:00:00Z",
-      "title": "CEFIXIME",
-      "summary": "1 INDICATIONS AND USAGE Cefixime is a cephalosporin antibacterial drug indicated in the treatment of adults and pediatric patients six months and older with the following infections: Uncomplicated Urinary Tract Infections ( 1.1 ) Pharyngitis and Tonsillitis ( 1.3 ) Acute",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9cdb156f-7a99-413e-b49a-ffafaf9e93fe",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
     }
   ],
   "areas": [
@@ -878,7 +878,7 @@ window.SITE_DATA = {
       "week_start": "2026-10-19",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 4
+      "item_count": 2
     },
     {
       "week_start": "2026-10-26",
@@ -1022,7 +1022,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-30",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 11
+      "item_count": 13
     }
   ],
   "counts": [
@@ -1077,5 +1077,5 @@ window.SITE_DATA = {
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-02T10:29:08Z"
+  "generated_at": "2026-12-03T14:48:47Z"
 };

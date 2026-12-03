@@ -3,11 +3,11 @@
     "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
     "terms": "https://open.fda.gov/terms/",
     "license": "https://open.fda.gov/license/",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-03",
     "results": {
       "skip": 0,
       "limit": 60,
-      "total": 8536
+      "total": 8465
     }
   },
   "results": [
@@ -1945,8 +1945,8 @@
           "0382638121037"
         ],
         "unii": [
-          "TS63EW8X6F",
-          "786Z46389E"
+          "786Z46389E",
+          "TS63EW8X6F"
         ]
       }
     },
@@ -2119,8 +2119,8 @@
           "Amino Acids, Aromatic [CS]"
         ],
         "unii": [
-          "MNX7R8C5VO",
-          "46627O600J"
+          "46627O600J",
+          "MNX7R8C5VO"
         ]
       }
     },
@@ -7918,10 +7918,10 @@
           "0370010115033"
         ],
         "unii": [
-          "O1ZPV620O4",
-          "6DPV8NK46S",
           "G83415V073",
-          "JJ768O327N"
+          "O1ZPV620O4",
+          "JJ768O327N",
+          "6DPV8NK46S"
         ]
       }
     },
@@ -8382,8 +8382,8 @@
           "0360290066019"
         ],
         "unii": [
-          "TS63EW8X6F",
-          "786Z46389E"
+          "786Z46389E",
+          "TS63EW8X6F"
         ]
       }
     }
