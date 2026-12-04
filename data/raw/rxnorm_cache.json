@@ -39,6 +39,10 @@
     "looked_up_at": "2026-11-10 19:30:05",
     "rxcui": "89013"
   },
+  "atomoxetine": {
+    "looked_up_at": "2026-12-04 20:32:39",
+    "rxcui": "38400"
+  },
   "atorvastatin": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "83367"
@@ -86,6 +90,10 @@
   "carboplatin": {
     "looked_up_at": "2026-11-10 19:30:05",
     "rxcui": "40048"
+  },
+  "carvedilol": {
+    "looked_up_at": "2026-12-04 20:32:39",
+    "rxcui": "20352"
   },
   "celecoxib": {
     "looked_up_at": "2026-11-20 19:49:38",
@@ -215,6 +223,14 @@
     "looked_up_at": "2026-11-13 19:24:58",
     "rxcui": "4278"
   },
+  "febuxostat": {
+    "looked_up_at": "2026-12-04 20:32:39",
+    "rxcui": "73689"
+  },
+  "fentanyl": {
+    "looked_up_at": "2026-12-04 20:32:39",
+    "rxcui": "4337"
+  },
   "filgrastim": {
     "looked_up_at": "2026-11-21 18:55:00",
     "rxcui": "68442"
@@ -255,6 +271,10 @@
     "looked_up_at": "2026-11-12 19:42:59",
     "rxcui": "4832"
   },
+  "haloperidol": {
+    "looked_up_at": "2026-12-04 20:32:39",
+    "rxcui": "5093"
+  },
   "heparin": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "235473"
@@ -274,6 +294,10 @@
   "ibuprofen": {
     "looked_up_at": "2026-11-13 19:24:58",
     "rxcui": "5640"
+  },
+  "imatinib": {
+    "looked_up_at": "2026-12-04 20:32:39",
+    "rxcui": "282388"
   },
   "insulin": {
     "looked_up_at": "2026-11-27 20:55:11",
@@ -395,6 +419,10 @@
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "15996"
   },
+  "montelukast": {
+    "looked_up_at": "2026-12-04 20:32:39",
+    "rxcui": "88249"
+  },
   "morphine": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "7052"
@@ -430,6 +458,10 @@
   "oxytocin": {
     "looked_up_at": "2026-11-10 19:30:05",
     "rxcui": "7824"
+  },
+  "paclitaxel": {
+    "looked_up_at": "2026-12-04 20:32:39",
+    "rxcui": "56946"
   },
   "pantoprazole": {
     "looked_up_at": "2026-11-06 17:17:20",
@@ -503,6 +535,10 @@
     "looked_up_at": "2026-11-21 18:55:00",
     "rxcui": "301542"
   },
+  "sacubitril": {
+    "looked_up_at": "2026-12-04 20:32:39",
+    "rxcui": "1656328"
+  },
   "semaglutide": {
     "looked_up_at": "2026-11-17 20:39:49",
     "rxcui": "1991302"
@@ -534,6 +570,10 @@
   "sumatriptan": {
     "looked_up_at": "2026-12-01 01:32:11",
     "rxcui": "37418"
+  },
+  "sunitinib": {
+    "looked_up_at": "2026-12-04 20:32:39",
+    "rxcui": "357977"
   },
   "tacrolimus": {
     "looked_up_at": "2026-11-06 17:17:20",
