@@ -45,8 +45,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-12-04",
-      "days_elapsed": 5,
+      "as_of": "2026-12-05",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -67,8 +67,8 @@ window.SITE_DATA = {
       "status": "behind",
       "status_label": "Behind",
       "sort_order": 2,
-      "as_of": "2026-12-04",
-      "days_elapsed": 5,
+      "as_of": "2026-12-05",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -89,8 +89,8 @@ window.SITE_DATA = {
       "status": "at_risk",
       "status_label": "At risk",
       "sort_order": 3,
-      "as_of": "2026-12-04",
-      "days_elapsed": 5,
+      "as_of": "2026-12-05",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,7 +98,7 @@ window.SITE_DATA = {
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 5 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 6 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
@@ -107,12 +107,12 @@ window.SITE_DATA = {
       "current_label": "32",
       "target_label": "4",
       "progress_ratio": 8.0,
-      "pace_ratio": 0.7142857142857143,
+      "pace_ratio": 0.8571428571428571,
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 4,
-      "as_of": "2026-12-04",
-      "days_elapsed": 5,
+      "as_of": "2026-12-05",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,7 +122,7 @@ window.SITE_DATA = {
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-04T20:32:39Z",
+      "fetched_at": "2026-12-05T20:07:44Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
@@ -131,7 +131,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-04T20:32:39Z",
+      "fetched_at": "2026-12-05T20:07:44Z",
       "record_count": 63,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
@@ -140,7 +140,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-04T20:32:39Z",
+      "fetched_at": "2026-12-05T20:07:44Z",
       "record_count": 68,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,11 +149,11 @@ window.SITE_DATA = {
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-04T20:32:39Z",
+      "fetched_at": "2026-12-05T20:07:44Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
-      "latest_published_at": "2026-12-04T00:00:00Z"
+      "latest_published_at": "2026-12-07T00:00:00Z"
     }
   ],
   "actions": [
@@ -214,6 +214,45 @@ window.SITE_DATA = {
     }
   ],
   "feed": [
+    {
+      "item_id": "federal_register:2026-24746",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-07T00:00:00Z",
+      "title": "Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments, Guidance for Industry, Availability",
+      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance for industry titled \"Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments.\" This guidance document",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24746/compliance-policy-for-registration-and-product-listing-for-owners-and-operators-of-domestic-tobacco",
+      "high_impact": 1,
+      "impact_reason": "FDA guidance",
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24752",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-07T00:00:00Z",
+      "title": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised), Draft Guidance for Industry, Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled \"Providing Submissions in Electronic Format--Postmarketing Safety Reports (Revised).\" This draft revises the final guidance, which was issued in April 2022,",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24752/providing-submissions-in-electronic-format-postmarketing-safety-reports-revised-draft-guidance-for",
+      "high_impact": 1,
+      "impact_reason": "FDA guidance",
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24756",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-07T00:00:00Z",
+      "title": "Agency Information Collection Activities: Proposed Collection, Comment Request",
+      "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24756/agency-information-collection-activities-proposed-collection-comment-request",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
     {
       "item_id": "federal_register:2026-24579",
       "source_id": "federal_register",
@@ -564,45 +603,6 @@ window.SITE_DATA = {
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:88af3365-1145-45a1-ab0f-1c794f0c13db",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "METFORMIN HYDROCHLORIDE",
-      "summary": "WARNING: LACTIC ACIDOSIS Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias. The onset of metformin-associated lactic acidosis is often subtle, accompanied only by nonspecific symptoms such",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88af3365-1145-45a1-ab0f-1c794f0c13db",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Diabetes and metabolism",
-      "code_label": "ICD-10 E11.9 Type 2 diabetes mellitus without complications. RxNorm 6809 metformin"
-    },
-    {
-      "item_id": "openfda_label:8bfdc739-51b4-4914-9a60-923e83762307",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "HALOPERIDOL",
-      "summary": "WARNING Increased Mortality in Elderly Patients With Dementia-Related Psychosis Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death. Analyses of seventeen placebo-controlled trials (modal duration of 10 weeks),",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bfdc739-51b4-4914-9a60-923e83762307",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Not coded",
-      "code_label": "RxNorm 5093 haloperidol"
-    },
-    {
-      "item_id": "openfda_label:9483f06f-d725-0928-32a7-63aa12426740",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "PEMETREXED DISODIUM",
-      "summary": "1 INDICATIONS AND USAGE Pemetrexed for injection is a folate analog metabolic inhibitor indicated: in combination with pembrolizumab and platinum chemotherapy, for the initial treatment of patients with metastatic non-squamous non-small cell lung cancer (NSCLC), with no EGFR or",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9483f06f-d725-0928-32a7-63aa12426740",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Cancer",
-      "code_label": "ICD-10 C34.90 Malignant neoplasm of unspecified part of unspecified bronchus or lung. RxNorm 2555 cisplatin. RxNorm 1547545 pembrolizumab"
     }
   ],
   "areas": [
@@ -902,7 +902,7 @@ window.SITE_DATA = {
       "week_start": "2026-10-26",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 10
+      "item_count": 8
     },
     {
       "week_start": "2026-11-02",
@@ -926,7 +926,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-02",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 14
+      "item_count": 13
     },
     {
       "week_start": "2026-11-09",
@@ -1077,5 +1077,5 @@ window.SITE_DATA = {
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-04T20:32:39Z"
+  "generated_at": "2026-12-05T20:07:44Z"
 };
