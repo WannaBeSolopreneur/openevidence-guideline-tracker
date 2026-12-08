@@ -45,8 +45,8 @@
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-12-06",
-      "days_elapsed": 7,
+      "as_of": "2026-12-08",
+      "days_elapsed": 2,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -58,17 +58,17 @@
       "unit": "hours",
       "metric_kind": "snapshot",
       "direction": "lower",
-      "current_value": 92.0,
+      "current_value": 133.0,
       "target_value": 48.0,
-      "current_label": "92 hours",
+      "current_label": "133 hours",
       "target_label": "48 hours",
-      "progress_ratio": 0.5217391304347826,
+      "progress_ratio": 0.3609022556390977,
       "pace_ratio": null,
       "status": "behind",
       "status_label": "Behind",
       "sort_order": 2,
-      "as_of": "2026-12-06",
-      "days_elapsed": 7,
+      "as_of": "2026-12-08",
+      "days_elapsed": 2,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -80,17 +80,17 @@
       "unit": "percent",
       "metric_kind": "snapshot",
       "direction": "higher",
-      "current_value": 0.36254980079681276,
+      "current_value": 0.39215686274509803,
       "target_value": 0.4,
-      "current_label": "36.3%",
+      "current_label": "39.2%",
       "target_label": "40%",
-      "progress_ratio": 0.9063745019920318,
+      "progress_ratio": 0.9803921568627451,
       "pace_ratio": null,
-      "status": "at_risk",
-      "status_label": "At risk",
+      "status": "on_track",
+      "status_label": "On track",
       "sort_order": 3,
-      "as_of": "2026-12-06",
-      "days_elapsed": 7,
+      "as_of": "2026-12-08",
+      "days_elapsed": 2,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,21 +98,21 @@
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 7 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 2 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
-      "current_value": 32.0,
+      "current_value": 2.0,
       "target_value": 4.0,
-      "current_label": "32",
+      "current_label": "2",
       "target_label": "4",
-      "progress_ratio": 8.0,
-      "pace_ratio": 1.0,
+      "progress_ratio": 0.5,
+      "pace_ratio": 0.2857142857142857,
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 4,
-      "as_of": "2026-12-06",
-      "days_elapsed": 7,
+      "as_of": "2026-12-08",
+      "days_elapsed": 2,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,7 +122,7 @@
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-06T20:08:04Z",
+      "fetched_at": "2026-12-08T01:38:06Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
@@ -131,25 +131,25 @@
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-06T20:08:04Z",
-      "record_count": 63,
+      "fetched_at": "2026-12-08T01:38:06Z",
+      "record_count": 68,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
-      "latest_published_at": "2026-12-01T00:00:00Z"
+      "latest_published_at": "2026-12-07T00:00:00Z"
     },
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-06T20:08:04Z",
-      "record_count": 68,
+      "fetched_at": "2026-12-08T01:38:06Z",
+      "record_count": 67,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
-      "latest_published_at": "2026-11-25T00:00:00Z"
+      "latest_published_at": "2026-12-02T00:00:00Z"
     },
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-06T20:08:04Z",
+      "fetched_at": "2026-12-08T01:38:06Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
@@ -158,57 +158,57 @@
   ],
   "actions": [
     {
-      "action_id": "openfda_label:286d959a-51cb-4dbd-a3e8-1ea2f00b54c7",
-      "item_id": "openfda_label:286d959a-51cb-4dbd-a3e8-1ea2f00b54c7",
+      "action_id": "openfda_label:cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+      "item_id": "openfda_label:cfa0d79a-843c-4b88-95a1-e9511d649ca1",
       "source_name": "FDA labels",
-      "title": "METFORMIN HYDROCHLORIDE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=286d959a-51cb-4dbd-a3e8-1ea2f00b54c7",
+      "title": "Klonopin (CLONAZEPAM)",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-03T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 1
     },
     {
-      "action_id": "openfda_label:4b915436-1699-4e37-9af4-718f742de006",
-      "item_id": "openfda_label:4b915436-1699-4e37-9af4-718f742de006",
+      "action_id": "openfda_label:50fcf452-2d21-493e-a1dd-0c6ea9ac6184",
+      "item_id": "openfda_label:50fcf452-2d21-493e-a1dd-0c6ea9ac6184",
       "source_name": "FDA labels",
-      "title": "SACUBITRIL AND VALSARTAN",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b915436-1699-4e37-9af4-718f742de006",
+      "title": "LAMOTRIGINE",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50fcf452-2d21-493e-a1dd-0c6ea9ac6184",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 2
     },
     {
-      "action_id": "openfda_label:86461915-9bc1-43d4-8d92-6eef3e56bd90",
-      "item_id": "openfda_label:86461915-9bc1-43d4-8d92-6eef3e56bd90",
+      "action_id": "openfda_label:7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
+      "item_id": "openfda_label:7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
       "source_name": "FDA labels",
-      "title": "DICLOFENAC POTASSIUM",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86461915-9bc1-43d4-8d92-6eef3e56bd90",
+      "title": "TESTOSTERONE GEL, 1%",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 3
     },
     {
-      "action_id": "openfda_label:88af3365-1145-45a1-ab0f-1c794f0c13db",
-      "item_id": "openfda_label:88af3365-1145-45a1-ab0f-1c794f0c13db",
+      "action_id": "openfda_label:be023bca-511e-4801-bd2b-e30dd1408772",
+      "item_id": "openfda_label:be023bca-511e-4801-bd2b-e30dd1408772",
       "source_name": "FDA labels",
       "title": "METFORMIN HYDROCHLORIDE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88af3365-1145-45a1-ab0f-1c794f0c13db",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be023bca-511e-4801-bd2b-e30dd1408772",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 4
     },
     {
-      "action_id": "openfda_label:8bfdc739-51b4-4914-9a60-923e83762307",
-      "item_id": "openfda_label:8bfdc739-51b4-4914-9a60-923e83762307",
+      "action_id": "openfda_label:cd2ca915-5672-440d-a14e-b4d3b6a522f3",
+      "item_id": "openfda_label:cd2ca915-5672-440d-a14e-b4d3b6a522f3",
       "source_name": "FDA labels",
-      "title": "HALOPERIDOL",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bfdc739-51b4-4914-9a60-923e83762307",
+      "title": "CLINDAMYCIN HYDROCHLORIDE",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd2ca915-5672-440d-a14e-b4d3b6a522f3",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 5
     }
@@ -252,6 +252,19 @@
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
+    },
+    {
+      "item_id": "openfda_label:7951139c-b271-45a4-b523-34b23800917b",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-07T00:00:00Z",
+      "title": "APRISO (MESALAMINE)",
+      "summary": "1 INDICATIONS AND USAGE APRISO ® is indicated for the maintenance of remission of ulcerative colitis in adults. APRISO is an aminosalicylate indicated for the maintenance of remission of ulcerative colitis in adults. ( 1 )",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7951139c-b271-45a4-b523-34b23800917b",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": "RxNorm 52582 mesalamine"
     },
     {
       "item_id": "federal_register:2026-24579",
@@ -371,6 +384,32 @@
       "code_label": ""
     },
     {
+      "item_id": "openfda_label:ce3ef5cf-3087-4d92-9d94-9eb8287228db",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-03T00:00:00Z",
+      "title": "VFEND (VORICONAZOLE)",
+      "summary": "1 INDICATIONS AND USAGE VFEND is an azole antifungal indicated for the treatment of adults and pediatric patients 2 years of age and older with: • Invasive aspergillosis ( 1.1 ) • Candidemia in non-neutropenics and other deep tissue Candida infections ( 1.2 ) • Esophageal",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ce3ef5cf-3087-4d92-9d94-9eb8287228db",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "openfda_label:cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-03T00:00:00Z",
+      "title": "Klonopin (CLONAZEPAM)",
+      "summary": "WARNING: RISKS FROM CONCOMITANT USE WITH OPIOIDS, ABUSE, MISUSE, AND ADDICTION, and DEPENDENCE AND WITHDRAWAL REACTIONS Concomitant use of benzodiazepines and opioids may result in profound sedation, respiratory depression, coma, and death. Reserve concomitant prescribing of",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Not coded",
+      "code_label": "RxNorm 2598 clonazepam"
+    },
+    {
       "item_id": "federal_register:2026-24391",
       "source_id": "federal_register",
       "source_name": "Federal Register",
@@ -423,182 +462,143 @@
       "code_label": ""
     },
     {
-      "item_id": "federal_register:2026-24352",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "Proposed Information Collection Activity, Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants Community Needs and Readiness Assessment Guidance and Implementation",
-      "summary": "The Administration for Children and Families (ACF), Office of Early Childhood Development (ECD), is requesting revisions to the Tribal Maternal, Infant, and Early Childhood Home Visiting (MIECHV) Program: Development and Implementation Grants (DIG) Community Needs and Readiness",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24352/proposed-information-collection-activity-tribal-maternal-infant-and-early-childhood-home-visiting",
+      "item_id": "openfda_enforcement:D-0194-2027",
+      "source_id": "openfda_enforcement",
+      "source_name": "FDA recalls",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bottles, Rx only, Manufactured by: Adare Pharmaceuticals Inc., Vandalia, OH 04377, Distributed by:",
+      "summary": "Presence of Foreign Substance: metal contamination identified as austenitic stainless steel",
+      "source_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0194-2027\"&limit=1",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
-      "code_label": ""
+      "code_label": "RxNorm 856481 propranolol hydrochloride. RxNorm 856460 propranolol hydrochloride. RxNorm 856535 propranolol hydrochloride"
     },
     {
-      "item_id": "openfda_label:21caded0-2ed7-4f7d-9856-27ef7c1a47c8",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "OXCARBAZEPINE",
-      "summary": "1 INDICATIONS AND USAGE Oxcarbazepine extended-release tablets are indicated for the treatment of partial-onset seizures in patients 6 years of age and older. Oxcarbazepine extended-release tablets are indicated for the treatment of partial-onset seizures in patients 6 years of",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21caded0-2ed7-4f7d-9856-27ef7c1a47c8",
+      "item_id": "openfda_enforcement:D-0195-2027",
+      "source_id": "openfda_enforcement",
+      "source_name": "FDA recalls",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217. NDC",
+      "summary": "Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities.",
+      "source_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:\"D-0195-2027\"&limit=1",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
-      "code_label": ""
+      "code_label": "RxNorm 1049618 oxycodone hydrochloride. RxNorm 1049621 oxycodone hydrochloride. RxNorm 1049611 oxycodone hydrochloride"
     },
     {
-      "item_id": "openfda_label:286d959a-51cb-4dbd-a3e8-1ea2f00b54c7",
+      "item_id": "openfda_label:225d0d8e-964d-4539-9157-33e9feeb10bc",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "METFORMIN HYDROCHLORIDE",
-      "summary": "WARNING: LACTIC ACIDOSIS Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias. The onset of metformin-associated lactic acidosis is often subtle, accompanied only by nonspecific symptoms such",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=286d959a-51cb-4dbd-a3e8-1ea2f00b54c7",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Diabetes and metabolism",
-      "code_label": "ICD-10 E11.9 Type 2 diabetes mellitus without complications. RxNorm 6809 metformin"
-    },
-    {
-      "item_id": "openfda_label:3f733d7f-1213-4534-9433-0eb99a5abc2c",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "MODAFINIL",
-      "summary": "1 INDICATIONS AND USAGE Modafinil tablets are indicated to improve wakefulness in adult patients with excessive sleepiness associated with narcolepsy, obstructive sleep apnea (OSA), or shift work disorder (SWD). Limitations of Use In OSA, modafinil tablets are indicated to treat",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f733d7f-1213-4534-9433-0eb99a5abc2c",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:468105b9-48b3-4477-82c7-e7fb92460e28",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "Ertapenem (ERTAPENEM SODIUM)",
-      "summary": "1 INDICATIONS AND USAGE Ertapenem for injection is a penem antibacterial indicated in adult patients and pediatric patients (3 months of age and older) for the treatment of the following moderate to severe infections caused by susceptible bacteria: Complicated intra-abdominal",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=468105b9-48b3-4477-82c7-e7fb92460e28",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "BETAMETHASONE SODIUM PHOSPHATE AND BETAMETHASONE ACETATE",
+      "summary": "INDICATIONS AND USAGE When oral therapy is not feasible, the intramuscular use of Betamethasone Sodium Phosphate and Betamethasone Acetate Injectable Suspension is indicated as follows: Allergic States: Control of severe or incapacitating allergic conditions intractable to",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=225d0d8e-964d-4539-9157-33e9feeb10bc",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Lung",
-      "code_label": "ICD-10 J18.9 Pneumonia unspecified organism"
+      "code_label": "ICD-10 J45.909 Unspecified asthma uncomplicated"
     },
     {
-      "item_id": "openfda_label:4b915436-1699-4e37-9af4-718f742de006",
+      "item_id": "openfda_label:50fcf452-2d21-493e-a1dd-0c6ea9ac6184",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "SACUBITRIL AND VALSARTAN",
-      "summary": "WARNING: FETAL TOXICITY • When pregnancy is detected, discontinue sacubitril and valsartan tablets as soon as possible ( 5.1 ) • Drugs that act directly on the renin-angiotensin system can cause injury and death to the developing fetus ( 5.1 ) WARNING: FETAL TOXICITY See full",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b915436-1699-4e37-9af4-718f742de006",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "LAMOTRIGINE",
+      "summary": "WARNING: SERIOUS SKIN RASHES Lamotrigine can cause serious rashes requiring hospitalization and discontinuation of treatment. The incidence of these rashes, which have included Stevens-Johnson syndrome, is approximately 0.3% to 0.8% in pediatric patients (aged 2 to 17 years) and",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50fcf452-2d21-493e-a1dd-0c6ea9ac6184",
       "high_impact": 1,
       "impact_reason": "Boxed warning",
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I50.9 Heart failure unspecified. RxNorm 1656328 sacubitril. RxNorm 69749 valsartan"
+      "area": "Brain and nerves",
+      "code_label": "ICD-10 G40.909 Epilepsy unspecified not intractable without status epilepticus. RxNorm 2002 carbamazepine. RxNorm 28439 lamotrigine. RxNorm 8183 phenytoin"
     },
     {
-      "item_id": "openfda_label:4ba31486-c9e7-4361-b658-5464dc9ebc14",
+      "item_id": "openfda_label:6773eb58-93b0-4e86-b780-7dde378c0bc3",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "ROSUVASTATIN",
-      "summary": "1 INDICATIONS AND USAGE Rosuvastatin tablets are indicated: To reduce the risk of major adverse cardiovascular (CV) events (CV death, nonfatal myocardial infarction, nonfatal stroke, or an arterial revascularization procedure) in adults at increased risk for these events. As an",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ba31486-c9e7-4361-b658-5464dc9ebc14",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I21.9 Acute myocardial infarction unspecified. RxNorm 301542 rosuvastatin"
-    },
-    {
-      "item_id": "openfda_label:53221419-204c-40a2-9ec3-8e4b994dd39d",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "BISOPROLOL FUMARATE AND HYDROCHLOROTHIAZIDE",
-      "summary": "INDICATIONS & USAGE Bisoprolol fumarate and hydrochlorothiazide tablets are indicated in the management of hypertension.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53221419-204c-40a2-9ec3-8e4b994dd39d",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I10 Essential hypertension. RxNorm 19484 bisoprolol. RxNorm 5487 hydrochlorothiazide"
-    },
-    {
-      "item_id": "openfda_label:63a4b367-bf4b-4b5f-b3e9-394ba307886d",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "NITROFURANTOIN (MONOHYDRATE/MACROCRYSTALS)",
-      "summary": "INDICATIONS AND USAGE Nitrofurantoin capsules (monohydrate/macrocrystals) are indicated only for the treatment of acute uncomplicated urinary tract infections (acute cystitis) caused by susceptible strains of Escherichia coli or Staphylococcus saprophyticus . Nitrofurantoin is",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63a4b367-bf4b-4b5f-b3e9-394ba307886d",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "Super Mint Prescription (ANTICAVITY TOOTHPASTE)",
+      "summary": "Label updated in the openFDA drug label index.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6773eb58-93b0-4e86-b780-7dde378c0bc3",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
     },
     {
-      "item_id": "openfda_label:6d68dbd9-7d75-4ff1-91db-79ff8ae879ec",
+      "item_id": "openfda_label:7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "CEFIXIME",
-      "summary": "1 INDICATIONS AND USAGE Cefixime is a cephalosporin antibacterial drug indicated in the treatment of adults and pediatric patients six months and older with the following infections: Uncomplicated Urinary Tract Infections ( 1.1 ) Otitis Media ( 1.2 ) Pharyngitis and Tonsillitis",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d68dbd9-7d75-4ff1-91db-79ff8ae879ec",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "TESTOSTERONE GEL, 1%",
+      "summary": "WARNING: SECONDARY EXPOSURE TO TESTOSTERONE Virilization has been reported in children who were secondarily exposed to testosterone gel [see Warnings and Precautions ( 5.2 ) and Adverse Reactions ( 6.2 )] . Children should avoid contact with unwashed or unclothed application",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d655d6d-01da-488c-bd4e-c7fbe0ace38c",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Not coded",
+      "code_label": "RxNorm 10379 testosterone"
+    },
+    {
+      "item_id": "openfda_label:88a744d8-a95e-4c63-8b25-52f5039b6ba1",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "CEPHALEXIN",
+      "summary": "1 INDICATIONS AND USAGE Cephalexin capsules are a cephalosporin antibacterial drug indicated for the treatment of the following infections caused by susceptible isolates of designated bacteria Respiratory tract infection ( 1.1 ) Otitis media ( 1.2 ) Skin and skin structure",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88a744d8-a95e-4c63-8b25-52f5039b6ba1",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
     },
     {
-      "item_id": "openfda_label:794d4a5a-de31-4878-95d5-23552dd2171e",
+      "item_id": "openfda_label:8d3e9c30-8dcf-491a-a515-6890b391398e",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
+      "published_at": "2026-12-02T00:00:00Z",
       "title": "BISOPROLOL FUMARATE AND HYDROCHLOROTHIAZIDE",
       "summary": "INDICATIONS AND USAGE Bisoprolol fumarate and hydrochlorothiazide tablets are indicated in the management of hypertension.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=794d4a5a-de31-4878-95d5-23552dd2171e",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d3e9c30-8dcf-491a-a515-6890b391398e",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Heart and vessels",
       "code_label": "ICD-10 I10 Essential hypertension. RxNorm 19484 bisoprolol. RxNorm 5487 hydrochlorothiazide"
     },
     {
-      "item_id": "openfda_label:7bb2078d-17c2-4e6a-9f61-26c7ecbce945",
+      "item_id": "openfda_label:af9b6086-4bf2-472c-8740-4134eaaebace",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "CYCLOSPORINE",
-      "summary": "1 INDICATIONS AND USAGE Cyclosporine ophthalmic emulsion is indicated to increase tear production in patients whose tear production is presumed to be suppressed due to ocular inflammation associated with keratoconjunctivitis sicca. Increased tear production was not seen in",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bb2078d-17c2-4e6a-9f61-26c7ecbce945",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "APREPITANT",
+      "summary": "1 INDICATIONS AND USAGE Aprepitant is a substance P/neurokinin 1 (NK1) receptor antagonist. Aprepitant capsules are indicated • in combination with other antiemetic agents, in patients 12 years of age and older for prevention of: o acute and delayed nausea and vomiting",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af9b6086-4bf2-472c-8740-4134eaaebace",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
-      "code_label": "RxNorm 2572292 cyclosporine. RxNorm 3008 cyclosporine"
+      "code_label": "RxNorm 2555 cisplatin"
     },
     {
-      "item_id": "openfda_label:86461915-9bc1-43d4-8d92-6eef3e56bd90",
+      "item_id": "openfda_label:b5b088b9-8f90-468f-b7a4-a5274aa0aec9",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "DICLOFENAC POTASSIUM",
-      "summary": "WARNING: RISK OF SERIOUS CARDIOVASCULAR AND GASTROINTESTINAL EVENTS Cardiovascular Thrombotic Events Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular thrombotic events, including myocardial infarction and stroke, which can be fatal.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86461915-9bc1-43d4-8d92-6eef3e56bd90",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I21.9 Acute myocardial infarction unspecified. M05.9 Rheumatoid arthritis with rheumatoid factor unspecified"
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "PREDNISONE",
+      "summary": "INDICATIONS AND USAGE PredniSONE Tablets are indicated in the following conditions: 1. Endocrine Disorders Primary or secondary adrenocortical insufficiency (hydrocortisone or cortisone is the first choice, synthetic analogs may be used in conjunction with mineralocorticoids",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5b088b9-8f90-468f-b7a4-a5274aa0aec9",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": "RxNorm 5492 hydrocortisone. RxNorm 8640 prednisone"
     },
     {
-      "item_id": "openfda_label:86b2455a-0489-405e-bd0b-9f79d3c5350d",
+      "item_id": "openfda_label:bbaccbe4-82ac-4c51-8fc4-a96bf86dfef2",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-01T00:00:00Z",
-      "title": "ISOPROTERENOL HYDROCHLORIDE",
-      "summary": "1 INDICATIONS AND USAGE Isoproterenol Hydrochloride Injection, USP is indicated: • To improve hemodynamic status in patients in distributive shock and shock due to reduced cardiac output • For bronchospasm occurring during anesthesia Isoproterenol Hydrochloride Injection, USP is",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86b2455a-0489-405e-bd0b-9f79d3c5350d",
+      "published_at": "2026-12-02T00:00:00Z",
+      "title": "Super Chocolate Prescription (ANTICAVITY TOOTHPASTE)",
+      "summary": "Label updated in the openFDA drug label index.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bbaccbe4-82ac-4c51-8fc4-a96bf86dfef2",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
@@ -608,18 +608,18 @@
   "areas": [
     {
       "area": "Heart and vessels",
-      "item_count": 15
+      "item_count": 16
     },
     {
       "area": "Mental health",
-      "item_count": 8
+      "item_count": 10
     },
     {
       "area": "Diabetes and metabolism",
       "item_count": 7
     },
     {
-      "area": "Cancer",
+      "area": "Lung",
       "item_count": 3
     },
     {
@@ -627,43 +627,19 @@
       "item_count": 2
     },
     {
-      "area": "Infection",
+      "area": "Cancer",
       "item_count": 2
     },
     {
-      "area": "Lung",
-      "item_count": 2
+      "area": "Infection",
+      "item_count": 1
     },
     {
       "area": "Not coded",
-      "item_count": 212
+      "item_count": 214
     }
   ],
   "weekly": [
-    {
-      "week_start": "2026-08-17",
-      "source_id": "cdc_mmwr",
-      "source_name": "CDC MMWR",
-      "item_count": 0
-    },
-    {
-      "week_start": "2026-08-17",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "item_count": 0
-    },
-    {
-      "week_start": "2026-08-17",
-      "source_id": "openfda_enforcement",
-      "source_name": "FDA recalls",
-      "item_count": 4
-    },
-    {
-      "week_start": "2026-08-17",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "item_count": 0
-    },
     {
       "week_start": "2026-08-24",
       "source_id": "cdc_mmwr",
@@ -944,7 +920,7 @@
       "week_start": "2026-11-09",
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "item_count": 23
+      "item_count": 20
     },
     {
       "week_start": "2026-11-09",
@@ -992,7 +968,7 @@
       "week_start": "2026-11-23",
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "item_count": 8
+      "item_count": 9
     },
     {
       "week_start": "2026-11-23",
@@ -1010,19 +986,43 @@
       "week_start": "2026-11-30",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 63
+      "item_count": 67
     },
     {
       "week_start": "2026-11-30",
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "item_count": 0
+      "item_count": 2
     },
     {
       "week_start": "2026-11-30",
       "source_id": "federal_register",
       "source_name": "Federal Register",
       "item_count": 17
+    },
+    {
+      "week_start": "2026-12-07",
+      "source_id": "cdc_mmwr",
+      "source_name": "CDC MMWR",
+      "item_count": 0
+    },
+    {
+      "week_start": "2026-12-07",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "item_count": 1
+    },
+    {
+      "week_start": "2026-12-07",
+      "source_id": "openfda_enforcement",
+      "source_name": "FDA recalls",
+      "item_count": 0
+    },
+    {
+      "week_start": "2026-12-07",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "item_count": 3
     }
   ],
   "counts": [
@@ -1034,12 +1034,12 @@
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 63
+      "item_count": 68
     },
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "item_count": 68
+      "item_count": 67
     },
     {
       "source_id": "federal_register",
@@ -1077,5 +1077,5 @@
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-06T20:08:04Z"
+  "generated_at": "2026-12-08T01:38:06Z"
 }

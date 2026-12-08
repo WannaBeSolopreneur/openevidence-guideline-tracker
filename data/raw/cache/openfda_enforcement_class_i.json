@@ -3,14 +3,91 @@
     "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
     "terms": "https://open.fda.gov/terms/",
     "license": "https://open.fda.gov/license/",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-02",
     "results": {
       "skip": 0,
       "limit": 30,
-      "total": 49
+      "total": 50
     }
   },
   "results": [
+    {
+      "status": "Ongoing",
+      "city": "East Windsor",
+      "state": "NJ",
+      "country": "United States",
+      "classification": "Class I",
+      "openfda": {
+        "application_number": [
+          "ANDA217401"
+        ],
+        "brand_name": [
+          "VANCOMYCIN HYDROCHLORIDE"
+        ],
+        "generic_name": [
+          "VANCOMYCIN HYDROCHLORIDE"
+        ],
+        "manufacturer_name": [
+          "Eugia US LLC"
+        ],
+        "product_ndc": [
+          "55150-471",
+          "55150-472"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAVENOUS"
+        ],
+        "substance_name": [
+          "VANCOMYCIN HYDROCHLORIDE"
+        ],
+        "rxcui": [
+          "2049888",
+          "2049890"
+        ],
+        "spl_id": [
+          "9aa42538-c84e-4886-8d3d-a7dfded5120f"
+        ],
+        "spl_set_id": [
+          "9aa42538-c84e-4886-8d3d-a7dfded5120f"
+        ],
+        "package_ndc": [
+          "55150-471-10",
+          "55150-472-10",
+          "55150-471-01"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0355150471010",
+          "0355150472017"
+        ],
+        "unii": [
+          "71WO621TJD"
+        ]
+      },
+      "product_type": "Drugs",
+      "event_id": "100263",
+      "recalling_firm": "Eugia US LLC",
+      "address_1": "279 Princeton Hightstown Rd Ste 214",
+      "address_2": "",
+      "postal_code": "08520-1401",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "Letter",
+      "distribution_pattern": "USA Nationwide",
+      "recall_number": "D-0200-2027",
+      "product_description": "Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packaged in cartons of 10 x 1.25 g Single-Dose Vials, Rx only, Manufactured in India for Eugia US LLC, E Windsor, NJ, 08520 Carton: NDC 55150-471-10, Vial: NDC 55150-471-01",
+      "product_quantity": "14,500 vials",
+      "reason_for_recall": "Presence of Particulate Matter: identified as glass",
+      "recall_initiation_date": "20261102",
+      "center_classification_date": "20261204",
+      "report_date": "20261125",
+      "code_info": "Lot#: 3VM26026A, Exp 7/31/2028",
+      "more_code_info": ""
+    },
     {
       "status": "Ongoing",
       "city": "Dover Plains",
@@ -1593,32 +1670,6 @@
       "center_classification_date": "20260807",
       "report_date": "20260812",
       "code_info": "Lot # V24010V1, Exp 3/31/2027",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Taoyuan City",
-      "state": "",
-      "country": "Taiwan",
-      "classification": "Class I",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "99437",
-      "recalling_firm": "Sunny Pharmtech Inc.",
-      "address_1": "Hsinchu Science Park",
-      "address_2": "No. 255 Longyuan 1st Rd.; Longtan Dist.",
-      "postal_code": "N/A",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "USA Nationwide",
-      "recall_number": "D-0743-2026",
-      "product_description": "Cyclophosphamide for Injection, USP, 1 gram/vial, One Single-Dose Vial, Rx only, Manufactured for: Long Grove Pharmaceuticals, LLC, Rosemont, IL 60018.  Manufactured in Taiwan, NDC 81298-8112-1",
-      "product_quantity": "4,077 vials",
-      "reason_for_recall": "Presence of Particulate Matter; identified as stainless steel",
-      "recall_initiation_date": "20260717",
-      "center_classification_date": "20260807",
-      "report_date": "20260812",
-      "code_info": "Lot # C23019V1, Exp 10/31/2026; C24015V1, Exp 4/30/2027",
       "more_code_info": ""
     }
   ]
