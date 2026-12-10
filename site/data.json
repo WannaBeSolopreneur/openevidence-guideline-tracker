@@ -45,8 +45,8 @@
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-12-08",
-      "days_elapsed": 2,
+      "as_of": "2026-12-10",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -67,8 +67,8 @@
       "status": "behind",
       "status_label": "Behind",
       "sort_order": 2,
-      "as_of": "2026-12-08",
-      "days_elapsed": 2,
+      "as_of": "2026-12-10",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -80,17 +80,17 @@
       "unit": "percent",
       "metric_kind": "snapshot",
       "direction": "higher",
-      "current_value": 0.38783269961977185,
+      "current_value": 0.3916349809885932,
       "target_value": 0.4,
-      "current_label": "38.8%",
+      "current_label": "39.2%",
       "target_label": "40%",
-      "progress_ratio": 0.9695817490494296,
+      "progress_ratio": 0.9790874524714829,
       "pace_ratio": null,
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 3,
-      "as_of": "2026-12-08",
-      "days_elapsed": 2,
+      "as_of": "2026-12-10",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,7 +98,7 @@
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 2 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 4 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
@@ -107,12 +107,12 @@
       "current_label": "2",
       "target_label": "4",
       "progress_ratio": 0.5,
-      "pace_ratio": 0.2857142857142857,
-      "status": "on_track",
-      "status_label": "On track",
+      "pace_ratio": 0.5714285714285714,
+      "status": "at_risk",
+      "status_label": "At risk",
       "sort_order": 4,
-      "as_of": "2026-12-08",
-      "days_elapsed": 2,
+      "as_of": "2026-12-10",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,7 +122,7 @@
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-08T23:21:00Z",
+      "fetched_at": "2026-12-10T02:41:38Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
@@ -131,7 +131,7 @@
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-08T23:21:00Z",
+      "fetched_at": "2026-12-10T02:41:38Z",
       "record_count": 76,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
@@ -140,7 +140,7 @@
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-08T23:21:00Z",
+      "fetched_at": "2026-12-10T02:41:38Z",
       "record_count": 67,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,11 +149,11 @@
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-08T23:21:00Z",
+      "fetched_at": "2026-12-10T02:41:38Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
-      "latest_published_at": "2026-12-08T00:00:00Z"
+      "latest_published_at": "2026-12-09T00:00:00Z"
     }
   ],
   "actions": [
@@ -214,6 +214,84 @@
     }
   ],
   "feed": [
+    {
+      "item_id": "federal_register:2026-24949",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-09T00:00:00Z",
+      "title": "Agency Information Collection Activities: Proposed Collection: Public Comment Request, Information Collection Request Title: Health Resources and Services Administration Uniform Data System, OMB No. 0915-0193-Revision",
+      "summary": "In compliance with the requirement for opportunity for public comment on proposed data collection projects of the Paperwork Reduction Act of 1995, HRSA announces plans to submit an Information Collection Request (ICR), described below, to the Office of Management and Budget",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24949/agency-information-collection-activities-proposed-collection-public-comment-request-information",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24980",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-09T00:00:00Z",
+      "title": "Medical Devices, General Hospital and Personal Use Devices, Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis",
+      "summary": "The Food and Drug Administration (FDA) is classifying the software device to aid in the prediction or diagnosis of sepsis into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Infection",
+      "code_label": "ICD-10 A41.9 Sepsis unspecified organism"
+    },
+    {
+      "item_id": "federal_register:2026-24981",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-09T00:00:00Z",
+      "title": "Medical Devices, Ophthalmic Devices, Classification of the Home Monitoring Ophthalmic Imaging Device",
+      "summary": "The Food and Drug Administration (FDA) is classifying the home monitoring ophthalmic imaging device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24982",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-09T00:00:00Z",
+      "title": "Medical Devices, Orthopedic Devices, Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating",
+      "summary": "The Food and Drug Administration (FDA) is classifying the limb and joint salvage device with quaternary ammonium compound coating into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24983",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-09T00:00:00Z",
+      "title": "Medical Devices, General and Plastic Surgery Devices, Classification of the Electromechanical System for Open Microsurgery",
+      "summary": "The Food and Drug Administration (FDA) is classifying the electromechanical system for open microsurgery into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24983/medical-devices-general-and-plastic-surgery-devices-classification-of-the-electromechanical-system",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-24984",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-09T00:00:00Z",
+      "title": "Medical Devices, General Hospital and Personal Use Devices, Classification of the Body Temperature Sensing Software",
+      "summary": "The Food and Drug Administration (FDA) is classifying the body temperature sensing software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the body",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
     {
       "item_id": "cdc_mmwr:767031",
       "source_id": "cdc_mmwr",
@@ -525,84 +603,6 @@
       "impact_reason": null,
       "area": "Heart and vessels",
       "code_label": "ICD-10 I48.91 Unspecified atrial fibrillation. I10 Essential hypertension. RxNorm 8787 propranolol"
-    },
-    {
-      "item_id": "openfda_label:3cf751f2-a0c9-45d7-8acb-2bc61db0e4ac",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "MESALAMINE",
-      "summary": "INDICATIONS AND USAGE Mesalamine Rectal Suspension Enema is indicated for the treatment of active mild to moderate distal ulcerative colitis, proctosigmoiditis or proctitis in adults.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cf751f2-a0c9-45d7-8acb-2bc61db0e4ac",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": "RxNorm 52582 mesalamine"
-    },
-    {
-      "item_id": "openfda_label:3ebcc539-efe0-4545-bd83-37c20de7efb0",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "NEBIVOLOL",
-      "summary": "1 INDICATIONS AND USAGE Nebivolol Tablets are a beta-adrenergic blocking agent indicated for the treatment of hypertension, to lower blood pressure. Lowering blood pressure reduces the risk of fatal and nonfatal cardiovascular events, primarily strokes and myocardial",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ebcc539-efe0-4545-bd83-37c20de7efb0",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I10 Essential hypertension"
-    },
-    {
-      "item_id": "openfda_label:408c977c-2cf7-4175-877d-d221ed49248a",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "IBUPROFEN",
-      "summary": "Cardiovascular Thrombotic Events Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular thrombotic events, including myocardial infarction and stroke, which can be fatal. This risk may occur early in treatment and may increase with",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=408c977c-2cf7-4175-877d-d221ed49248a",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I21.9 Acute myocardial infarction unspecified. M05.9 Rheumatoid arthritis with rheumatoid factor unspecified. RxNorm 5640 ibuprofen"
-    },
-    {
-      "item_id": "openfda_label:43cbff48-8219-41ba-b67d-3ae4544b78bb",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "GABAPENTIN",
-      "summary": "1 INDICATIONS AND USAGE Gabapentin is indicated for: Management of postherpetic neuralgia in adults Adjunctive therapy in the treatment of partial onset seizures, with and without secondary generalization, in adults and pediatric patients 3 years and older with epilepsy",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43cbff48-8219-41ba-b67d-3ae4544b78bb",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Brain and nerves",
-      "code_label": "ICD-10 G40.909 Epilepsy unspecified not intractable without status epilepticus. RxNorm 25480 gabapentin"
-    },
-    {
-      "item_id": "openfda_label:49ec5ac8-a626-4ab2-9799-8a138920201e",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "OLMESARTAN MEDOXOMIL / AMLODIPINE BESYLATE / HYDROCHLOROTHIAZIDE",
-      "summary": "WARNING: FETAL TOXICITY When pregnancy is detected, discontinue olmesartan medoxomil, amlodipine and hydrochlorothiazide tablets as soon as possible. ( 5.1 , 8.1) Drugs that act directly on the renin-angiotensin system (RAS) can cause injury and death to the developing fetus. (",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49ec5ac8-a626-4ab2-9799-8a138920201e",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I10 Essential hypertension. RxNorm 17767 amlodipine. RxNorm 5487 hydrochlorothiazide"
-    },
-    {
-      "item_id": "openfda_label:52d9d29e-4a37-4926-aa57-8477f5447b34",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "POSACONAZOLE",
-      "summary": "1 INDICATIONS AND USAGE Posaconazole is an azole antifungal indicated as follows: • Posaconazole injection is indicated for the treatment of invasive aspergillosis in adults and pediatric patients 2 years of age and older who weigh 10 kg or greater. ( 1.1 ) • Posaconazole",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=52d9d29e-4a37-4926-aa57-8477f5447b34",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
     }
   ],
   "areas": [
@@ -627,16 +627,16 @@
       "item_count": 2
     },
     {
+      "area": "Infection",
+      "item_count": 2
+    },
+    {
       "area": "Lung",
       "item_count": 2
     },
     {
-      "area": "Infection",
-      "item_count": 1
-    },
-    {
       "area": "Not coded",
-      "item_count": 219
+      "item_count": 218
     }
   ],
   "weekly": [
@@ -878,7 +878,7 @@
       "week_start": "2026-10-26",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 4
+      "item_count": 0
     },
     {
       "week_start": "2026-11-02",
@@ -902,7 +902,7 @@
       "week_start": "2026-11-02",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 13
+      "item_count": 12
     },
     {
       "week_start": "2026-11-09",
@@ -998,7 +998,7 @@
       "week_start": "2026-11-30",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 16
+      "item_count": 15
     },
     {
       "week_start": "2026-12-07",
@@ -1022,7 +1022,7 @@
       "week_start": "2026-12-07",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 8
+      "item_count": 14
     }
   ],
   "counts": [
@@ -1077,5 +1077,5 @@
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-08T23:21:00Z"
+  "generated_at": "2026-12-10T02:41:38Z"
 }

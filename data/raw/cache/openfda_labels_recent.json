@@ -3,11 +3,11 @@
     "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
     "terms": "https://open.fda.gov/terms/",
     "license": "https://open.fda.gov/license/",
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-09",
     "results": {
       "skip": 0,
       "limit": 60,
-      "total": 8666
+      "total": 8496
     }
   },
   "results": [
@@ -4838,8 +4838,8 @@
           "0344567210107"
         ],
         "unii": [
-          "DKQ4T82YE6",
-          "JFN36L5S8K"
+          "JFN36L5S8K",
+          "DKQ4T82YE6"
         ]
       }
     },
