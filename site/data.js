@@ -45,8 +45,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-12-10",
-      "days_elapsed": 4,
+      "as_of": "2026-12-11",
+      "days_elapsed": 5,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -58,17 +58,17 @@ window.SITE_DATA = {
       "unit": "hours",
       "metric_kind": "snapshot",
       "direction": "lower",
-      "current_value": 119.0,
+      "current_value": 26.0,
       "target_value": 48.0,
-      "current_label": "119 hours",
+      "current_label": "26 hours",
       "target_label": "48 hours",
-      "progress_ratio": 0.40336134453781514,
+      "progress_ratio": 1.8461538461538463,
       "pace_ratio": null,
-      "status": "behind",
-      "status_label": "Behind",
+      "status": "on_track",
+      "status_label": "On track",
       "sort_order": 2,
-      "as_of": "2026-12-10",
-      "days_elapsed": 4,
+      "as_of": "2026-12-11",
+      "days_elapsed": 5,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -89,8 +89,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 3,
-      "as_of": "2026-12-10",
-      "days_elapsed": 4,
+      "as_of": "2026-12-11",
+      "days_elapsed": 5,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,7 +98,7 @@ window.SITE_DATA = {
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 4 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 5 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
@@ -107,12 +107,12 @@ window.SITE_DATA = {
       "current_label": "2",
       "target_label": "4",
       "progress_ratio": 0.5,
-      "pace_ratio": 0.5714285714285714,
-      "status": "at_risk",
-      "status_label": "At risk",
+      "pace_ratio": 0.7142857142857143,
+      "status": "behind",
+      "status_label": "Behind",
       "sort_order": 4,
-      "as_of": "2026-12-10",
-      "days_elapsed": 4,
+      "as_of": "2026-12-11",
+      "days_elapsed": 5,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,16 +122,16 @@ window.SITE_DATA = {
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-10T02:41:38Z",
+      "fetched_at": "2026-12-11T05:35:33Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
-      "latest_published_at": "2026-12-08T00:00:00Z"
+      "latest_published_at": "2026-12-10T00:00:00Z"
     },
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-10T02:41:38Z",
+      "fetched_at": "2026-12-11T05:35:33Z",
       "record_count": 76,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
@@ -140,7 +140,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-10T02:41:38Z",
+      "fetched_at": "2026-12-11T05:35:33Z",
       "record_count": 67,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,11 +149,11 @@ window.SITE_DATA = {
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-10T02:41:38Z",
+      "fetched_at": "2026-12-11T05:35:33Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
-      "latest_published_at": "2026-12-09T00:00:00Z"
+      "latest_published_at": "2026-12-10T00:00:00Z"
     }
   ],
   "actions": [
@@ -214,6 +214,84 @@ window.SITE_DATA = {
     }
   ],
   "feed": [
+    {
+      "item_id": "cdc_mmwr:767034",
+      "source_id": "cdc_mmwr",
+      "source_name": "CDC MMWR",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title": "Postexposure Prophylaxis for Bacillus anthracis Exposure Associated with Cow Necropsy - Utah, February 2026",
+      "summary": "This report describes the response following exposure to <em>B. anthracis</em> at a veterinary laboratory in Utah.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a1.htm?s_cid=OS_mm7548a1_x",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "cdc_mmwr:767035",
+      "source_id": "cdc_mmwr",
+      "source_name": "CDC MMWR",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title": "Prevalence of Diabetic Retinopathy Assessments Among Adults with Diabetes - United States, 2022 - 2024",
+      "summary": "This report describes the prevalence of diabetic retinopathy assessments among adults with diabetes.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a2.htm?s_cid=OS_mm7548a2_x",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "cdc_mmwr:767036",
+      "source_id": "cdc_mmwr",
+      "source_name": "CDC MMWR",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title": "Severe Pertussis - United States, 2016 - 2024",
+      "summary": "This report describes the percentage of patients with pertussis who were hospitalized.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a3.htm?s_cid=OS_mm7548a3_x",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "cdc_mmwr:767037",
+      "source_id": "cdc_mmwr",
+      "source_name": "CDC MMWR",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title": "QuickStats: Percentage of Residential Care Communities That Use Electronic Health Records, by Number of Beds - United States, 2018, 2020, 2022, and 2025",
+      "summary": "This report describes the percentage of residential care communities that use electronic health records.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a4.htm?s_cid=OS_mm7548a4_x",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-25055",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title": "Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small Checks in Work Participation Rate Calculation",
+      "summary": "This Final Rule amends the Temporary Assistance for Needy Families (TANF) program regulations to reset the base year of the caseload reduction credit to the new year established by Congress of FY 2015, and to exclude from the TANF work participation rate calculations certain",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25055/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-25059",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-10T00:00:00Z",
+      "title": "Solicitation of Nominations for Appointment to the Advisory Committee to the Director",
+      "summary": "In accordance with the Federal Advisory Committee Act, the Centers for Disease Control and Prevention (CDC), within the Department of Health and Human Services (HHS), is seeking nominations for membership on the Advisory Committee to the Director (ACD). ACD consists of up to 15",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25059/solicitation-of-nominations-for-appointment-to-the-advisory-committee-to-the-director",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
     {
       "item_id": "federal_register:2026-24949",
       "source_id": "federal_register",
@@ -525,84 +603,6 @@ window.SITE_DATA = {
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:1af098ad-28b5-463f-8efa-24d70a77d64c",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "GABAPENTIN",
-      "summary": "1 INDICATIONS AND USAGE Gabapentin is indicated for: Management of postherpetic neuralgia in adults Adjunctive therapy in the treatment of partial onset seizures, with and without secondary generalization, in adults and pediatric patients 3 years and older with epilepsy",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1af098ad-28b5-463f-8efa-24d70a77d64c",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Brain and nerves",
-      "code_label": "ICD-10 G40.909 Epilepsy unspecified not intractable without status epilepticus. RxNorm 25480 gabapentin"
-    },
-    {
-      "item_id": "openfda_label:20735c2e-6304-425f-a4e4-584f6f90d6a0",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "AMPHETAMINE SULFATE",
-      "summary": "WARNING WARNING: ABUSE, MISUSE, AND ADDICTION AMPHETAMINE SULFATE TABLET HAS A HIGH POTENTIAL FOR ABUSE AND MISUSE, WHICH CAN LEAD TO THE DEVELOPMENT OF A SUBSTANCE USE DISORDER, INCLUDING ADDICTION. MISUSE AND ABUSE OF CNS STIMULANTS, INCLUDING AMPHETAMINE SULFATE, CAN RESULT",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20735c2e-6304-425f-a4e4-584f6f90d6a0",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:2bb3a2d1-76c4-42e6-8553-aa95f263175b",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "SERTRALINE HYDROCHLORIDE",
-      "summary": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behavior in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2bb3a2d1-76c4-42e6-8553-aa95f263175b",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Mental health",
-      "code_label": "ICD-10 F32.9 Major depressive disorder single episode unspecified. F41.9 Anxiety disorder unspecified. R45.851 Suicidal ideations. RxNorm 36437 sertraline"
-    },
-    {
-      "item_id": "openfda_label:309aeb1b-8022-4df7-8194-ae6529e3395c",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "ROCURONIUM BROMIDE",
-      "summary": "1 INDICATIONS AND USAGE Rocuronium bromide injection is indicated for inpatients and outpatients as an adjunct to general anesthesia to facilitate both rapid sequence and routine tracheal intubation, and to provide skeletal muscle relaxation during surgery or mechanical",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=309aeb1b-8022-4df7-8194-ae6529e3395c",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": "RxNorm 68139 rocuronium"
-    },
-    {
-      "item_id": "openfda_label:392657a9-955c-42c2-814c-1890ece45afa",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "ROSUVASTATIN CALCIUM",
-      "summary": "1 INDICATIONS AND USAGE Rosuvastatin tablets are indicated: • To reduce the risk of major adverse cardiovascular (CV) events (CV death, nonfatal myocardial infarction, nonfatal stroke, or an arterial revascularization procedure) in adults at increased risk for CV events. • As an",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=392657a9-955c-42c2-814c-1890ece45afa",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I21.9 Acute myocardial infarction unspecified. RxNorm 301542 rosuvastatin"
-    },
-    {
-      "item_id": "openfda_label:3cd58de4-9c48-46a0-a19e-11339ec33aca",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "PROPRANOLOL HYDROCHLORIDE",
-      "summary": "INDICATIONS AND USAGE Hypertension Propranolol hydrochloride tablets, USP are indicated in the management of hypertension. It may be used alone or used in combination with other antihypertensive agents, particularly a thiazide diuretic. Propranolol hydrochloride tablets, USP are",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cd58de4-9c48-46a0-a19e-11339ec33aca",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I48.91 Unspecified atrial fibrillation. I10 Essential hypertension. RxNorm 8787 propranolol"
     }
   ],
   "areas": [
@@ -692,7 +692,7 @@ window.SITE_DATA = {
       "week_start": "2026-09-07",
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "item_count": 1
+      "item_count": 0
     },
     {
       "week_start": "2026-09-07",
@@ -716,7 +716,7 @@ window.SITE_DATA = {
       "week_start": "2026-09-14",
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "item_count": 2
+      "item_count": 0
     },
     {
       "week_start": "2026-09-14",
@@ -740,7 +740,7 @@ window.SITE_DATA = {
       "week_start": "2026-09-21",
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "item_count": 4
+      "item_count": 3
     },
     {
       "week_start": "2026-09-21",
@@ -902,7 +902,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-02",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 12
+      "item_count": 10
     },
     {
       "week_start": "2026-11-09",
@@ -1004,7 +1004,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-07",
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "item_count": 1
+      "item_count": 5
     },
     {
       "week_start": "2026-12-07",
@@ -1022,7 +1022,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-07",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 14
+      "item_count": 16
     }
   ],
   "counts": [
@@ -1077,5 +1077,5 @@ window.SITE_DATA = {
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-10T02:41:38Z"
+  "generated_at": "2026-12-11T05:35:33Z"
 };
