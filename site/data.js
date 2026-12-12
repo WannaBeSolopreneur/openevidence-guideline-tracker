@@ -45,8 +45,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-12-11",
-      "days_elapsed": 5,
+      "as_of": "2026-12-12",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -58,17 +58,17 @@ window.SITE_DATA = {
       "unit": "hours",
       "metric_kind": "snapshot",
       "direction": "lower",
-      "current_value": 26.0,
+      "current_value": 125.0,
       "target_value": 48.0,
-      "current_label": "26 hours",
+      "current_label": "125 hours",
       "target_label": "48 hours",
-      "progress_ratio": 1.8461538461538463,
+      "progress_ratio": 0.384,
       "pace_ratio": null,
-      "status": "on_track",
-      "status_label": "On track",
+      "status": "behind",
+      "status_label": "Behind",
       "sort_order": 2,
-      "as_of": "2026-12-11",
-      "days_elapsed": 5,
+      "as_of": "2026-12-12",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -80,17 +80,17 @@ window.SITE_DATA = {
       "unit": "percent",
       "metric_kind": "snapshot",
       "direction": "higher",
-      "current_value": 0.3916349809885932,
+      "current_value": 0.4163424124513619,
       "target_value": 0.4,
-      "current_label": "39.2%",
+      "current_label": "41.6%",
       "target_label": "40%",
-      "progress_ratio": 0.9790874524714829,
+      "progress_ratio": 1.0408560311284047,
       "pace_ratio": null,
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 3,
-      "as_of": "2026-12-11",
-      "days_elapsed": 5,
+      "as_of": "2026-12-12",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,21 +98,21 @@ window.SITE_DATA = {
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 5 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 6 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
-      "current_value": 2.0,
+      "current_value": 18.0,
       "target_value": 4.0,
-      "current_label": "2",
+      "current_label": "18",
       "target_label": "4",
-      "progress_ratio": 0.5,
-      "pace_ratio": 0.7142857142857143,
-      "status": "behind",
-      "status_label": "Behind",
+      "progress_ratio": 4.5,
+      "pace_ratio": 0.8571428571428571,
+      "status": "on_track",
+      "status_label": "On track",
       "sort_order": 4,
-      "as_of": "2026-12-11",
-      "days_elapsed": 5,
+      "as_of": "2026-12-12",
+      "days_elapsed": 6,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,7 +122,7 @@ window.SITE_DATA = {
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-11T05:35:33Z",
+      "fetched_at": "2026-12-12T05:32:22Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
@@ -131,16 +131,16 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-11T05:35:33Z",
-      "record_count": 76,
+      "fetched_at": "2026-12-12T05:32:22Z",
+      "record_count": 70,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
-      "latest_published_at": "2026-12-07T00:00:00Z"
+      "latest_published_at": "2026-12-09T00:00:00Z"
     },
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-11T05:35:33Z",
+      "fetched_at": "2026-12-12T05:32:22Z",
       "record_count": 67,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,71 +149,97 @@ window.SITE_DATA = {
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-11T05:35:33Z",
+      "fetched_at": "2026-12-12T05:32:22Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
-      "latest_published_at": "2026-12-10T00:00:00Z"
+      "latest_published_at": "2026-12-11T00:00:00Z"
     }
   ],
   "actions": [
     {
-      "action_id": "openfda_label:20735c2e-6304-425f-a4e4-584f6f90d6a0",
-      "item_id": "openfda_label:20735c2e-6304-425f-a4e4-584f6f90d6a0",
+      "action_id": "openfda_label:96609623-528e-4aba-cabe-7254aed816d5",
+      "item_id": "openfda_label:96609623-528e-4aba-cabe-7254aed816d5",
       "source_name": "FDA labels",
-      "title": "AMPHETAMINE SULFATE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20735c2e-6304-425f-a4e4-584f6f90d6a0",
+      "title": "Premarin Vaginal (CONJUGATED ESTROGENS)",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=96609623-528e-4aba-cabe-7254aed816d5",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 1
     },
     {
-      "action_id": "openfda_label:2bb3a2d1-76c4-42e6-8553-aa95f263175b",
-      "item_id": "openfda_label:2bb3a2d1-76c4-42e6-8553-aa95f263175b",
+      "action_id": "openfda_label:205ecf52-8138-44a7-ad9a-b3aa7f4fa11a",
+      "item_id": "openfda_label:205ecf52-8138-44a7-ad9a-b3aa7f4fa11a",
       "source_name": "FDA labels",
       "title": "SERTRALINE HYDROCHLORIDE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2bb3a2d1-76c4-42e6-8553-aa95f263175b",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=205ecf52-8138-44a7-ad9a-b3aa7f4fa11a",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-07T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 2
     },
     {
-      "action_id": "openfda_label:408c977c-2cf7-4175-877d-d221ed49248a",
-      "item_id": "openfda_label:408c977c-2cf7-4175-877d-d221ed49248a",
+      "action_id": "openfda_label:35856cd6-3fc7-2c03-e063-6294a90a2f69",
+      "item_id": "openfda_label:35856cd6-3fc7-2c03-e063-6294a90a2f69",
       "source_name": "FDA labels",
-      "title": "IBUPROFEN",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=408c977c-2cf7-4175-877d-d221ed49248a",
+      "title": "LOSARTAN POTASSIUM",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35856cd6-3fc7-2c03-e063-6294a90a2f69",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-07T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 3
     },
     {
-      "action_id": "openfda_label:49ec5ac8-a626-4ab2-9799-8a138920201e",
-      "item_id": "openfda_label:49ec5ac8-a626-4ab2-9799-8a138920201e",
+      "action_id": "openfda_label:3585b1d3-ccb7-747e-e063-6294a90a4b77",
+      "item_id": "openfda_label:3585b1d3-ccb7-747e-e063-6294a90a4b77",
       "source_name": "FDA labels",
-      "title": "OLMESARTAN MEDOXOMIL / AMLODIPINE BESYLATE / HYDROCHLOROTHIAZIDE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49ec5ac8-a626-4ab2-9799-8a138920201e",
+      "title": "LOSARTAN POTASSIUM",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3585b1d3-ccb7-747e-e063-6294a90a4b77",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-07T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 4
     },
     {
-      "action_id": "openfda_label:63e3a25b-a9e2-449d-8631-41f700f4cdeb",
-      "item_id": "openfda_label:63e3a25b-a9e2-449d-8631-41f700f4cdeb",
+      "action_id": "openfda_label:3585fdcc-d22a-b0a6-e063-6294a90a9b0c",
+      "item_id": "openfda_label:3585fdcc-d22a-b0a6-e063-6294a90a9b0c",
       "source_name": "FDA labels",
-      "title": "PERPHENAZINE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63e3a25b-a9e2-449d-8631-41f700f4cdeb",
+      "title": "LOSARTAN POTASSIUM",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3585fdcc-d22a-b0a6-e063-6294a90a9b0c",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-04T00:00:00Z",
+      "published_at": "2026-12-07T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 5
     }
   ],
   "feed": [
+    {
+      "item_id": "federal_register:2026-25172",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "summary": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs,",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-25211",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "Ensuring Program Integrity for Head Start Programs",
+      "summary": "This NPRM proposes to add citizenship and immigration status verification requirements for program recipients to the Head Start Program Performance Standards (Performance Standards), last revised in 2026. The proposed Performance Standards ensure that only U.S. citizens, U.S.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
     {
       "item_id": "cdc_mmwr:767034",
       "source_id": "cdc_mmwr",
@@ -371,6 +397,19 @@ window.SITE_DATA = {
       "code_label": ""
     },
     {
+      "item_id": "openfda_label:96609623-528e-4aba-cabe-7254aed816d5",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-09T00:00:00Z",
+      "title": "Premarin Vaginal (CONJUGATED ESTROGENS)",
+      "summary": "WARNING: ENDOMETRIAL CANCER, CARDIOVASCULAR DISORDERS, BREAST CANCER and PROBABLE DEMENTIA Estrogen-Alone Therapy Endometrial Cancer There is an increased risk of endometrial cancer in a woman with a uterus who uses unopposed estrogens. Adding a progestin to estrogen therapy has",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=96609623-528e-4aba-cabe-7254aed816d5",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Cancer",
+      "code_label": "ICD-10 C50.919 Malignant neoplasm of unspecified site of unspecified female breast"
+    },
+    {
       "item_id": "cdc_mmwr:767031",
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
@@ -488,142 +527,99 @@ window.SITE_DATA = {
       "code_label": ""
     },
     {
-      "item_id": "openfda_label:7951139c-b271-45a4-b523-34b23800917b",
+      "item_id": "openfda_label:18518154-30ba-48a4-852a-3a7723030071",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
       "published_at": "2026-12-07T00:00:00Z",
-      "title": "APRISO (MESALAMINE)",
-      "summary": "1 INDICATIONS AND USAGE APRISO ® is indicated for the maintenance of remission of ulcerative colitis in adults. APRISO is an aminosalicylate indicated for the maintenance of remission of ulcerative colitis in adults. ( 1 )",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7951139c-b271-45a4-b523-34b23800917b",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": "RxNorm 52582 mesalamine"
-    },
-    {
-      "item_id": "federal_register:2026-24579",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "Reorganization of the National Center for Emerging and Zoonotic Infectious Diseases",
-      "summary": "CDC has modified its structure. This notice announces the reorganization of the National Center for Emerging and Zoonotic Infectious Diseases (NCEZID). NCEZID has realigned offices, retitled divisions and branches, and modified mission and function statements.",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24579/reorganization-of-the-national-center-for-emerging-and-zoonotic-infectious-diseases",
+      "title": "CEPHALEXIN",
+      "summary": "1 INDICATIONS AND USAGE Cephalexin is a cephalosporin antibacterial drug indicated for the treatment of the following infections caused by susceptible isolates of designated bacteria: Respiratory tract infection ( 1.1 ) Otitis media ( 1.2 ) Skin and skin structure infections (",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=18518154-30ba-48a4-852a-3a7723030071",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
     },
     {
-      "item_id": "federal_register:2026-24596",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "World Trade Center Health Program, Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases, Finding of Insufficient Evidence",
-      "summary": "The Administrator of the World Trade Center (WTC) Health Program has received 14 petitions (Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074) to add autoimmune diseases to the List of WTC-Related Health Conditions. Upon reviewing the scientific",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "federal_register:2026-24602",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "Medical Devices, General and Plastic Surgery Devices, Classification of the Table Mounted Miniaturized Electromechanical Surgical System",
-      "summary": "The Food and Drug Administration (FDA) is classifying the table mounted miniaturized electromechanical surgical system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24602/medical-devices-general-and-plastic-surgery-devices-classification-of-the-table-mounted-miniaturized",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "federal_register:2026-24604",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "Medical Devices, Hematology and Pathology Devices, Classification of the Automated Cell-Locating Device for Bone Marrow Aspirate",
-      "summary": "The Food and Drug Administration (FDA) is classifying the automated cell-locating device for bone marrow aspirate into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24604/medical-devices-hematology-and-pathology-devices-classification-of-the-automated-cell-locating",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:077c0f39-a3a2-4b2b-a184-09131889dcfb",
+      "item_id": "openfda_label:1914264b-4c95-4066-91ca-b5c91d8b741e",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "Inbrija (LEVODOPA)",
-      "summary": "1 INDICATIONS AND USAGE INBRIJA is indicated for the intermittent treatment of OFF episodes in patients with Parkinson's disease treated with carbidopa/levodopa. INBRIJA is an aromatic amino acid indicated for the intermittent treatment of OFF episodes in patients with",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=077c0f39-a3a2-4b2b-a184-09131889dcfb",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": "RxNorm 2019 carbidopa. RxNorm 6375 levodopa"
-    },
-    {
-      "item_id": "openfda_label:0ae219fe-c608-3442-e063-6394a90a7268",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "PROGESTERONE",
-      "summary": "INDICATIONS AND USAGE This drug is indicated in amenorrhea and abnormal uterine bleeding due to hormonal imbalance in the absence of organic pathology, such as submucous fibroids or uterine cancer.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ae219fe-c608-3442-e063-6394a90a7268",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:0b6d345a-d2eb-47e7-ba69-368af011d0ab",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "HYDRALAZINE HYDROCHLORIDE",
-      "summary": "INDICATIONS AND USAGE Essential hypertension, alone or as an adjunct.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b6d345a-d2eb-47e7-ba69-368af011d0ab",
+      "published_at": "2026-12-07T00:00:00Z",
+      "title": "ATORVASTATIN CALCIUM",
+      "summary": "1 INDICATIONS AND USAGE Atorvastatin Calcium Tablets are indicated: To reduce the risk of: Myocardial infarction (MI), stroke, revascularization procedures, and angina in adults with multiple risk factors for coronary heart disease (CHD) but without clinically evident CHD MI and",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1914264b-4c95-4066-91ca-b5c91d8b741e",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Heart and vessels",
-      "code_label": "ICD-10 I10 Essential hypertension. RxNorm 5470 hydralazine"
+      "code_label": "ICD-10 I21.9 Acute myocardial infarction unspecified. E11.9 Type 2 diabetes mellitus without complications. I50.9 Heart failure unspecified. RxNorm 83367 atorvastatin"
     },
     {
-      "item_id": "openfda_label:17b24a0b-03e4-4b58-87ab-3d66fec30226",
+      "item_id": "openfda_label:1c713b59-a628-42e6-b166-ae71c3913284",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-04T00:00:00Z",
-      "title": "MIDODRINE HYDROCHLORIDE",
-      "summary": "INDICATIONS AND USAGE Midodrine hydrochloride tablets, USP are indicated for the treatment of symptomatic orthostatic hypotension (OH). Because midodrine hydrochloride tablets, USP can cause marked elevation of supine blood pressure (BP > 200 mmHg systolic), it should be used in",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17b24a0b-03e4-4b58-87ab-3d66fec30226",
+      "published_at": "2026-12-07T00:00:00Z",
+      "title": "OXCARBAZEPINE",
+      "summary": "1 INDICATIONS AND USAGE Oxcarbazepine tablets are indicated for use as monotherapy or adjunctive therapy in the treatment of partial-onset seizures in adults and as monotherapy in the treatment of partial-onset seizures in pediatric patients aged 4 years and above, and as",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c713b59-a628-42e6-b166-ae71c3913284",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
+    },
+    {
+      "item_id": "openfda_label:205ecf52-8138-44a7-ad9a-b3aa7f4fa11a",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-07T00:00:00Z",
+      "title": "SERTRALINE HYDROCHLORIDE",
+      "summary": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behavior in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=205ecf52-8138-44a7-ad9a-b3aa7f4fa11a",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Mental health",
+      "code_label": "ICD-10 F32.9 Major depressive disorder single episode unspecified. F41.9 Anxiety disorder unspecified. R45.851 Suicidal ideations. RxNorm 36437 sertraline"
+    },
+    {
+      "item_id": "openfda_label:21bfa28f-20df-43fd-bb80-b720d3b40696",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-07T00:00:00Z",
+      "title": "CLONIDINE HYDROCHLORIDE",
+      "summary": "INDICATIONS AND USAGE Clonidine hydrochloride tablets are indicated in the treatment of hypertension. Clonidine hydrochloride tablets may be employed alone or concomitantly with other antihypertensive agents.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21bfa28f-20df-43fd-bb80-b720d3b40696",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Heart and vessels",
+      "code_label": "ICD-10 I10 Essential hypertension. RxNorm 2599 clonidine"
+    },
+    {
+      "item_id": "openfda_label:2a8010dc-700f-45d3-94ca-ebe4a51acc1b",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-07T00:00:00Z",
+      "title": "AZITHROMYCIN",
+      "summary": "1 INDICATIONS AND USAGE Azithromycin tablets are a macrolide antibacterial drug indicated for treatment of patients with mild to moderate infections caused by susceptible strains of the designated microorganisms in the specific conditions listed below: Acute bacterial",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a8010dc-700f-45d3-94ca-ebe4a51acc1b",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": "RxNorm 18631 azithromycin"
     }
   ],
   "areas": [
     {
       "area": "Heart and vessels",
-      "item_count": 22
+      "item_count": 16
     },
     {
       "area": "Mental health",
-      "item_count": 7
-    },
-    {
-      "area": "Diabetes and metabolism",
-      "item_count": 6
-    },
-    {
-      "area": "Brain and nerves",
-      "item_count": 4
+      "item_count": 11
     },
     {
       "area": "Cancer",
+      "item_count": 2
+    },
+    {
+      "area": "Diabetes and metabolism",
       "item_count": 2
     },
     {
@@ -635,8 +631,16 @@ window.SITE_DATA = {
       "item_count": 2
     },
     {
+      "area": "Bone and joint",
+      "item_count": 1
+    },
+    {
+      "area": "Brain and nerves",
+      "item_count": 1
+    },
+    {
       "area": "Not coded",
-      "item_count": 218
+      "item_count": 220
     }
   ],
   "weekly": [
@@ -902,7 +906,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-02",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 10
+      "item_count": 8
     },
     {
       "week_start": "2026-11-09",
@@ -986,7 +990,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-30",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 75
+      "item_count": 33
     },
     {
       "week_start": "2026-11-30",
@@ -1010,7 +1014,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-07",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 1
+      "item_count": 37
     },
     {
       "week_start": "2026-12-07",
@@ -1022,7 +1026,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-07",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 16
+      "item_count": 18
     }
   ],
   "counts": [
@@ -1034,7 +1038,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 76
+      "item_count": 70
     },
     {
       "source_id": "openfda_enforcement",
@@ -1077,5 +1081,5 @@ window.SITE_DATA = {
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-11T05:35:33Z"
+  "generated_at": "2026-12-12T05:32:22Z"
 };

@@ -31,6 +31,10 @@
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "723"
   },
+  "apixaban": {
+    "looked_up_at": "2026-12-12 05:32:22",
+    "rxcui": "1364430"
+  },
   "argatroban": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "15202"
@@ -434,6 +438,10 @@
   "morphine": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "7052"
+  },
+  "mycophenolate": {
+    "looked_up_at": "2026-12-12 05:32:22",
+    "rxcui": "265323"
   },
   "naproxen": {
     "looked_up_at": "2026-11-13 19:24:58",
