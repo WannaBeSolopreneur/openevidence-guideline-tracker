@@ -3,14 +3,206 @@
     "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
     "terms": "https://open.fda.gov/terms/",
     "license": "https://open.fda.gov/license/",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-09",
     "results": {
       "skip": 0,
       "limit": 40,
-      "total": 493
+      "total": 485
     }
   },
   "results": [
+    {
+      "status": "Ongoing",
+      "city": "Hauppauge",
+      "state": "NY",
+      "country": "United States",
+      "classification": "Class II",
+      "openfda": {
+        "application_number": [
+          "ANDA202882"
+        ],
+        "brand_name": [
+          "PANTOPRAZOLE SODIUM"
+        ],
+        "generic_name": [
+          "PANTOPRAZOLE"
+        ],
+        "manufacturer_name": [
+          "XLCare Pharmaceuticals Inc."
+        ],
+        "product_ndc": [
+          "72865-229",
+          "72865-230"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "ORAL"
+        ],
+        "substance_name": [
+          "PANTOPRAZOLE SODIUM"
+        ],
+        "rxcui": [
+          "251872",
+          "314200"
+        ],
+        "spl_id": [
+          "f26fc428-a419-1008-e053-2a95a90a83fc"
+        ],
+        "spl_set_id": [
+          "17468dbf-84b6-4c53-9ad5-341350d2cfab"
+        ],
+        "package_ndc": [
+          "72865-229-90",
+          "72865-230-90",
+          "72865-230-10"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0372865230107"
+        ],
+        "unii": [
+          "6871619Q5X"
+        ]
+      },
+      "product_type": "Drugs",
+      "event_id": "100241",
+      "recalling_firm": "Evaric Pharmaceuticals Inc.",
+      "address_1": "155 Commerce Dr",
+      "address_2": "N/A",
+      "postal_code": "11788-3925",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "Letter",
+      "distribution_pattern": "Nationwide in the USA",
+      "recall_number": "D-0197-2027",
+      "product_description": "Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street, Suite 202, Lawrenceville, GA 30046. Manufactured by: Evaric Pharmaceuticals Inc., 155 Commerce Drive, Hauppauge, New York 11788, NDC 72865-230-10",
+      "product_quantity": "7,212 1000-count bottles",
+      "reason_for_recall": "Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration.",
+      "recall_initiation_date": "20261027",
+      "center_classification_date": "20261201",
+      "report_date": "20261209",
+      "code_info": "Lot # 26020106, 26020107, 26030140, 26030141, Exp: 2/29/2028"
+    },
+    {
+      "status": "Ongoing",
+      "city": "Elmwood Park",
+      "state": "NJ",
+      "country": "United States",
+      "classification": "Not Yet Classified",
+      "openfda": {
+        "application_number": [
+          "ANDA217386"
+        ],
+        "brand_name": [
+          "PHYTONADIONE"
+        ],
+        "generic_name": [
+          "PHYTONADIONE"
+        ],
+        "manufacturer_name": [
+          "GLENMARK PHARMACEUTICALS INC"
+        ],
+        "product_ndc": [
+          "68462-758"
+        ],
+        "product_type": [
+          "HUMAN PRESCRIPTION DRUG"
+        ],
+        "route": [
+          "INTRAMUSCULAR",
+          "INTRAVENOUS",
+          "SUBCUTANEOUS"
+        ],
+        "substance_name": [
+          "PHYTONADIONE"
+        ],
+        "rxcui": [
+          "1670192"
+        ],
+        "spl_id": [
+          "9410a036-446d-493b-845e-d87105f8e0df"
+        ],
+        "spl_set_id": [
+          "60e5abd1-e2fa-4a5e-b25b-3ec6cfdeed14"
+        ],
+        "package_ndc": [
+          "68462-758-05",
+          "68462-758-25",
+          "68462-758-01"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0368462758250"
+        ],
+        "nui": [
+          "N0000175965",
+          "N0000175982",
+          "M0022806",
+          "N0000180191",
+          "N0000175966"
+        ],
+        "pharm_class_pe": [
+          "Increased Prothrombin Activity [PE]",
+          "Reversed Anticoagulation Activity [PE]"
+        ],
+        "pharm_class_cs": [
+          "Vitamin K [CS]"
+        ],
+        "pharm_class_epc": [
+          "Vitamin K [EPC]",
+          "Warfarin Reversal Agent [EPC]"
+        ],
+        "unii": [
+          "A034SE7857"
+        ]
+      },
+      "product_type": "Drugs",
+      "event_id": "100372",
+      "recalling_firm": "GLENMARK PHARMACEUTICALS INC",
+      "address_1": "619 River Dr Ste 400-A",
+      "address_2": "N/A",
+      "postal_code": "07407-1317",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "N/A",
+      "distribution_pattern": "Nationwide in the USA.",
+      "recall_number": "N/A",
+      "product_description": "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Pharmaceutical Inc., USA, Elmwood Park, NJ 07407.  NDC Outer Carton: 68462-758-25;  NDC Tray: 68462-758-05; NDC Ampul: 68462-758-01",
+      "product_quantity": "1,677 carton packs (25 ampules each)",
+      "reason_for_recall": "Defective Container: Glass ampul shatters when being opened.",
+      "recall_initiation_date": "20261113",
+      "report_date": "20261209",
+      "code_info": "Lot #: G2710017 and G2710018, Ex. Date November 2027"
+    },
+    {
+      "status": "Ongoing",
+      "city": "Tampa",
+      "state": "FL",
+      "country": "United States",
+      "classification": "Class I",
+      "openfda": {},
+      "product_type": "Drugs",
+      "event_id": "100323",
+      "recalling_firm": "Game Changer Products, LLC",
+      "address_1": "3305 W Harbor View Ave",
+      "address_2": "N/A",
+      "postal_code": "33611-1922",
+      "voluntary_mandated": "Voluntary: Firm initiated",
+      "initial_firm_notification": "E-Mail",
+      "distribution_pattern": "Distributed nationwide in the USA including Guam, Northern Marianna island, and Puerto Rico",
+      "recall_number": "D-0196-2027",
+      "product_description": "10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations,  UPC 1 91645 85271 7",
+      "product_quantity": "17,983 capsules",
+      "reason_for_recall": "Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.",
+      "recall_initiation_date": "20261110",
+      "center_classification_date": "20261201",
+      "report_date": "20261209",
+      "code_info": "All lots within expiry"
+    },
     {
       "status": "Ongoing",
       "city": "Berkeley Heights",
@@ -1432,10 +1624,10 @@
         ],
         "unii": [
           "TU7HW0W0QT",
-          "M4I0D6VV5M",
+          "451W47IQ8X",
           "02F3473H9O",
-          "LX22YL083G",
-          "451W47IQ8X"
+          "M4I0D6VV5M",
+          "LX22YL083G"
         ]
       },
       "product_type": "Drugs",
@@ -1620,10 +1812,10 @@
         ],
         "unii": [
           "TU7HW0W0QT",
-          "M4I0D6VV5M",
+          "451W47IQ8X",
           "02F3473H9O",
-          "LX22YL083G",
-          "451W47IQ8X"
+          "M4I0D6VV5M",
+          "LX22YL083G"
         ]
       },
       "product_type": "Drugs",
@@ -1747,141 +1939,6 @@
       "center_classification_date": "20261102",
       "report_date": "20261111",
       "code_info": "Lot #:a) 011636, Exp. Date Nov-30-2026; b) 0001882604, Exp. Date Aug-31-2027; 0001987649, Exp. Date Apr-30-2028; 008943, Exp. Date Nov-30-2026; c) 0001893936, Exp. Date Aug-31-2027",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Dallas",
-      "state": "TX",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "100153",
-      "recalling_firm": "BioMed Laboratories, LLC.",
-      "address_1": "8181 Eastpoint Dr Ste 100-500",
-      "address_2": "",
-      "postal_code": "75227-2074",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "TX only",
-      "recall_number": "D-0160-2027",
-      "product_description": "Tychasis Coats Aloe Creme (Allantoin 0.5%), packaged in a) 4oz (NDC 70211-703-04), and b)16 oz (NDC 70211-703-16) jars, Manufactured for: Tychasis Corporation, Dallas, TX 75227.",
-      "product_quantity": "12,028 jars",
-      "reason_for_recall": "Failed Stability Specifications: OOS stability results included viscosity and appearance results that did not align with the established specifications.",
-      "recall_initiation_date": "20261015",
-      "center_classification_date": "20261102",
-      "report_date": "20261111",
-      "code_info": "Lot #: a)0002011787,0001932354, Exp. Date Apr-30-2027; b) 0002049590, Exp. Date Apr-30-2027",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Schaumburg",
-      "state": "IL",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {
-        "application_number": [
-          "NDA219935"
-        ],
-        "brand_name": [
-          "FAMOTIDINE"
-        ],
-        "generic_name": [
-          "FAMOTIDINE"
-        ],
-        "manufacturer_name": [
-          "Sagent Pharmaceuticals"
-        ],
-        "product_ndc": [
-          "25021-755",
-          "25021-756"
-        ],
-        "product_type": [
-          "HUMAN PRESCRIPTION DRUG"
-        ],
-        "route": [
-          "INTRAVENOUS"
-        ],
-        "substance_name": [
-          "FAMOTIDINE"
-        ],
-        "rxcui": [
-          "2727402",
-          "2727403"
-        ],
-        "spl_id": [
-          "8fa9902c-ea0d-489f-99dc-d47cb615d471"
-        ],
-        "spl_set_id": [
-          "9710995d-b518-40ce-bc2b-8b5dcf002c31"
-        ],
-        "package_ndc": [
-          "25021-755-05",
-          "25021-756-10",
-          "25021-756-50"
-        ],
-        "is_original_packager": [
-          true
-        ],
-        "nui": [
-          "N0000000151",
-          "N0000175784"
-        ],
-        "pharm_class_moa": [
-          "Histamine H2 Receptor Antagonists [MoA]"
-        ],
-        "pharm_class_epc": [
-          "Histamine-2 Receptor Antagonist [EPC]"
-        ],
-        "unii": [
-          "5QZO15J2Z8"
-        ]
-      },
-      "product_type": "Drugs",
-      "event_id": "100208",
-      "recalling_firm": "Sagent Pharmaceuticals",
-      "address_1": "1515 E Woodfield Rd Ste 1100",
-      "address_2": "",
-      "postal_code": "60173-6067",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "US Nationwide",
-      "recall_number": "D-0185-2027",
-      "product_description": "Famotidine Injection, 200 mg per 50 mL (4 mg per mL), 1 x 50 mL Multi-Dose Vial, For Intravenous Use, Rx only, Sterile, Mfd. for SAGENT Pharmaceuticals, Schaumburg, IL 60173.  NDC: 25021-756-50",
-      "product_quantity": "1,720 vials",
-      "reason_for_recall": "Presence of Particulate Matter",
-      "recall_initiation_date": "20261022",
-      "center_classification_date": "20261117",
-      "report_date": "20261111",
-      "code_info": "Lot#  E243A001; Exp. 02/28/2027",
-      "more_code_info": ""
-    },
-    {
-      "status": "Ongoing",
-      "city": "Austin",
-      "state": "TX",
-      "country": "United States",
-      "classification": "Class II",
-      "openfda": {},
-      "product_type": "Drugs",
-      "event_id": "100168",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "address_1": "4303 Victory Dr",
-      "address_2": "",
-      "postal_code": "78704-7507",
-      "voluntary_mandated": "Voluntary: Firm initiated",
-      "initial_firm_notification": "Letter",
-      "distribution_pattern": "CO, FL, TX",
-      "recall_number": "D-0138-2027",
-      "product_description": "NAD+ 400MG/ML (MDV) **5ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
-      "product_quantity": "25 vials",
-      "reason_for_recall": "Lack of Processing Controls",
-      "recall_initiation_date": "20261019",
-      "center_classification_date": "20261030",
-      "report_date": "20261111",
-      "code_info": "Lot, expiry:  Lot  2025183 , exp 10/23/2026",
       "more_code_info": ""
     }
   ]

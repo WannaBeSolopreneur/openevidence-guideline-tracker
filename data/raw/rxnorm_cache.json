@@ -171,6 +171,10 @@
     "looked_up_at": "2026-11-10 19:30:05",
     "rxcui": "3407"
   },
+  "dopamine": {
+    "looked_up_at": "2026-12-15 09:49:53",
+    "rxcui": "3628"
+  },
   "doxorubicin": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "3639"
@@ -206,6 +210,14 @@
   "epinephrine": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "3992"
+  },
+  "eptinezumab": {
+    "looked_up_at": "2026-12-15 09:49:53",
+    "rxcui": "2282660"
+  },
+  "escitalopram": {
+    "looked_up_at": "2026-12-15 09:49:53",
+    "rxcui": "321988"
   },
   "esomeprazole": {
     "looked_up_at": "2026-11-21 18:55:00",
@@ -262,6 +274,10 @@
   "gabapentin": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "25480"
+  },
+  "gemcitabine": {
+    "looked_up_at": "2026-12-15 09:49:53",
+    "rxcui": "12574"
   },
   "glimepiride": {
     "looked_up_at": "2026-11-10 19:30:05",
@@ -442,6 +458,10 @@
   "mycophenolate": {
     "looked_up_at": "2026-12-12 05:32:22",
     "rxcui": "265323"
+  },
+  "naltrexone": {
+    "looked_up_at": "2026-12-15 09:49:53",
+    "rxcui": "7243"
   },
   "naproxen": {
     "looked_up_at": "2026-11-13 19:24:58",
@@ -655,9 +675,17 @@
     "looked_up_at": "2026-11-20 19:49:38",
     "rxcui": "10689"
   },
+  "trastuzumab": {
+    "looked_up_at": "2026-12-15 09:49:53",
+    "rxcui": "224905"
+  },
   "trazodone": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "10737"
+  },
+  "tretinoin": {
+    "looked_up_at": "2026-12-15 09:49:53",
+    "rxcui": "10753"
   },
   "valacyclovir": {
     "looked_up_at": "2026-11-10 19:30:05",
