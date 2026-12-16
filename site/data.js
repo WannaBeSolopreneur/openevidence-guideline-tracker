@@ -102,11 +102,11 @@ window.SITE_DATA = {
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
-      "current_value": 2.0,
+      "current_value": 4.0,
       "target_value": 4.0,
-      "current_label": "2",
+      "current_label": "4",
       "target_label": "4",
-      "progress_ratio": 0.5,
+      "progress_ratio": 1.0,
       "pace_ratio": 0.42857142857142855,
       "status": "on_track",
       "status_label": "On track",
@@ -122,7 +122,7 @@ window.SITE_DATA = {
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-16T05:44:44Z",
+      "fetched_at": "2026-12-16T20:54:49Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
@@ -131,7 +131,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-16T05:44:44Z",
+      "fetched_at": "2026-12-16T20:54:49Z",
       "record_count": 72,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
@@ -140,7 +140,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-16T05:44:44Z",
+      "fetched_at": "2026-12-16T20:54:49Z",
       "record_count": 66,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,11 +149,11 @@ window.SITE_DATA = {
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-16T05:44:44Z",
+      "fetched_at": "2026-12-16T20:54:49Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
-      "latest_published_at": "2026-12-15T00:00:00Z"
+      "latest_published_at": "2026-12-16T00:00:00Z"
     }
   ],
   "actions": [
@@ -214,6 +214,71 @@ window.SITE_DATA = {
     }
   ],
   "feed": [
+    {
+      "item_id": "federal_register:2026-25548",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title": "Medicare Program, Renewal of the Medicare Evidence Development & Coverage Advisory Committee (MEDCAC)",
+      "summary": "This notice announces the renewal of the Medicare Evidence Development & Coverage Advisory Committee (MEDCAC).",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25548/medicare-program-renewal-of-the-medicare-evidence-development-and-coverage-advisory-committee-medcac",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-25589",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title": "Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators, Guidance for Industry and Food and Drug Administration Staff, Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Compliance Policy Regarding Premarket and Other Requirements for Certain NIOSH Approved Air-Purifying Respirators.\" This guidance document provides a compliance policy for",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25589/compliance-policy-regarding-premarket-and-other-requirements-for-certain-niosh-approved",
+      "high_impact": 1,
+      "impact_reason": "FDA guidance",
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-25598",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title": "Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements, Draft Guidance for Industry, Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled \"Stability Considerations for Drug Substances, Drug Products, and Associated Labeling Statements.\" This draft guidance discusses stability considerations for",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25598/stability-considerations-for-drug-substances-drug-products-and-associated-labeling-statements-draft",
+      "high_impact": 1,
+      "impact_reason": "FDA guidance",
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-25613",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title": "Agency Information Collection Activities: Submission for OMB Review, Comment Request",
+      "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25613/agency-information-collection-activities-submission-for-omb-review-comment-request",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-25627",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title": "Agency Information Collection Activities: Proposed Collection, Comment Request",
+      "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25627/agency-information-collection-activities-proposed-collection-comment-request",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
     {
       "item_id": "openfda_label:192725e9-e83e-1a36-33f2-abee55792ab3",
       "source_id": "openfda_label",
@@ -449,32 +514,6 @@ window.SITE_DATA = {
       "code_label": ""
     },
     {
-      "item_id": "federal_register:2026-25172",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-11T00:00:00Z",
-      "title": "Reducing Federal Burden for Head Start Programs",
-      "summary": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs,",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "federal_register:2026-25211",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-11T00:00:00Z",
-      "title": "Ensuring Program Integrity for Head Start Programs",
-      "summary": "This NPRM proposes to add citizenship and immigration status verification requirements for program recipients to the Head Start Program Performance Standards (Performance Standards), last revised in 2026. The proposed Performance Standards ensure that only U.S. citizens, U.S.",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
       "item_id": "openfda_label:11e230ba-9fc6-417c-b5c3-8d08dbad10fd",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
@@ -564,45 +603,6 @@ window.SITE_DATA = {
       "impact_reason": null,
       "area": "Heart and vessels",
       "code_label": "ICD-10 I21.9 Acute myocardial infarction unspecified. E11.9 Type 2 diabetes mellitus without complications. I50.9 Heart failure unspecified. RxNorm 83367 atorvastatin"
-    },
-    {
-      "item_id": "openfda_label:876214ba-59c4-4acc-a8ad-c6bc91837de8",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-11T00:00:00Z",
-      "title": "SOTALOL HYDROCHLORIDE",
-      "summary": "WARNING: LIFE-THREATENING PROARRHYTHMIA To minimize the risk of drug-induced arrhythmia, initiate or reinitiate oral sotalol in a facility that can provide cardiac resuscitation and continuous electrocardiographic monitoring. Sotalol can cause life-threatening ventricular",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=876214ba-59c4-4acc-a8ad-c6bc91837de8",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I48.91 Unspecified atrial fibrillation"
-    },
-    {
-      "item_id": "openfda_label:91373924-66dc-4277-aaf2-8536e81a0e4d",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-11T00:00:00Z",
-      "title": "DAPAGLIFLOZIN",
-      "summary": "1 INDICATIONS AND USAGE Dapagliflozin is indicated: •To reduce the risk of hospitalization for heart failure in adults with type 2 diabetes mellitus and either established CV disease or multiple CV risk factors. • As an adjunct to diet and exercise to improve glycemic control in",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91373924-66dc-4277-aaf2-8536e81a0e4d",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Diabetes and metabolism",
-      "code_label": "ICD-10 E10.9 Type 1 diabetes mellitus without complications. E11.9 Type 2 diabetes mellitus without complications. I50.9 Heart failure unspecified. RxNorm 1488564 dapagliflozin"
-    },
-    {
-      "item_id": "openfda_label:9378edcc-bcbb-4551-ba65-1908ac688c8e",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-11T00:00:00Z",
-      "title": "OXYGEN",
-      "summary": "Label updated in the openFDA drug label index.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9378edcc-bcbb-4551-ba65-1908ac688c8e",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
     }
   ],
   "areas": [
@@ -612,7 +612,7 @@ window.SITE_DATA = {
     },
     {
       "area": "Diabetes and metabolism",
-      "item_count": 6
+      "item_count": 5
     },
     {
       "area": "Mental health",
@@ -644,7 +644,7 @@ window.SITE_DATA = {
     },
     {
       "area": "Not coded",
-      "item_count": 216
+      "item_count": 217
     }
   ],
   "weekly": [
@@ -910,7 +910,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-09",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 18
+      "item_count": 16
     },
     {
       "week_start": "2026-11-16",
@@ -1006,7 +1006,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-07",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 17
+      "item_count": 14
     },
     {
       "week_start": "2026-12-14",
@@ -1030,7 +1030,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-14",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 11
+      "item_count": 16
     }
   ],
   "counts": [
@@ -1085,5 +1085,5 @@ window.SITE_DATA = {
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-16T05:44:44Z"
+  "generated_at": "2026-12-16T20:54:49Z"
 };
