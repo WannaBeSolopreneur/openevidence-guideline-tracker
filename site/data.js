@@ -45,8 +45,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-12-15",
-      "days_elapsed": 2,
+      "as_of": "2026-12-16",
+      "days_elapsed": 3,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -58,17 +58,17 @@ window.SITE_DATA = {
       "unit": "hours",
       "metric_kind": "snapshot",
       "direction": "lower",
-      "current_value": 153.0,
+      "current_value": 125.0,
       "target_value": 48.0,
-      "current_label": "153 hours",
+      "current_label": "125 hours",
       "target_label": "48 hours",
-      "progress_ratio": 0.3137254901960784,
+      "progress_ratio": 0.384,
       "pace_ratio": null,
       "status": "behind",
       "status_label": "Behind",
       "sort_order": 2,
-      "as_of": "2026-12-15",
-      "days_elapsed": 2,
+      "as_of": "2026-12-16",
+      "days_elapsed": 3,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -80,17 +80,17 @@ window.SITE_DATA = {
       "unit": "percent",
       "metric_kind": "snapshot",
       "direction": "higher",
-      "current_value": 0.3654618473895582,
+      "current_value": 0.36046511627906974,
       "target_value": 0.4,
-      "current_label": "36.5%",
+      "current_label": "36%",
       "target_label": "40%",
-      "progress_ratio": 0.9136546184738955,
+      "progress_ratio": 0.9011627906976744,
       "pace_ratio": null,
       "status": "at_risk",
       "status_label": "At risk",
       "sort_order": 3,
-      "as_of": "2026-12-15",
-      "days_elapsed": 2,
+      "as_of": "2026-12-16",
+      "days_elapsed": 3,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,21 +98,21 @@ window.SITE_DATA = {
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 2 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 3 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
-      "current_value": 1.0,
+      "current_value": 2.0,
       "target_value": 4.0,
-      "current_label": "1",
+      "current_label": "2",
       "target_label": "4",
-      "progress_ratio": 0.25,
-      "pace_ratio": 0.2857142857142857,
-      "status": "at_risk",
-      "status_label": "At risk",
+      "progress_ratio": 0.5,
+      "pace_ratio": 0.42857142857142855,
+      "status": "on_track",
+      "status_label": "On track",
       "sort_order": 4,
-      "as_of": "2026-12-15",
-      "days_elapsed": 2,
+      "as_of": "2026-12-16",
+      "days_elapsed": 3,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,25 +122,25 @@ window.SITE_DATA = {
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-15T09:49:53Z",
+      "fetched_at": "2026-12-16T05:44:44Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
-      "latest_published_at": "2026-12-10T00:00:00Z"
+      "latest_published_at": "2026-12-15T00:00:00Z"
     },
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-15T09:49:53Z",
-      "record_count": 63,
+      "fetched_at": "2026-12-16T05:44:44Z",
+      "record_count": 72,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
-      "latest_published_at": "2026-12-15T00:00:00Z"
+      "latest_published_at": "2026-12-16T00:00:00Z"
     },
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-15T09:49:53Z",
+      "fetched_at": "2026-12-16T05:44:44Z",
       "record_count": 66,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,7 +149,7 @@ window.SITE_DATA = {
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-15T09:49:53Z",
+      "fetched_at": "2026-12-16T05:44:44Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
@@ -157,6 +157,17 @@ window.SITE_DATA = {
     }
   ],
   "actions": [
+    {
+      "action_id": "openfda_label:192725e9-e83e-1a36-33f2-abee55792ab3",
+      "item_id": "openfda_label:192725e9-e83e-1a36-33f2-abee55792ab3",
+      "source_name": "FDA labels",
+      "title": "Vueway (GADOPICLENOL)",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=192725e9-e83e-1a36-33f2-abee55792ab3",
+      "impact_reason": "Boxed warning",
+      "published_at": "2026-12-16T00:00:00Z",
+      "sentence": "A boxed warning changed on this label. A clinician team should read it.",
+      "sort_order": 1
+    },
     {
       "action_id": "openfda_label:ae8c18c9-3e7d-4515-b980-120025a88fc1",
       "item_id": "openfda_label:ae8c18c9-3e7d-4515-b980-120025a88fc1",
@@ -166,54 +177,69 @@ window.SITE_DATA = {
       "impact_reason": "Boxed warning",
       "published_at": "2026-12-15T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
-      "sort_order": 1
-    },
-    {
-      "action_id": "openfda_label:ae71c003-883a-4cd8-ad50-e8cc9a54e971",
-      "item_id": "openfda_label:ae71c003-883a-4cd8-ad50-e8cc9a54e971",
-      "source_name": "FDA labels",
-      "title": "HERZUMA (TRASTUZUMAB)",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae71c003-883a-4cd8-ad50-e8cc9a54e971",
-      "impact_reason": "Boxed warning",
-      "published_at": "2026-12-10T00:00:00Z",
-      "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 2
     },
     {
-      "action_id": "openfda_label:1583e691-5823-4a68-aafc-bf80b8854233",
-      "item_id": "openfda_label:1583e691-5823-4a68-aafc-bf80b8854233",
+      "action_id": "openfda_label:11e230ba-9fc6-417c-b5c3-8d08dbad10fd",
+      "item_id": "openfda_label:11e230ba-9fc6-417c-b5c3-8d08dbad10fd",
       "source_name": "FDA labels",
-      "title": "Orthaphen (DICLOFENAC SODIUM AND MENTHOL, METHYL SALICYLATE)",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1583e691-5823-4a68-aafc-bf80b8854233",
+      "title": "DICLOFENAC SODIUM",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11e230ba-9fc6-417c-b5c3-8d08dbad10fd",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-11T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 3
     },
     {
-      "action_id": "openfda_label:2cb52683-1e74-4831-a771-55a78536cfe5",
-      "item_id": "openfda_label:2cb52683-1e74-4831-a771-55a78536cfe5",
+      "action_id": "openfda_label:1d722dc2-7909-454e-b989-095677079044",
+      "item_id": "openfda_label:1d722dc2-7909-454e-b989-095677079044",
       "source_name": "FDA labels",
-      "title": "ARSENIC TRIOXIDE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cb52683-1e74-4831-a771-55a78536cfe5",
+      "title": "BUPROPION HYDROCHLORIDE",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d722dc2-7909-454e-b989-095677079044",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-11T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 4
     },
     {
-      "action_id": "openfda_label:4a1d5ca0-4098-4588-a45e-cddc81fcd840",
-      "item_id": "openfda_label:4a1d5ca0-4098-4588-a45e-cddc81fcd840",
+      "action_id": "openfda_label:2a13267f-c47f-4791-a8f9-4bbb5c804027",
+      "item_id": "openfda_label:2a13267f-c47f-4791-a8f9-4bbb5c804027",
       "source_name": "FDA labels",
-      "title": "Escitalopram (ESCITALOPRAM OXALATE)",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a1d5ca0-4098-4588-a45e-cddc81fcd840",
+      "title": "BUPROPION HYDROCHLORIDE",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a13267f-c47f-4791-a8f9-4bbb5c804027",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-09T00:00:00Z",
+      "published_at": "2026-12-11T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 5
     }
   ],
   "feed": [
+    {
+      "item_id": "openfda_label:192725e9-e83e-1a36-33f2-abee55792ab3",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-16T00:00:00Z",
+      "title": "Vueway (GADOPICLENOL)",
+      "summary": "WARNING: RISK ASSOCIATED WITH INTRATHECAL USE and NEPHROGENIC SYSTEMIC FIBROSIS Risk Associated with Intrathecal Use Intrathecal administration of gadolinium-based contrast agents (GBCAs) can cause serious adverse reactions including death, coma, encephalopathy, and seizures.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=192725e9-e83e-1a36-33f2-abee55792ab3",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "cdc_mmwr:767114",
+      "source_id": "cdc_mmwr",
+      "source_name": "CDC MMWR",
+      "published_at": "2026-12-15T00:00:00Z",
+      "title": "Surveillance Summaries: Cryptosporidiosis Outbreak Transmission Patterns - United States, 2018 - 2024",
+      "summary": "This report describes cryptosporidiosis outbreaks and primary transmission patterns in the United States during 2018 - 2024.",
+      "source_url": "https://www.cdc.gov/mmwr/volumes/75/ss/ss7509a1.htm?s_cid=OS_ss7509a1_x",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
     {
       "item_id": "federal_register:2026-25439",
       "source_id": "federal_register",
@@ -291,6 +317,19 @@ window.SITE_DATA = {
       "impact_reason": "Boxed warning",
       "area": "Not coded",
       "code_label": ""
+    },
+    {
+      "item_id": "openfda_label:cfbb53d4-b868-4a28-8436-f9112eb01c39",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-15T00:00:00Z",
+      "title": "Depo-Testosterone (TESTOSTERONE CYPIONATE)",
+      "summary": "INDICATIONS AND USAGE DEPO-Testosterone Injection is indicated for replacement therapy in the male in conditions associated with symptoms of deficiency or absence of endogenous testosterone. 1. Primary hypogonadism (congenital or acquired)-testicular failure due to",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfbb53d4-b868-4a28-8436-f9112eb01c39",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": "RxNorm 10379 testosterone"
     },
     {
       "item_id": "federal_register:2026-25288",
@@ -384,6 +423,32 @@ window.SITE_DATA = {
       "code_label": ""
     },
     {
+      "item_id": "openfda_label:8abb0653-969b-41e8-90c0-c5da5dbaf64a",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-14T00:00:00Z",
+      "title": "FINGOLIMOD",
+      "summary": "1 INDICATIONS AND USAGE Fingolimod capsules are indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in patients 10 years of age and older.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8abb0653-969b-41e8-90c0-c5da5dbaf64a",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Brain and nerves",
+      "code_label": "ICD-10 G35 Multiple sclerosis"
+    },
+    {
+      "item_id": "openfda_label:87e97409-cdd9-4b35-ab7a-d1c5f6f1d2e1",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-12T00:00:00Z",
+      "title": "OXYGEN",
+      "summary": "Label updated in the openFDA drug label index.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87e97409-cdd9-4b35-ab7a-d1c5f6f1d2e1",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
       "item_id": "federal_register:2026-25172",
       "source_id": "federal_register",
       "source_name": "Federal Register",
@@ -410,195 +475,130 @@ window.SITE_DATA = {
       "code_label": ""
     },
     {
-      "item_id": "cdc_mmwr:767034",
-      "source_id": "cdc_mmwr",
-      "source_name": "CDC MMWR",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title": "Postexposure Prophylaxis for Bacillus anthracis Exposure Associated with Cow Necropsy - Utah, February 2026",
-      "summary": "This report describes the response following exposure to <em>B. anthracis</em> at a veterinary laboratory in Utah.",
-      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a1.htm?s_cid=OS_mm7548a1_x",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "cdc_mmwr:767035",
-      "source_id": "cdc_mmwr",
-      "source_name": "CDC MMWR",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title": "Prevalence of Diabetic Retinopathy Assessments Among Adults with Diabetes - United States, 2022 - 2024",
-      "summary": "This report describes the prevalence of diabetic retinopathy assessments among adults with diabetes.",
-      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a2.htm?s_cid=OS_mm7548a2_x",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "cdc_mmwr:767036",
-      "source_id": "cdc_mmwr",
-      "source_name": "CDC MMWR",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title": "Severe Pertussis - United States, 2016 - 2024",
-      "summary": "This report describes the percentage of patients with pertussis who were hospitalized.",
-      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a3.htm?s_cid=OS_mm7548a3_x",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "cdc_mmwr:767037",
-      "source_id": "cdc_mmwr",
-      "source_name": "CDC MMWR",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title": "QuickStats: Percentage of Residential Care Communities That Use Electronic Health Records, by Number of Beds - United States, 2018, 2020, 2022, and 2025",
-      "summary": "This report describes the percentage of residential care communities that use electronic health records.",
-      "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a4.htm?s_cid=OS_mm7548a4_x",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "federal_register:2026-25055",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title": "Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small Checks in Work Participation Rate Calculation",
-      "summary": "This Final Rule amends the Temporary Assistance for Needy Families (TANF) program regulations to reset the base year of the caseload reduction credit to the new year established by Congress of FY 2015, and to exclude from the TANF work participation rate calculations certain",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25055/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "federal_register:2026-25059",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title": "Solicitation of Nominations for Appointment to the Advisory Committee to the Director",
-      "summary": "In accordance with the Federal Advisory Committee Act, the Centers for Disease Control and Prevention (CDC), within the Department of Health and Human Services (HHS), is seeking nominations for membership on the Advisory Committee to the Director (ACD). ACD consists of up to 15",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25059/solicitation-of-nominations-for-appointment-to-the-advisory-committee-to-the-director",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:6a20824a-ee8a-4916-a045-158473e9ea23",
+      "item_id": "openfda_label:11e230ba-9fc6-417c-b5c3-8d08dbad10fd",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title": "HYDRALAZINE HYDROCHLORIDE",
-      "summary": "INDICATIONS & USAGE Essential hypertension, alone or as an adjunct.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a20824a-ee8a-4916-a045-158473e9ea23",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I10 Essential hypertension. RxNorm 5470 hydralazine"
-    },
-    {
-      "item_id": "openfda_label:70769fe5-5505-4de7-837b-02eb6de09a5a",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title": "FIDAXOMICIN",
-      "summary": "1 INDICATIONS AND USAGE Fidaxomicin tablets are a macrolide antibacterial indicated in adult patients for the treatment of C. difficile -associated diarrhea. ( 1.1 ) To reduce the development of drug-resistant bacteria and maintain the effectiveness of fidaxomicin and other",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70769fe5-5505-4de7-837b-02eb6de09a5a",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:a6bb54e2-0e75-4345-a606-7ac11e7b0275",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title": "HYDRALAZINE HYDROCHLORIDE",
-      "summary": "INDICATIONS & USAGE Essential hypertension, alone or as an adjunct.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6bb54e2-0e75-4345-a606-7ac11e7b0275",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I10 Essential hypertension. RxNorm 5470 hydralazine"
-    },
-    {
-      "item_id": "openfda_label:ae71c003-883a-4cd8-ad50-e8cc9a54e971",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-10T00:00:00Z",
-      "title": "HERZUMA (TRASTUZUMAB)",
-      "summary": "WARNING: CARDIOMYOPATHY, INFUSION REACTIONS, EMBRYO-FETAL TOXICITY, and PULMONARY TOXICITY WARNING: CARDIOMYOPATHY, INFUSION REACTIONS, EMBRYO-FETAL TOXICITY, and PULMONARY TOXICITY See full prescribing information for complete boxed warning Cardiomyopathy: Trastuzumab products",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae71c003-883a-4cd8-ad50-e8cc9a54e971",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "DICLOFENAC SODIUM",
+      "summary": "WARNING: RISK OF SERIOUS CARDIOVASCULAR AND GASTROINTESTINAL EVENTS Cardiovascular Thrombotic Events • Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious cardiovascular thrombotic events, including myocardial infarction and stroke, which can be",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11e230ba-9fc6-417c-b5c3-8d08dbad10fd",
       "high_impact": 1,
       "impact_reason": "Boxed warning",
-      "area": "Cancer",
-      "code_label": "ICD-10 C50.919 Malignant neoplasm of unspecified site of unspecified female breast. RxNorm 224905 trastuzumab"
+      "area": "Heart and vessels",
+      "code_label": "ICD-10 I21.9 Acute myocardial infarction unspecified"
     },
     {
-      "item_id": "federal_register:2026-24980",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-09T00:00:00Z",
-      "title": "Medical Devices, General Hospital and Personal Use Devices, Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis",
-      "summary": "The Food and Drug Administration (FDA) is classifying the software device to aid in the prediction or diagnosis of sepsis into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+      "item_id": "openfda_label:1d722dc2-7909-454e-b989-095677079044",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "BUPROPION HYDROCHLORIDE",
+      "summary": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS SUICIDALITY AND ANTIDEPRESSANT DRUGS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term trials. These trials did not show an increase in the risk of suicidal",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d722dc2-7909-454e-b989-095677079044",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Mental health",
+      "code_label": "ICD-10 F32.9 Major depressive disorder single episode unspecified. R45.851 Suicidal ideations. RxNorm 42347 bupropion"
+    },
+    {
+      "item_id": "openfda_label:2a13267f-c47f-4791-a8f9-4bbb5c804027",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "BUPROPION HYDROCHLORIDE",
+      "summary": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS SUICIDALITY AND ANTIDEPRESSANT DRUGS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term trials. These trials did not show an increase in the risk of suicidal",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a13267f-c47f-4791-a8f9-4bbb5c804027",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Mental health",
+      "code_label": "ICD-10 F32.9 Major depressive disorder single episode unspecified. R45.851 Suicidal ideations. RxNorm 42347 bupropion"
+    },
+    {
+      "item_id": "openfda_label:3a620125-898a-47ba-9000-4295c3a3ad72",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "DILTIAZEM HYDROCHLORIDE",
+      "summary": "INDICATIONS AND USAGE DILT-XR [Diltiazem Hydrochloride Extended-Release Capsules, USP (Once-a-day dosage)] are indicated for the treatment of hypertension. Diltiazem hydrochloride may be used alone or in combination with other antihypertensive medications, such as diuretics.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a620125-898a-47ba-9000-4295c3a3ad72",
       "high_impact": 0,
       "impact_reason": null,
-      "area": "Infection",
-      "code_label": "ICD-10 A41.9 Sepsis unspecified organism"
+      "area": "Heart and vessels",
+      "code_label": "ICD-10 I10 Essential hypertension. RxNorm 3443 diltiazem"
     },
     {
-      "item_id": "federal_register:2026-24981",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-09T00:00:00Z",
-      "title": "Medical Devices, Ophthalmic Devices, Classification of the Home Monitoring Ophthalmic Imaging Device",
-      "summary": "The Food and Drug Administration (FDA) is classifying the home monitoring ophthalmic imaging device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device",
+      "item_id": "openfda_label:4995328f-287c-4d4a-9b5f-9d354cc530fb",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "GLIPIZIDE",
+      "summary": "INDICATIONS AND USAGE Glipizide tablets are indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4995328f-287c-4d4a-9b5f-9d354cc530fb",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Diabetes and metabolism",
+      "code_label": "ICD-10 E11.9 Type 2 diabetes mellitus without complications. RxNorm 4821 glipizide"
+    },
+    {
+      "item_id": "openfda_label:4cdda5d9-e13b-4ed6-8787-8342314dfe89",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "COLCHICINE",
+      "summary": "1 INDICATIONS AND USAGE Colchicine capsules are indicated for prophylaxis of gout flares in adults. Limitations of Use: The safety and effectiveness of colchicine capsules for acute treatment of gout flares during prophylaxis has not been studied. Colchicine capsules are not an",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4cdda5d9-e13b-4ed6-8787-8342314dfe89",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
-      "code_label": ""
+      "code_label": "RxNorm 2683 colchicine"
     },
     {
-      "item_id": "federal_register:2026-24982",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-09T00:00:00Z",
-      "title": "Medical Devices, Orthopedic Devices, Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating",
-      "summary": "The Food and Drug Administration (FDA) is classifying the limb and joint salvage device with quaternary ammonium compound coating into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with",
+      "item_id": "openfda_label:694a6a7f-9d46-46b0-9329-ad8c2bd5e403",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "ATORVASTATIN CALCIUM",
+      "summary": "1 INDICATIONS AND USAGE Atorvastatin Calcium Tablets are indicated: To reduce the risk of: Myocardial infarction (MI), stroke, revascularization procedures, and angina in adults with multiple risk factors for coronary heart disease (CHD) but without clinically evident CHD MI and",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=694a6a7f-9d46-46b0-9329-ad8c2bd5e403",
       "high_impact": 0,
       "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
+      "area": "Heart and vessels",
+      "code_label": "ICD-10 I21.9 Acute myocardial infarction unspecified. E11.9 Type 2 diabetes mellitus without complications. I50.9 Heart failure unspecified. RxNorm 83367 atorvastatin"
     },
     {
-      "item_id": "federal_register:2026-24983",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-09T00:00:00Z",
-      "title": "Medical Devices, General and Plastic Surgery Devices, Classification of the Electromechanical System for Open Microsurgery",
-      "summary": "The Food and Drug Administration (FDA) is classifying the electromechanical system for open microsurgery into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24983/medical-devices-general-and-plastic-surgery-devices-classification-of-the-electromechanical-system",
+      "item_id": "openfda_label:876214ba-59c4-4acc-a8ad-c6bc91837de8",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "SOTALOL HYDROCHLORIDE",
+      "summary": "WARNING: LIFE-THREATENING PROARRHYTHMIA To minimize the risk of drug-induced arrhythmia, initiate or reinitiate oral sotalol in a facility that can provide cardiac resuscitation and continuous electrocardiographic monitoring. Sotalol can cause life-threatening ventricular",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=876214ba-59c4-4acc-a8ad-c6bc91837de8",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Heart and vessels",
+      "code_label": "ICD-10 I48.91 Unspecified atrial fibrillation"
+    },
+    {
+      "item_id": "openfda_label:91373924-66dc-4277-aaf2-8536e81a0e4d",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "DAPAGLIFLOZIN",
+      "summary": "1 INDICATIONS AND USAGE Dapagliflozin is indicated: •To reduce the risk of hospitalization for heart failure in adults with type 2 diabetes mellitus and either established CV disease or multiple CV risk factors. • As an adjunct to diet and exercise to improve glycemic control in",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91373924-66dc-4277-aaf2-8536e81a0e4d",
       "high_impact": 0,
       "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
+      "area": "Diabetes and metabolism",
+      "code_label": "ICD-10 E10.9 Type 1 diabetes mellitus without complications. E11.9 Type 2 diabetes mellitus without complications. I50.9 Heart failure unspecified. RxNorm 1488564 dapagliflozin"
     },
     {
-      "item_id": "federal_register:2026-24984",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-09T00:00:00Z",
-      "title": "Medical Devices, General Hospital and Personal Use Devices, Classification of the Body Temperature Sensing Software",
-      "summary": "The Food and Drug Administration (FDA) is classifying the body temperature sensing software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the body",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature",
+      "item_id": "openfda_label:9378edcc-bcbb-4551-ba65-1908ac688c8e",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-11T00:00:00Z",
+      "title": "OXYGEN",
+      "summary": "Label updated in the openFDA drug label index.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9378edcc-bcbb-4551-ba65-1908ac688c8e",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
@@ -608,35 +608,43 @@ window.SITE_DATA = {
   "areas": [
     {
       "area": "Heart and vessels",
-      "item_count": 14
-    },
-    {
-      "area": "Mental health",
-      "item_count": 7
-    },
-    {
-      "area": "Cancer",
-      "item_count": 6
+      "item_count": 18
     },
     {
       "area": "Diabetes and metabolism",
+      "item_count": 6
+    },
+    {
+      "area": "Mental health",
+      "item_count": 5
+    },
+    {
+      "area": "Cancer",
       "item_count": 3
+    },
+    {
+      "area": "Lung",
+      "item_count": 3
+    },
+    {
+      "area": "Brain and nerves",
+      "item_count": 2
     },
     {
       "area": "Infection",
       "item_count": 2
     },
     {
-      "area": "Lung",
+      "area": "Skin",
       "item_count": 2
     },
     {
-      "area": "Skin",
+      "area": "Bone and joint",
       "item_count": 1
     },
     {
       "area": "Not coded",
-      "item_count": 214
+      "item_count": 216
     }
   ],
   "weekly": [
@@ -716,7 +724,7 @@ window.SITE_DATA = {
       "week_start": "2026-09-21",
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "item_count": 3
+      "item_count": 2
     },
     {
       "week_start": "2026-09-21",
@@ -986,7 +994,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-07",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 61
+      "item_count": 67
     },
     {
       "week_start": "2026-12-07",
@@ -1004,13 +1012,13 @@ window.SITE_DATA = {
       "week_start": "2026-12-14",
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "item_count": 0
+      "item_count": 1
     },
     {
       "week_start": "2026-12-14",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 2
+      "item_count": 5
     },
     {
       "week_start": "2026-12-14",
@@ -1034,7 +1042,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 63
+      "item_count": 72
     },
     {
       "source_id": "openfda_enforcement",
@@ -1077,5 +1085,5 @@ window.SITE_DATA = {
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-15T09:49:53Z"
+  "generated_at": "2026-12-16T05:44:44Z"
 };
