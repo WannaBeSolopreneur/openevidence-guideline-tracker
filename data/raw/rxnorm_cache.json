@@ -11,6 +11,14 @@
     "looked_up_at": "2026-11-23 23:38:04",
     "rxcui": "60223"
   },
+  "albuterol": {
+    "looked_up_at": "2026-12-18 17:31:41",
+    "rxcui": "435"
+  },
+  "alendronate": {
+    "looked_up_at": "2026-12-18 17:31:41",
+    "rxcui": "46041"
+  },
   "allopurinol": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "519"
@@ -30,6 +38,10 @@
   "amoxicillin": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "723"
+  },
+  "anastrozole": {
+    "looked_up_at": "2026-12-18 17:31:41",
+    "rxcui": "84857"
   },
   "apixaban": {
     "looked_up_at": "2026-12-12 05:32:22",
@@ -70,6 +82,10 @@
   "bortezomib": {
     "looked_up_at": "2026-12-02 10:29:08",
     "rxcui": "358258"
+  },
+  "budesonide": {
+    "looked_up_at": "2026-12-18 17:31:41",
+    "rxcui": "19831"
   },
   "buprenorphine": {
     "looked_up_at": "2026-11-06 17:17:20",
@@ -155,6 +171,10 @@
     "looked_up_at": "2026-11-20 19:49:38",
     "rxcui": "1488564"
   },
+  "daratumumab": {
+    "looked_up_at": "2026-12-18 17:31:41",
+    "rxcui": "1721947"
+  },
   "dasatinib": {
     "looked_up_at": "2026-12-01 01:32:11",
     "rxcui": "475342"
@@ -190,6 +210,10 @@
   "duloxetine": {
     "looked_up_at": "2026-11-18 20:14:06",
     "rxcui": "72625"
+  },
+  "dutasteride": {
+    "looked_up_at": "2026-12-18 17:31:41",
+    "rxcui": "228790"
   },
   "empagliflozin": {
     "looked_up_at": "2026-11-27 20:55:11",
@@ -478,6 +502,10 @@
   "nicardipine": {
     "looked_up_at": "2026-11-13 19:24:58",
     "rxcui": "7396"
+  },
+  "nilotinib": {
+    "looked_up_at": "2026-12-18 17:31:41",
+    "rxcui": "662281"
   },
   "norepinephrine": {
     "looked_up_at": "2026-11-06 17:17:20",
