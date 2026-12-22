@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-21 20:56:26",
+  "fetched_at": "2026-12-22 18:58:33",
   "counts": {
-    "openfda_label": 65,
-    "openfda_enforcement": 66,
+    "openfda_label": 63,
+    "openfda_enforcement": 68,
     "federal_register": 80,
     "cdc_mmwr": 40
   },
