@@ -7,6 +7,14 @@
     "looked_up_at": "2026-11-10 19:30:05",
     "rxcui": "161"
   },
+  "acyclovir": {
+    "looked_up_at": "2026-12-23 18:50:56",
+    "rxcui": "281"
+  },
+  "adalimumab": {
+    "looked_up_at": "2026-12-23 18:50:56",
+    "rxcui": "327361"
+  },
   "adapalene": {
     "looked_up_at": "2026-11-23 23:38:04",
     "rxcui": "60223"
@@ -178,6 +186,10 @@
   "dasatinib": {
     "looked_up_at": "2026-12-01 01:32:11",
     "rxcui": "475342"
+  },
+  "deferasirox": {
+    "looked_up_at": "2026-12-23 18:50:56",
+    "rxcui": "614373"
   },
   "dexamethasone": {
     "looked_up_at": "2026-11-06 17:17:20",
@@ -510,6 +522,10 @@
   "norepinephrine": {
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "7512"
+  },
+  "octreotide": {
+    "looked_up_at": "2026-12-23 18:50:56",
+    "rxcui": "7617"
   },
   "olanzapine": {
     "looked_up_at": "2026-11-06 17:17:20",
