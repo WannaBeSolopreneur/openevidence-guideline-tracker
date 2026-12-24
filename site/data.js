@@ -45,8 +45,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-12-23",
-      "days_elapsed": 3,
+      "as_of": "2026-12-24",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -58,17 +58,17 @@ window.SITE_DATA = {
       "unit": "hours",
       "metric_kind": "snapshot",
       "direction": "lower",
-      "current_value": 138.0,
+      "current_value": 90.0,
       "target_value": 48.0,
-      "current_label": "138 hours",
+      "current_label": "90 hours",
       "target_label": "48 hours",
-      "progress_ratio": 0.34782608695652173,
+      "progress_ratio": 0.5333333333333333,
       "pace_ratio": null,
       "status": "behind",
       "status_label": "Behind",
       "sort_order": 2,
-      "as_of": "2026-12-23",
-      "days_elapsed": 3,
+      "as_of": "2026-12-24",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -80,17 +80,17 @@ window.SITE_DATA = {
       "unit": "percent",
       "metric_kind": "snapshot",
       "direction": "higher",
-      "current_value": 0.40784313725490196,
+      "current_value": 0.4117647058823529,
       "target_value": 0.4,
-      "current_label": "40.8%",
+      "current_label": "41.2%",
       "target_label": "40%",
-      "progress_ratio": 1.0196078431372548,
+      "progress_ratio": 1.0294117647058822,
       "pace_ratio": null,
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 3,
-      "as_of": "2026-12-23",
-      "days_elapsed": 3,
+      "as_of": "2026-12-24",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,21 +98,21 @@ window.SITE_DATA = {
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 3 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 4 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
-      "current_value": 4.0,
+      "current_value": 7.0,
       "target_value": 4.0,
-      "current_label": "4",
+      "current_label": "7",
       "target_label": "4",
-      "progress_ratio": 1.0,
-      "pace_ratio": 0.42857142857142855,
+      "progress_ratio": 1.75,
+      "pace_ratio": 0.5714285714285714,
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 4,
-      "as_of": "2026-12-23",
-      "days_elapsed": 3,
+      "as_of": "2026-12-24",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,7 +122,7 @@ window.SITE_DATA = {
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-23T18:50:56Z",
+      "fetched_at": "2026-12-24T18:30:18Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
@@ -131,7 +131,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-23T18:50:56Z",
+      "fetched_at": "2026-12-24T18:30:18Z",
       "record_count": 67,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
@@ -140,7 +140,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-23T18:50:56Z",
+      "fetched_at": "2026-12-24T18:30:18Z",
       "record_count": 68,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,14 +149,47 @@ window.SITE_DATA = {
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-23T18:50:56Z",
+      "fetched_at": "2026-12-24T18:30:18Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
-      "latest_published_at": "2026-12-23T00:00:00Z"
+      "latest_published_at": "2026-12-28T00:00:00Z"
     }
   ],
   "actions": [
+    {
+      "action_id": "openfda_label:195e085b-b37a-fa0f-5dc8-f77bc5505d7c",
+      "item_id": "openfda_label:195e085b-b37a-fa0f-5dc8-f77bc5505d7c",
+      "source_name": "FDA labels",
+      "title": "VORTIOXETINE",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=195e085b-b37a-fa0f-5dc8-f77bc5505d7c",
+      "impact_reason": "Boxed warning",
+      "published_at": "2026-12-21T00:00:00Z",
+      "sentence": "A boxed warning changed on this label. A clinician team should read it.",
+      "sort_order": 1
+    },
+    {
+      "action_id": "openfda_label:29140df2-24a3-4a6f-a8e3-065521448d61",
+      "item_id": "openfda_label:29140df2-24a3-4a6f-a8e3-065521448d61",
+      "source_name": "FDA labels",
+      "title": "Boncresa (DENOSUMAB-MOBZ)",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29140df2-24a3-4a6f-a8e3-065521448d61",
+      "impact_reason": "Boxed warning",
+      "published_at": "2026-12-21T00:00:00Z",
+      "sentence": "A boxed warning changed on this label. A clinician team should read it.",
+      "sort_order": 2
+    },
+    {
+      "action_id": "openfda_label:7ecaa5af-d186-4380-b105-e7e528f75cc7",
+      "item_id": "openfda_label:7ecaa5af-d186-4380-b105-e7e528f75cc7",
+      "source_name": "FDA labels",
+      "title": "FUROSEMIDE",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ecaa5af-d186-4380-b105-e7e528f75cc7",
+      "impact_reason": "Boxed warning",
+      "published_at": "2026-12-21T00:00:00Z",
+      "sentence": "A boxed warning changed on this label. A clinician team should read it.",
+      "sort_order": 3
+    },
     {
       "action_id": "openfda_label:6b89e8a4-9f11-42e3-8e79-fe617e7c461f",
       "item_id": "openfda_label:6b89e8a4-9f11-42e3-8e79-fe617e7c461f",
@@ -166,7 +199,7 @@ window.SITE_DATA = {
       "impact_reason": "Boxed warning",
       "published_at": "2026-12-19T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
-      "sort_order": 1
+      "sort_order": 4
     },
     {
       "action_id": "openfda_label:1c22843b-00be-48f3-b499-c8b443b2d74d",
@@ -177,43 +210,101 @@ window.SITE_DATA = {
       "impact_reason": "Boxed warning",
       "published_at": "2026-12-18T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
-      "sort_order": 2
-    },
-    {
-      "action_id": "openfda_label:5ef1c7cf-466f-495e-8d13-82e2ddfa7a4f",
-      "item_id": "openfda_label:5ef1c7cf-466f-495e-8d13-82e2ddfa7a4f",
-      "source_name": "FDA labels",
-      "title": "ABRILADA (ADALIMUMAB-AFZB)",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ef1c7cf-466f-495e-8d13-82e2ddfa7a4f",
-      "impact_reason": "Boxed warning",
-      "published_at": "2026-12-18T00:00:00Z",
-      "sentence": "A boxed warning changed on this label. A clinician team should read it.",
-      "sort_order": 3
-    },
-    {
-      "action_id": "openfda_label:694e258d-86bd-440c-870b-a7d27fb1c467",
-      "item_id": "openfda_label:694e258d-86bd-440c-870b-a7d27fb1c467",
-      "source_name": "FDA labels",
-      "title": "WARFARIN SODIUM",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=694e258d-86bd-440c-870b-a7d27fb1c467",
-      "impact_reason": "Boxed warning",
-      "published_at": "2026-12-18T00:00:00Z",
-      "sentence": "A boxed warning changed on this label. A clinician team should read it.",
-      "sort_order": 4
-    },
-    {
-      "action_id": "openfda_label:7714a0ed-34bb-46e6-a0a5-b363908b22c2",
-      "item_id": "openfda_label:7714a0ed-34bb-46e6-a0a5-b363908b22c2",
-      "source_name": "FDA labels",
-      "title": "PROMACTA (ELTROMBOPAG OLAMINE)",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7714a0ed-34bb-46e6-a0a5-b363908b22c2",
-      "impact_reason": "Boxed warning",
-      "published_at": "2026-12-18T00:00:00Z",
-      "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 5
     }
   ],
   "feed": [
+    {
+      "item_id": "federal_register:2026-26235",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-28T00:00:00Z",
+      "title": "Agency Information Collection Activities: Submission to OMB for Review and Approval, Public Comment Request: The National Health Service Corps Loan Repayment Programs OMB No. 0915-0127-Revision",
+      "summary": "In compliance with the Paperwork Reduction Act of 1995, HRSA submitted an Information Collection Request (ICR) to the Office of Management and Budget (OMB) for review and approval. Comments submitted during the first public review of this ICR will be provided to OMB. OMB will",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26235/agency-information-collection-activities-submission-to-omb-for-review-and-approval-public-comment",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-26282",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-28T00:00:00Z",
+      "title": "Agency Information Collection Activities: Submission for OMB Review, Comment Request",
+      "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA) federal agencies are also required to publish notice in the Federal",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26282/agency-information-collection-activities-submission-for-omb-review-comment-request",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-26283",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-28T00:00:00Z",
+      "title": "Agency Information Collection Activities: Submission for OMB Review, Comment Request",
+      "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26283/agency-information-collection-activities-submission-for-omb-review-comment-request",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-26306",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-28T00:00:00Z",
+      "title": "Agency Information Collection Activities: Submission for OMB Review, Comment Request",
+      "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26306/agency-information-collection-activities-submission-for-omb-review-comment-request",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-26324",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-28T00:00:00Z",
+      "title": "Recommendations To Reduce the Risk of Transfusion-Transmitted Malaria, Guidance for Industry, Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled \"Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria.\" The guidance document provides blood establishments that collect blood and blood components with",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26324/recommendations-to-reduce-the-risk-of-transfusion-transmitted-malaria-guidance-for-industry",
+      "high_impact": 1,
+      "impact_reason": "FDA guidance",
+      "area": "Infection",
+      "code_label": "ICD-10 B54 Unspecified malaria"
+    },
+    {
+      "item_id": "federal_register:2026-26329",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-28T00:00:00Z",
+      "title": "Agency Information Collection Activities: Submission for OMB Review, Comment Request",
+      "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26329/agency-information-collection-activities-submission-for-omb-review-comment-request",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-26355",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-28T00:00:00Z",
+      "title": "Agency Forms Undergoing Paperwork Reduction Act Review",
+      "summary": "Federal Register document.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26355/agency-forms-undergoing-paperwork-reduction-act-review",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
     {
       "item_id": "federal_register:2026-26196",
       "source_id": "federal_register",
@@ -287,19 +378,6 @@ window.SITE_DATA = {
       "title": "Proposed Data Collection Submitted for Public Comment and Recommendations",
       "summary": "The Centers for Disease Control and Prevention (CDC), as part of its continuing effort to reduce public burden and maximize the usefulness of government information, invites the general public and other federal agencies to take this opportunity to comment on a continuing",
       "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-25985/proposed-data-collection-submitted-for-public-comment-and-recommendations",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "federal_register:2026-26019",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-22T00:00:00Z",
-      "title": "Notice of Order Continuing Requirement for Attestation by All Persons Arriving in the United States From Any Foreign Country Via Transportation by Aircraft and Controlled Free Pratique for Airlines and Other Aircraft",
-      "summary": "The Centers for Disease Control and Prevention (CDC), a component of the Department of Health and Human Services (HHS), announces the issuance of an Order under Sections 361, 365, 368, and 369 of the Public Health Service Act, and associated implementing regulations, continuing",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26019/notice-of-order-continuing-requirement-for-attestation-by-all-persons-arriving-in-the-united-states",
       "high_impact": 0,
       "impact_reason": null,
       "area": "Not coded",
@@ -525,121 +603,43 @@ window.SITE_DATA = {
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:d4bbb66a-3f9d-4091-b1b0-1cbc908432d3",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-21T00:00:00Z",
-      "title": "Bryhali (HALOBETASOL PROPIONATE)",
-      "summary": "1 INDICATIONS AND USAGE BRYHALI ® (halobetasol propionate) Lotion, 0.01% is indicated for the topical treatment of plaque psoriasis in adults. BRYHALI Lotion is a corticosteroid indicated for the topical treatment of plaque psoriasis in adults. ( 1 )",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4bbb66a-3f9d-4091-b1b0-1cbc908432d3",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Skin",
-      "code_label": "ICD-10 L40.9 Psoriasis unspecified"
-    },
-    {
-      "item_id": "openfda_label:6b89e8a4-9f11-42e3-8e79-fe617e7c461f",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-19T00:00:00Z",
-      "title": "TACROLIMUS",
-      "summary": "WARNING: MALIGNANCIES AND SERIOUS INFECTIONS Increased risk for developing serious infections and malignancies with Tacrolimus or other immunosuppressants that may lead to hospitalization or death. ( 5.1 , 5.2 ) WARNING: MALIGNANCIES AND SERIOUS INFECTIONS See full prescribing",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b89e8a4-9f11-42e3-8e79-fe617e7c461f",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Not coded",
-      "code_label": "RxNorm 42316 tacrolimus"
-    },
-    {
-      "item_id": "federal_register:2026-25840",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title": "Agency Information Collection Activities: Proposed Collection, Comment Request",
-      "summary": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25840/agency-information-collection-activities-proposed-collection-comment-request",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:061fdccc-d08e-4e42-8a32-54afb6c89701",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title": "ZONISAMIDE",
-      "summary": "INDICATIONS AND USAGE Zonisamide capsules are indicated as adjunctive therapy in the treatment of partial seizures in adults with epilepsy.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=061fdccc-d08e-4e42-8a32-54afb6c89701",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Brain and nerves",
-      "code_label": "ICD-10 G40.909 Epilepsy unspecified not intractable without status epilepticus"
-    },
-    {
-      "item_id": "openfda_label:1c22843b-00be-48f3-b499-c8b443b2d74d",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title": "VORTIOXETINE",
-      "summary": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behavior in pediatric and young adult patients in short-term studies. Closely monitor all antidepressant-treated patients for clinical worsening, and for emergence of suicidal",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c22843b-00be-48f3-b499-c8b443b2d74d",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Mental health",
-      "code_label": "ICD-10 F32.9 Major depressive disorder single episode unspecified. R45.851 Suicidal ideations"
-    },
-    {
-      "item_id": "openfda_label:2950227c-6230-4ca4-a135-46e44d9424a0",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title": "DATROWAY (DATOPOTAMAB DERUXTECAN)",
-      "summary": "1 INDICATIONS AND USAGE DATROWAY is a Trop-2-directed antibody and topoisomerase inhibitor conjugate indicated for the treatment of: adult patients with locally advanced or metastatic epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC) who have",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Cancer",
-      "code_label": "ICD-10 C34.90 Malignant neoplasm of unspecified part of unspecified bronchus or lung"
     }
   ],
   "areas": [
     {
-      "area": "Mental health",
-      "item_count": 11
-    },
-    {
       "area": "Heart and vessels",
-      "item_count": 9
+      "item_count": 13
     },
     {
       "area": "Infection",
-      "item_count": 6
+      "item_count": 8
+    },
+    {
+      "area": "Mental health",
+      "item_count": 8
     },
     {
       "area": "Diabetes and metabolism",
-      "item_count": 5
+      "item_count": 4
     },
     {
-      "area": "Cancer",
-      "item_count": 3
+      "area": "Bone and joint",
+      "item_count": 2
     },
     {
       "area": "Brain and nerves",
       "item_count": 2
     },
     {
-      "area": "Bone and joint",
-      "item_count": 1
-    },
-    {
-      "area": "Kidney",
-      "item_count": 1
+      "area": "Cancer",
+      "item_count": 2
     },
     {
       "area": "Lung",
+      "item_count": 2
+    },
+    {
+      "area": "Kidney",
       "item_count": 1
     },
     {
@@ -648,7 +648,7 @@ window.SITE_DATA = {
     },
     {
       "area": "Not coded",
-      "item_count": 215
+      "item_count": 212
     }
   ],
   "weekly": [
@@ -914,7 +914,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-16",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 5
+      "item_count": 0
     },
     {
       "week_start": "2026-11-23",
@@ -962,7 +962,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-30",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 15
+      "item_count": 14
     },
     {
       "week_start": "2026-12-07",
@@ -998,7 +998,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-14",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 66
+      "item_count": 59
     },
     {
       "week_start": "2026-12-14",
@@ -1022,7 +1022,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-21",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 1
+      "item_count": 8
     },
     {
       "week_start": "2026-12-21",
@@ -1034,7 +1034,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-21",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 24
+      "item_count": 23
     }
   ],
   "counts": [
@@ -1089,5 +1089,5 @@ window.SITE_DATA = {
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-23T18:50:56Z"
+  "generated_at": "2026-12-24T18:30:18Z"
 };

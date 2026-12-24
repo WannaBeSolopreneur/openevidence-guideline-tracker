@@ -135,6 +135,10 @@
     "looked_up_at": "2026-11-10 19:30:05",
     "rxcui": "2555"
   },
+  "citalopram": {
+    "looked_up_at": "2026-12-24 18:30:18",
+    "rxcui": "2556"
+  },
   "clindamycin": {
     "looked_up_at": "2026-11-18 20:14:06",
     "rxcui": "2582"
@@ -190,6 +194,10 @@
   "deferasirox": {
     "looked_up_at": "2026-12-23 18:50:56",
     "rxcui": "614373"
+  },
+  "denosumab": {
+    "looked_up_at": "2026-12-24 18:30:18",
+    "rxcui": "993449"
   },
   "dexamethasone": {
     "looked_up_at": "2026-11-06 17:17:20",
