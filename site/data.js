@@ -45,8 +45,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-12-29",
-      "days_elapsed": 2,
+      "as_of": "2026-12-30",
+      "days_elapsed": 3,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -67,8 +67,8 @@ window.SITE_DATA = {
       "status": "behind",
       "status_label": "Behind",
       "sort_order": 2,
-      "as_of": "2026-12-29",
-      "days_elapsed": 2,
+      "as_of": "2026-12-30",
+      "days_elapsed": 3,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -89,8 +89,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 3,
-      "as_of": "2026-12-29",
-      "days_elapsed": 2,
+      "as_of": "2026-12-30",
+      "days_elapsed": 3,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,21 +98,21 @@ window.SITE_DATA = {
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 2 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 3 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
-      "current_value": 3.0,
+      "current_value": 4.0,
       "target_value": 4.0,
-      "current_label": "3",
+      "current_label": "4",
       "target_label": "4",
-      "progress_ratio": 0.75,
-      "pace_ratio": 0.2857142857142857,
+      "progress_ratio": 1.0,
+      "pace_ratio": 0.42857142857142855,
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 4,
-      "as_of": "2026-12-29",
-      "days_elapsed": 2,
+      "as_of": "2026-12-30",
+      "days_elapsed": 3,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,7 +122,7 @@ window.SITE_DATA = {
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-29T19:46:09Z",
+      "fetched_at": "2026-12-30T23:18:31Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
@@ -131,7 +131,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-29T19:46:09Z",
+      "fetched_at": "2026-12-30T23:18:31Z",
       "record_count": 63,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
@@ -140,7 +140,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-29T19:46:09Z",
+      "fetched_at": "2026-12-30T23:18:31Z",
       "record_count": 68,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,11 +149,11 @@ window.SITE_DATA = {
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-29T19:46:09Z",
+      "fetched_at": "2026-12-30T23:18:31Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
-      "latest_published_at": "2026-12-28T00:00:00Z"
+      "latest_published_at": "2026-12-29T00:00:00Z"
     }
   ],
   "actions": [
@@ -250,6 +250,19 @@ window.SITE_DATA = {
       "source_url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7550a3.htm?s_cid=OS_mm750a3_x",
       "high_impact": 0,
       "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "federal_register:2026-26383",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used To Diagnose or Treat Food Allergy, Draft Guidance for Industry, Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance document titled \"Chemistry, Manufacturing, and Controls Requirements for Investigational Allergenic Products Used to Diagnose or Treat Food Allergy.\" The draft guidance document",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to",
+      "high_impact": 1,
+      "impact_reason": "FDA guidance",
       "area": "Not coded",
       "code_label": ""
     },
@@ -590,19 +603,6 @@ window.SITE_DATA = {
       "impact_reason": "Boxed warning",
       "area": "Mental health",
       "code_label": "ICD-10 F32.9 Major depressive disorder single episode unspecified. R45.851 Suicidal ideations. RxNorm 42347 bupropion"
-    },
-    {
-      "item_id": "openfda_label:67da041b-7ad5-4309-86b3-8c30a5f9465e",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-24T00:00:00Z",
-      "title": "ROSUVASTATIN CALCIUM",
-      "summary": "1 INDICATIONS AND USAGE Rosuvastatin tablets is indicated: To reduce the risk of major adverse cardiovascular (CV) events (CV death, nonfatal myocardial infarction, nonfatal stroke, or an arterial revascularization procedure) in adults at increased risk for CV events. As an",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67da041b-7ad5-4309-86b3-8c30a5f9465e",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I21.9 Acute myocardial infarction unspecified. RxNorm 301542 rosuvastatin"
     }
   ],
   "areas": [
@@ -930,7 +930,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-30",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 14
+      "item_count": 13
     },
     {
       "week_start": "2026-12-07",
@@ -1026,7 +1026,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-28",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 7
+      "item_count": 8
     }
   ],
   "counts": [
@@ -1081,5 +1081,5 @@ window.SITE_DATA = {
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-29T19:46:09Z"
+  "generated_at": "2026-12-30T23:18:31Z"
 };
