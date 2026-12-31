@@ -363,6 +363,10 @@
     "looked_up_at": "2026-11-06 17:17:20",
     "rxcui": "5492"
   },
+  "hydroxychloroquine": {
+    "looked_up_at": "2026-12-31 19:40:24",
+    "rxcui": "5521"
+  },
   "ibuprofen": {
     "looked_up_at": "2026-11-13 19:24:58",
     "rxcui": "5640"
@@ -402,6 +406,10 @@
   "lansoprazole": {
     "looked_up_at": "2026-12-02 10:29:08",
     "rxcui": "17128"
+  },
+  "lenalidomide": {
+    "looked_up_at": "2026-12-31 19:40:24",
+    "rxcui": "342369"
   },
   "letrozole": {
     "looked_up_at": "2026-11-18 20:14:06",

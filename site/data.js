@@ -45,8 +45,8 @@ window.SITE_DATA = {
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 1,
-      "as_of": "2026-12-30",
-      "days_elapsed": 3,
+      "as_of": "2026-12-31",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -58,17 +58,17 @@ window.SITE_DATA = {
       "unit": "hours",
       "metric_kind": "snapshot",
       "direction": "lower",
-      "current_value": 118.0,
+      "current_value": 91.0,
       "target_value": 48.0,
-      "current_label": "118 hours",
+      "current_label": "91 hours",
       "target_label": "48 hours",
-      "progress_ratio": 0.4067796610169492,
+      "progress_ratio": 0.5274725274725275,
       "pace_ratio": null,
       "status": "behind",
       "status_label": "Behind",
       "sort_order": 2,
-      "as_of": "2026-12-30",
-      "days_elapsed": 3,
+      "as_of": "2026-12-31",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -80,17 +80,17 @@ window.SITE_DATA = {
       "unit": "percent",
       "metric_kind": "snapshot",
       "direction": "higher",
-      "current_value": 0.38645418326693226,
+      "current_value": 0.4246031746031746,
       "target_value": 0.4,
-      "current_label": "38.6%",
+      "current_label": "42.5%",
       "target_label": "40%",
-      "progress_ratio": 0.9661354581673306,
+      "progress_ratio": 1.0615079365079365,
       "pace_ratio": null,
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 3,
-      "as_of": "2026-12-30",
-      "days_elapsed": 3,
+      "as_of": "2026-12-31",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -98,21 +98,21 @@ window.SITE_DATA = {
     {
       "goal_id": "high_impact_week",
       "label": "High-impact changes this week",
-      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 3 of 7.",
+      "detail": "Example target. Boxed warnings, CDC recommendations, Class I recalls, and FDA guidance notices published this week. Pace line is day 4 of 7.",
       "unit": "count",
       "metric_kind": "pace",
       "direction": "higher",
-      "current_value": 4.0,
+      "current_value": 33.0,
       "target_value": 4.0,
-      "current_label": "4",
+      "current_label": "33",
       "target_label": "4",
-      "progress_ratio": 1.0,
-      "pace_ratio": 0.42857142857142855,
+      "progress_ratio": 8.25,
+      "pace_ratio": 0.5714285714285714,
       "status": "on_track",
       "status_label": "On track",
       "sort_order": 4,
-      "as_of": "2026-12-30",
-      "days_elapsed": 3,
+      "as_of": "2026-12-31",
+      "days_elapsed": 4,
       "days_in_period": 7,
       "on_track_ratio": 0.95,
       "at_risk_ratio": 0.8
@@ -122,7 +122,7 @@ window.SITE_DATA = {
     {
       "source_id": "cdc_mmwr",
       "source_name": "CDC MMWR",
-      "fetched_at": "2026-12-30T23:18:31Z",
+      "fetched_at": "2026-12-31T19:40:24Z",
       "record_count": 40,
       "ok": 1,
       "note": "CDC media collection 342778, the live MMWR collection.",
@@ -131,16 +131,16 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "fetched_at": "2026-12-30T23:18:31Z",
-      "record_count": 63,
+      "fetched_at": "2026-12-31T19:40:24Z",
+      "record_count": 64,
       "ok": 1,
       "note": "openFDA drug labels, prescription products, plus boxed warnings.",
-      "latest_published_at": "2026-12-29T00:00:00Z"
+      "latest_published_at": "2026-12-31T00:00:00Z"
     },
     {
       "source_id": "openfda_enforcement",
       "source_name": "FDA recalls",
-      "fetched_at": "2026-12-30T23:18:31Z",
+      "fetched_at": "2026-12-31T19:40:24Z",
       "record_count": 68,
       "ok": 1,
       "note": "openFDA drug enforcement. The link is the openFDA record.",
@@ -149,71 +149,97 @@ window.SITE_DATA = {
     {
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "fetched_at": "2026-12-30T23:18:31Z",
+      "fetched_at": "2026-12-31T19:40:24Z",
       "record_count": 80,
       "ok": 1,
       "note": "FDA, CDC, CMS, and HHS documents that match guidance or recommendation.",
-      "latest_published_at": "2026-12-29T00:00:00Z"
+      "latest_published_at": "2026-12-31T00:00:00Z"
     }
   ],
   "actions": [
     {
-      "action_id": "openfda_label:05888fb4-e7a9-4dbd-9011-d4c28c17eb33",
-      "item_id": "openfda_label:05888fb4-e7a9-4dbd-9011-d4c28c17eb33",
+      "action_id": "openfda_label:08f3c11c-9ba0-4c53-bf31-264725e611ea",
+      "item_id": "openfda_label:08f3c11c-9ba0-4c53-bf31-264725e611ea",
       "source_name": "FDA labels",
-      "title": "RIOCIGUAT",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05888fb4-e7a9-4dbd-9011-d4c28c17eb33",
+      "title": "Fluoxetine (FLUOXETINE HYDROCHLORIDE)",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08f3c11c-9ba0-4c53-bf31-264725e611ea",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-28T00:00:00Z",
+      "published_at": "2026-12-29T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 1
     },
     {
-      "action_id": "openfda_label:373ba08b-33ad-49fc-28a7-928e89a65314",
-      "item_id": "openfda_label:373ba08b-33ad-49fc-28a7-928e89a65314",
+      "action_id": "openfda_label:257b9287-4167-4bda-bcf4-16d589b8deac",
+      "item_id": "openfda_label:257b9287-4167-4bda-bcf4-16d589b8deac",
       "source_name": "FDA labels",
-      "title": "METOCLOPRAMIDE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=373ba08b-33ad-49fc-28a7-928e89a65314",
+      "title": "HALOPERIDOL",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=257b9287-4167-4bda-bcf4-16d589b8deac",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-28T00:00:00Z",
+      "published_at": "2026-12-29T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 2
     },
     {
-      "action_id": "openfda_label:ee3b5bbe-4013-4682-b6ee-db86e7788077",
-      "item_id": "openfda_label:ee3b5bbe-4013-4682-b6ee-db86e7788077",
+      "action_id": "openfda_label:5023a17b-e96a-67d4-e063-6394a90a14a7",
+      "item_id": "openfda_label:5023a17b-e96a-67d4-e063-6394a90a14a7",
       "source_name": "FDA labels",
-      "title": "BUPIVACAINE HYDROCHLORIDE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee3b5bbe-4013-4682-b6ee-db86e7788077",
+      "title": "LISRAYA (BREPOCITINIB)",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5023a17b-e96a-67d4-e063-6394a90a14a7",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-25T00:00:00Z",
+      "published_at": "2026-12-29T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 3
     },
     {
-      "action_id": "openfda_label:3b19e1e4-1a28-4515-ac20-cc4a9b2d45e6",
-      "item_id": "openfda_label:3b19e1e4-1a28-4515-ac20-cc4a9b2d45e6",
+      "action_id": "openfda_label:63c7981e-dbf0-20a7-e063-6294a90a3e99",
+      "item_id": "openfda_label:63c7981e-dbf0-20a7-e063-6294a90a3e99",
       "source_name": "FDA labels",
-      "title": "HOUSE DUST MITE, DERMATOPHAGOIDES FARINAE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b19e1e4-1a28-4515-ac20-cc4a9b2d45e6",
+      "title": "INDOMETHACIN",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63c7981e-dbf0-20a7-e063-6294a90a3e99",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-24T00:00:00Z",
+      "published_at": "2026-12-29T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 4
     },
     {
-      "action_id": "openfda_label:60d5a132-9cfc-48e2-aa71-1949aeb255c3",
-      "item_id": "openfda_label:60d5a132-9cfc-48e2-aa71-1949aeb255c3",
+      "action_id": "openfda_label:9a151528-2fe0-4059-b7b7-fcb4e80a51e3",
+      "item_id": "openfda_label:9a151528-2fe0-4059-b7b7-fcb4e80a51e3",
       "source_name": "FDA labels",
-      "title": "MIDODRINE HYDROCHLORIDE",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60d5a132-9cfc-48e2-aa71-1949aeb255c3",
+      "title": "Fluoxetine (FLUOXETINE HYDROCHLORIDE)",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a151528-2fe0-4059-b7b7-fcb4e80a51e3",
       "impact_reason": "Boxed warning",
-      "published_at": "2026-12-24T00:00:00Z",
+      "published_at": "2026-12-29T00:00:00Z",
       "sentence": "A boxed warning changed on this label. A clinician team should read it.",
       "sort_order": 5
     }
   ],
   "feed": [
+    {
+      "item_id": "federal_register:2026-26622",
+      "source_id": "federal_register",
+      "source_name": "Federal Register",
+      "published_at": "2026-12-31T00:00:00Z",
+      "title": "Animal Drug User Fees and Fee Waivers and Reductions, Draft Guidance for Industry, Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry (GFI) #170 titled \"Animal Drug User Fees and Fee Waivers and Reductions.\" When finalized, this draft document will revise the existing GFI #170 (dated April 2023) by",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26622/animal-drug-user-fees-and-fee-waivers-and-reductions-draft-guidance-for-industry-availability",
+      "high_impact": 1,
+      "impact_reason": "FDA guidance",
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "openfda_label:795ee0e6-bf61-0b79-e053-2a91aa0a4f67",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-31T00:00:00Z",
+      "title": "OXYGEN",
+      "summary": "Label updated in the openFDA drug label index.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=795ee0e6-bf61-0b79-e053-2a91aa0a4f67",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": "RxNorm 312172 oxygen"
+    },
     {
       "item_id": "cdc_mmwr:767391",
       "source_id": "cdc_mmwr",
@@ -267,6 +293,201 @@ window.SITE_DATA = {
       "code_label": ""
     },
     {
+      "item_id": "openfda_label:08f3c11c-9ba0-4c53-bf31-264725e611ea",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "Fluoxetine (FLUOXETINE HYDROCHLORIDE)",
+      "summary": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term studies. These studies did not show an increase in the risk of suicidal thoughts and behavior with",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08f3c11c-9ba0-4c53-bf31-264725e611ea",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Mental health",
+      "code_label": "ICD-10 F32.9 Major depressive disorder single episode unspecified. R45.851 Suicidal ideations. RxNorm 4493 fluoxetine"
+    },
+    {
+      "item_id": "openfda_label:1d5ec6f9-d58f-4651-a4a1-93fec13fd438",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "DEHYDRATED ALCOHOL",
+      "summary": "1 INDICATIONS AND USAGE Dehydrated alcohol injection is indicated to induce controlled cardiac septal infarction to improve exercise capacity in adults with symptomatic hypertrophic obstructive cardiomyopathy who are not candidates for surgical myectomy. Dehydrated alcohol",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d5ec6f9-d58f-4651-a4a1-93fec13fd438",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "openfda_label:21e2f257-9f2f-49f7-baf1-c3efa32c8380",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "ROCURONIUM BROMIDE",
+      "summary": "1 INDICATIONS AND USAGE Rocuronium bromide Injection is indicated for inpatients and outpatients as an adjunct to general anesthesia to facilitate both rapid sequence and routine tracheal intubation, and to provide skeletal muscle relaxation during surgery or mechanical",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21e2f257-9f2f-49f7-baf1-c3efa32c8380",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": "RxNorm 68139 rocuronium"
+    },
+    {
+      "item_id": "openfda_label:24d1e408-3184-4270-a35e-2151cf81c8e4",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "TIZANIDINE HYDROCHLORIDE",
+      "summary": "1 INDICATIONS AND USAGE Tizanidine hydrochloride is indicated for the treatment of spasticity in adults. Tizanidine hydrochloride capsules are a central alpha-2-adrenergic agonist indicated for the treatment of spasticity. ( 1 )",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24d1e408-3184-4270-a35e-2151cf81c8e4",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "openfda_label:257b9287-4167-4bda-bcf4-16d589b8deac",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "HALOPERIDOL",
+      "summary": "WARNING Increased Mortality in Elderly Patients with Dementia-Related Psychosis Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death. Analyses of seventeen placebo-controlled trials (modal duration of 10 weeks),",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=257b9287-4167-4bda-bcf4-16d589b8deac",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Not coded",
+      "code_label": "RxNorm 5093 haloperidol"
+    },
+    {
+      "item_id": "openfda_label:33b84aaa-044d-4c15-bb21-d1ce8674eec9",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "ZONISAMIDE",
+      "summary": "INDICATIONS AND USAGE Zonisamide capsules are indicated as adjunctive therapy in the treatment of partial seizures in adults with epilepsy.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33b84aaa-044d-4c15-bb21-d1ce8674eec9",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Brain and nerves",
+      "code_label": "ICD-10 G40.909 Epilepsy unspecified not intractable without status epilepticus"
+    },
+    {
+      "item_id": "openfda_label:4258e437-7e92-4b09-baf1-01cb158cfc05",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "Omlonti (OMIDENEPAG ISOPROPYL)",
+      "summary": "1 INDICATIONS AND USAGE Omlonti (omidenepag isopropyl ophthalmic solution) 0.002%, is indicated for the reduction of elevated intraocular pressure (IOP) in patients with open-angle glaucoma or ocular hypertension. Omlonti (omidenepag isopropyl ophthalmic solution) 0.002%, is a",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4258e437-7e92-4b09-baf1-01cb158cfc05",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Heart and vessels",
+      "code_label": "ICD-10 I10 Essential hypertension"
+    },
+    {
+      "item_id": "openfda_label:5000f95c-c78d-4150-9a69-0ee2943cf2c3",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "ZONISAMIDE",
+      "summary": "INDICATIONS AND USAGE Zonisamide capsules are indicated as adjunctive therapy in the treatment of partial seizures in adults with epilepsy.",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5000f95c-c78d-4150-9a69-0ee2943cf2c3",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Brain and nerves",
+      "code_label": "ICD-10 G40.909 Epilepsy unspecified not intractable without status epilepticus"
+    },
+    {
+      "item_id": "openfda_label:5023a17b-e96a-67d4-e063-6394a90a14a7",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "LISRAYA (BREPOCITINIB)",
+      "summary": "WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS, and THROMBOSIS SERIOUS INFECTIONS Patients treated with LISRAYA are at increased risk of developing serious bacterial, fungal, viral, and opportunistic infections that may lead to",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5023a17b-e96a-67d4-e063-6394a90a14a7",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Not coded",
+      "code_label": "RxNorm 2751541 brepocitinib. RxNorm 2751547 brepocitinib"
+    },
+    {
+      "item_id": "openfda_label:63b2f648-7786-2cb8-e063-6394a90a558e",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "Dehydrated Alcohol (ALCOHOL)",
+      "summary": "1 INDICATIONS AND USAGE Dehydrated alcohol injection is indicated to induce controlled cardiac septal infarction to improve exercise capacity in adults with symptomatic hypertrophic obstructive cardiomyopathy who are not candidates for surgical myectomy. Dehydrated alcohol",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63b2f648-7786-2cb8-e063-6394a90a558e",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Not coded",
+      "code_label": ""
+    },
+    {
+      "item_id": "openfda_label:63c6749c-8a7e-d539-e063-6294a90a2cee",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "PRAZOSIN HYDROCHLORIDE",
+      "summary": "INDICATIONS AND USAGE Prazosin hydrochloride capsules are indicated for the treatment of hypertension, to lower blood pressure. Lowering blood pressure reduces the risk of fatal and nonfatal cardiovascular events, primarily strokes and myocardial infarctions. These benefits have",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63c6749c-8a7e-d539-e063-6294a90a2cee",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Heart and vessels",
+      "code_label": "ICD-10 I10 Essential hypertension"
+    },
+    {
+      "item_id": "openfda_label:63c7981e-dbf0-20a7-e063-6294a90a3e99",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "INDOMETHACIN",
+      "summary": "WARNING: RISK OF SERIOUS CARDIOVASCULAR AND GASTROINTESTINAL EVENTS WARNING: RISK OF SERIOUS CARDIOVASCULAR AND GASTROINTESTINAL EVENTS See full prescribing information for complete boxed warning. Nonsteroidal anti-inflammatory drugs (NSAIDs) cause an increased risk of serious",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63c7981e-dbf0-20a7-e063-6294a90a3e99",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Bone and joint",
+      "code_label": "ICD-10 M05.9 Rheumatoid arthritis with rheumatoid factor unspecified"
+    },
+    {
+      "item_id": "openfda_label:63c7b04d-1957-3386-e063-6394a90a3a43",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "HYDROXYCHLOROQUINE SULFATE",
+      "summary": "1 INDICATIONS AND USAGE Hydroxychloroquine sulfate tablets is an antimalarial and antirheumatic indicated for the: Treatment of uncomplicated malaria due to Plasmodium falciparum, Plasmodium malariae, Plasmodium ovale, and Plasmodium vivax in adult and pediatric patients. ( 1.1",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63c7b04d-1957-3386-e063-6394a90a3a43",
+      "high_impact": 0,
+      "impact_reason": null,
+      "area": "Bone and joint",
+      "code_label": "ICD-10 M05.9 Rheumatoid arthritis with rheumatoid factor unspecified. B54 Unspecified malaria. RxNorm 5521 hydroxychloroquine"
+    },
+    {
+      "item_id": "openfda_label:9a151528-2fe0-4059-b7b7-fcb4e80a51e3",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "Fluoxetine (FLUOXETINE HYDROCHLORIDE)",
+      "summary": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term studies. These studies did not show an increase in the risk of suicidal thoughts and behavior with",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a151528-2fe0-4059-b7b7-fcb4e80a51e3",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Mental health",
+      "code_label": "ICD-10 F32.9 Major depressive disorder single episode unspecified. R45.851 Suicidal ideations. RxNorm 4493 fluoxetine"
+    },
+    {
+      "item_id": "openfda_label:a7d9d5d1-25ba-4f4e-a990-398c0bf09c7e",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "ARIPIPRAZOLE",
+      "summary": "WARNING: INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS and SUICIDAL THOUGHTS AND BEHAVIORS WITH ANTIDEPRESSANT DRUGS Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death. Aripiprazole is not",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7d9d5d1-25ba-4f4e-a990-398c0bf09c7e",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Mental health",
+      "code_label": "ICD-10 R45.851 Suicidal ideations. RxNorm 89013 aripiprazole"
+    },
+    {
       "item_id": "openfda_label:c759668b-5cf1-b237-00c8-a5e4733b6f4c",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
@@ -278,6 +499,32 @@ window.SITE_DATA = {
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
+    },
+    {
+      "item_id": "openfda_label:ca633c6a-1e58-4faa-8e5d-71f89cefaa01",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "MYCOPHENOLATE MOFETIL",
+      "summary": "WARNING: EMBRYOFETAL TOXICITY, MALIGNANCIES and SERIOUS INFECTIONS WARNING: EMBRYOFETAL TOXICITY, MALIGNANCIES and SERIOUS INFECTIONS Use during pregnancy is associated with increased risks of first trimester pregnancy loss and congenital malformations. Avoid if safer treatment",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca633c6a-1e58-4faa-8e5d-71f89cefaa01",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Not coded",
+      "code_label": "RxNorm 265323 mycophenolate"
+    },
+    {
+      "item_id": "openfda_label:f86fab39-bbd9-a51c-e053-6294a90accd0",
+      "source_id": "openfda_label",
+      "source_name": "FDA labels",
+      "published_at": "2026-12-29T00:00:00Z",
+      "title": "LEVOTHYROXINE SODIUM",
+      "summary": "WARNING: NOT FOR TREATMENT OF OBESITY OR FOR WEIGHT LOSS Thyroid hormones, including levothyroxine sodium tablets, either alone or with other therapeutic agents, should not be used for the treatment of obesity or for weight loss. In euthyroid patients, doses within the range of",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f86fab39-bbd9-a51c-e053-6294a90accd0",
+      "high_impact": 1,
+      "impact_reason": "Boxed warning",
+      "area": "Diabetes and metabolism",
+      "code_label": "ICD-10 E03.9 Hypothyroidism unspecified. E66.9 Obesity unspecified. RxNorm 10582 levothyroxine"
     },
     {
       "item_id": "federal_register:2026-26235",
@@ -356,291 +603,40 @@ window.SITE_DATA = {
       "impact_reason": null,
       "area": "Not coded",
       "code_label": ""
-    },
-    {
-      "item_id": "federal_register:2026-26355",
-      "source_id": "federal_register",
-      "source_name": "Federal Register",
-      "published_at": "2026-12-28T00:00:00Z",
-      "title": "Agency Forms Undergoing Paperwork Reduction Act Review",
-      "summary": "Federal Register document.",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26355/agency-forms-undergoing-paperwork-reduction-act-review",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:05888fb4-e7a9-4dbd-9011-d4c28c17eb33",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-28T00:00:00Z",
-      "title": "RIOCIGUAT",
-      "summary": "WARNING: EMBRYO-FETAL TOXICITY Riociguat tablets are contraindicated for use during pregnancy because it may cause fetal harm based on animal data [see Contraindications ( 4.1 ), Warnings and Precautions ( 5.1 ) and Use in Specific Populations ( 8.1 )]. Exclude pregnancy prior",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05888fb4-e7a9-4dbd-9011-d4c28c17eb33",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I27.20 Pulmonary hypertension unspecified"
-    },
-    {
-      "item_id": "openfda_label:373ba08b-33ad-49fc-28a7-928e89a65314",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-28T00:00:00Z",
-      "title": "METOCLOPRAMIDE",
-      "summary": "WARNING: TARDIVE DYSKINESIA Treatment with metoclopramide can cause tardive dyskinesia, a serious movement disorder that is often irreversible. The risk of developing tardive dyskinesia increases with duration of treatment and total cumulative dose. Metoclopramide therapy should",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=373ba08b-33ad-49fc-28a7-928e89a65314",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Not coded",
-      "code_label": "RxNorm 6915 metoclopramide"
-    },
-    {
-      "item_id": "openfda_label:1119f82c-0441-4c4f-8423-4518d0d1f060",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-26T00:00:00Z",
-      "title": "NITROGEN NF (NITROGEN)",
-      "summary": "Label updated in the openFDA drug label index.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1119f82c-0441-4c4f-8423-4518d0d1f060",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:a5403bef-c22d-4246-be7a-a198aa254001",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-26T00:00:00Z",
-      "title": "NITROUS OXIDE",
-      "summary": "Label updated in the openFDA drug label index.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5403bef-c22d-4246-be7a-a198aa254001",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:b54cea1e-2c36-455b-b1a2-a5472d873726",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-26T00:00:00Z",
-      "title": "MEDICAL AIR (OXYGEN)",
-      "summary": "Label updated in the openFDA drug label index.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b54cea1e-2c36-455b-b1a2-a5472d873726",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:d37f56ac-23e7-4d6e-af85-f26a712ccef9",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-26T00:00:00Z",
-      "title": "CARBON DIOXIDE",
-      "summary": "Label updated in the openFDA drug label index.",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d37f56ac-23e7-4d6e-af85-f26a712ccef9",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:6381549a-9c24-df1c-e063-6394a90a04a1",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-25T00:00:00Z",
-      "title": "FORMOTEROL FUMARATE",
-      "summary": "1 INDICATIONS AND USAGE Formoterol fumarate inhalation solution is a long-acting beta 2 -adrenergic agonist (beta 2 -agonist) indicated for: Long-term, twice daily (morning and evening) administration in the maintenance treatment of bronchoconstriction in patients with chronic",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6381549a-9c24-df1c-e063-6394a90a04a1",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Lung",
-      "code_label": "ICD-10 J44.9 Chronic obstructive pulmonary disease unspecified"
-    },
-    {
-      "item_id": "openfda_label:6a7fa6c5-b550-46ac-99a3-5c49339e6dbd",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-25T00:00:00Z",
-      "title": "LIDOCAINE HYDROCHLORIDE",
-      "summary": "INDICATIONS AND USAGE Lidocaine hydrochloride injection is indicated for production of local or regional anesthesia by infiltration techniques such as percutaneous injection and by peripheral nerve block techniques such as brachial plexus and intercostal, when the accepted",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a7fa6c5-b550-46ac-99a3-5c49339e6dbd",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": "RxNorm 6387 lidocaine"
-    },
-    {
-      "item_id": "openfda_label:ee3b5bbe-4013-4682-b6ee-db86e7788077",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-25T00:00:00Z",
-      "title": "BUPIVACAINE HYDROCHLORIDE",
-      "summary": "WARNING: RISK OF CARDIAC ARREST WITH USE OF BUPIVACAINE HYDROCHLORIDE IN OBSTETRICAL ANESTHESIA There have been reports of cardiac arrest with difficult resuscitation or death during use of bupivacaine hydrochloride for epidural anesthesia in obstetrical patients. In most cases,",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee3b5bbe-4013-4682-b6ee-db86e7788077",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:1482f8a2-c2c0-45a1-8e90-b427227f0b28",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-24T00:00:00Z",
-      "title": "Short Ragweed (AMBROSIA ARTEMISIIFOLIA)",
-      "summary": "INDICATIONS Studies have shown that properly performed an interpreted skin tests with ragweed pollen extract are useful in the diagnosis of allergy to ragweed pollen 7, 8, 20, 21 . Immunotherapy with the appropriate dosage of short ragweed pollen extract is effective in reducing",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1482f8a2-c2c0-45a1-8e90-b427227f0b28",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Lung",
-      "code_label": "ICD-10 J45.909 Unspecified asthma uncomplicated"
-    },
-    {
-      "item_id": "openfda_label:172776c0-909e-49ce-bfe1-cf154a9458ba",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-24T00:00:00Z",
-      "title": "GABAPENTIN",
-      "summary": "1 INDICATIONS AND USAGE Gabapentin is indicated for: Management of postherpetic neuralgia in adults Adjunctive therapy in the treatment of partial onset seizures, with and without secondary generalization, in adults and pediatric patients 3 years and older with epilepsy",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=172776c0-909e-49ce-bfe1-cf154a9458ba",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Brain and nerves",
-      "code_label": "ICD-10 G40.909 Epilepsy unspecified not intractable without status epilepticus. RxNorm 25480 gabapentin"
-    },
-    {
-      "item_id": "openfda_label:1c49ef5c-75bb-f9d4-e063-6394a90a951a",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-24T00:00:00Z",
-      "title": "PENICILLIN V POTASSIUM",
-      "summary": "INDICATIONS AND USAGE To reduce the development of drug-resistant bacteria and maintain the effectiveness of penicillin V potassium and other antibacterial drugs, penicillin V potassium should be used only to treat or prevent infections that are proven or strongly suspected to",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c49ef5c-75bb-f9d4-e063-6394a90a951a",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:23eca2f8-3456-4a61-a8e1-ba84e0ba214d",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-24T00:00:00Z",
-      "title": "VARENICLINE",
-      "summary": "1 INDICATIONS AND USAGE Varenicline tablets are indicated for use as an aid to smoking-cessation treatment. Varenicline tablets are nicotinic receptor partial agonist indicated for use as an aid to smoking-cessation treatment. ( 1 and 2.1 )",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23eca2f8-3456-4a61-a8e1-ba84e0ba214d",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": "RxNorm 591622 varenicline"
-    },
-    {
-      "item_id": "openfda_label:3b19e1e4-1a28-4515-ac20-cc4a9b2d45e6",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-24T00:00:00Z",
-      "title": "HOUSE DUST MITE, DERMATOPHAGOIDES FARINAE",
-      "summary": "WARNINGS This product is intended for use by physicians who are experienced in the administration of allergenic extracts or for use under the guidance of an allergy specialist. The initial dose must be based on skin testing as described in the dosage and administration section",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b19e1e4-1a28-4515-ac20-cc4a9b2d45e6",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:54549d19-6311-4dbb-8622-fd3e5440551a",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-24T00:00:00Z",
-      "title": "DOXAZOSIN",
-      "summary": "1 INDICATIONS AND USAGE Doxazosin tablets are an alpha 1 adrenergic antagonist indicated for: Signs and symptoms of Benign Prostatic Hyperplasia (BPH) Treatment of HypertensionTreatment of Hypertension 1.1 Benign Prostatic Hyperplasia (BPH) Doxazosin tablets are indicated for",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54549d19-6311-4dbb-8622-fd3e5440551a",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Heart and vessels",
-      "code_label": "ICD-10 I10 Essential hypertension"
-    },
-    {
-      "item_id": "openfda_label:60d5a132-9cfc-48e2-aa71-1949aeb255c3",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-24T00:00:00Z",
-      "title": "MIDODRINE HYDROCHLORIDE",
-      "summary": "Warning: Because Midodrine hydrochloride can cause marked elevation of supine blood pressure, it should be used in patients whose lives are considerably impaired despite standard clinical care. The indication for use of Midodrine hydrochloride in the treatment of symptomatic",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60d5a132-9cfc-48e2-aa71-1949aeb255c3",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Not coded",
-      "code_label": ""
-    },
-    {
-      "item_id": "openfda_label:64a483f2-eb08-4993-84ce-9d8ddc757f2c",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-24T00:00:00Z",
-      "title": "KETAMINE HYDROCHLORIDE",
-      "summary": "1 INDICATIONS AND USAGE Ketamine hydrochloride injection is indicated: as the sole anesthetic agent for diagnostic and surgical procedures that do not require skeletal muscle relaxation. for the induction of anesthesia prior to the administration of other general anesthetic",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64a483f2-eb08-4993-84ce-9d8ddc757f2c",
-      "high_impact": 0,
-      "impact_reason": null,
-      "area": "Not coded",
-      "code_label": "RxNorm 6130 ketamine"
-    },
-    {
-      "item_id": "openfda_label:6701af43-bf7d-45c4-a331-a18d16bd68f7",
-      "source_id": "openfda_label",
-      "source_name": "FDA labels",
-      "published_at": "2026-12-24T00:00:00Z",
-      "title": "Bupropion Hydrochloride SR (BUPROPION HYDROCHLORIDE)",
-      "summary": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS SUICIDALITY AND ANTIDEPRESSANT DRUGS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term trials. These trials did not show an increase in the risk of suicidal",
-      "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6701af43-bf7d-45c4-a331-a18d16bd68f7",
-      "high_impact": 1,
-      "impact_reason": "Boxed warning",
-      "area": "Mental health",
-      "code_label": "ICD-10 F32.9 Major depressive disorder single episode unspecified. R45.851 Suicidal ideations. RxNorm 42347 bupropion"
     }
   ],
   "areas": [
     {
-      "area": "Heart and vessels",
-      "item_count": 15
+      "area": "Mental health",
+      "item_count": 18
     },
     {
-      "area": "Mental health",
-      "item_count": 8
+      "area": "Heart and vessels",
+      "item_count": 14
     },
     {
       "area": "Infection",
       "item_count": 6
     },
     {
+      "area": "Bone and joint",
+      "item_count": 2
+    },
+    {
       "area": "Brain and nerves",
-      "item_count": 4
+      "item_count": 2
     },
     {
       "area": "Diabetes and metabolism",
-      "item_count": 3
-    },
-    {
-      "area": "Lung",
-      "item_count": 3
+      "item_count": 2
     },
     {
       "area": "Cancer",
       "item_count": 1
     },
     {
-      "area": "Kidney",
-      "item_count": 1
-    },
-    {
       "area": "Not coded",
-      "item_count": 210
+      "item_count": 207
     }
   ],
   "weekly": [
@@ -930,7 +926,7 @@ window.SITE_DATA = {
       "week_start": "2026-11-30",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 13
+      "item_count": 12
     },
     {
       "week_start": "2026-12-07",
@@ -990,7 +986,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-21",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 60
+      "item_count": 0
     },
     {
       "week_start": "2026-12-21",
@@ -1014,7 +1010,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-28",
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 3
+      "item_count": 64
     },
     {
       "week_start": "2026-12-28",
@@ -1026,7 +1022,7 @@ window.SITE_DATA = {
       "week_start": "2026-12-28",
       "source_id": "federal_register",
       "source_name": "Federal Register",
-      "item_count": 8
+      "item_count": 9
     }
   ],
   "counts": [
@@ -1038,7 +1034,7 @@ window.SITE_DATA = {
     {
       "source_id": "openfda_label",
       "source_name": "FDA labels",
-      "item_count": 63
+      "item_count": 64
     },
     {
       "source_id": "openfda_enforcement",
@@ -1081,5 +1077,5 @@ window.SITE_DATA = {
       "staging/stg_rxnorm_lookup"
     ]
   },
-  "generated_at": "2026-12-30T23:18:31Z"
+  "generated_at": "2026-12-31T19:40:24Z"
 };
